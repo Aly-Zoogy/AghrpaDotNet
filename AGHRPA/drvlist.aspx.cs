@@ -1,0 +1,46 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Data;
+using System.Data.SqlClient;
+using System.Configuration;
+using CrystalDecisions.Shared;
+using CrystalDecisions.CrystalReports.Engine;
+namespace AGHRPA
+{
+    public partial class drvlist1 : System.Web.UI.Page
+    {
+        SqlConnection cn = new SqlConnection();
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (cn.State == ConnectionState.Closed)
+            {
+                cn.ConnectionString = ConfigurationManager.ConnectionStrings["aghrpaConnectionString"].ConnectionString;
+                cn.Open();
+
+            }
+            ReportDocument rd = new ReportDocument();
+            rd.Load(Server.MapPath("drvlist.rpt"));
+
+            string sq;
+            sq = "set language british SELECT id,nam,plac,adrs,phon,phon2,drivr,dat_tw FROM koraptmp where convert(date,dat_tw,103)='" + Request.QueryString["dat"].ToString() + "' and drivr='" + Request.QueryString["drv"].ToString() + "'";
+            SqlDataAdapter ad = new SqlDataAdapter(sq, cn);
+            DataSet ds = new DataSet();
+            ad.Fill(ds, "koraptmp");
+            rd.SetDataSource(ds);
+            //rd.PrintOptions.PaperOrientation = CrystalDecisions.Shared.PaperOrientation.DefaultPaperOrientation;
+            rd.PrintOptions.PaperOrientation = CrystalDecisions.Shared.PaperOrientation.Landscape;
+         //    rd.PrintToPrinter(1, true, 0, 0);
+
+            CrystalReportViewer1.ReportSource = rd;
+            //     CrystalReportViewer1.DataBind();
+            //   CrystalReportViewer1.RefreshReport();
+            cn.Close();
+            ad.Dispose();
+            ds.Dispose();
+        }
+    }
+}

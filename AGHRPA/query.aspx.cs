@@ -1,0 +1,602 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Data.SqlClient;
+using System.Data;
+using System.Configuration;
+using System.Collections;
+using CrystalDecisions.Shared;
+using CrystalDecisions.CrystalReports.Engine;
+
+namespace AGHRPA
+{
+    public partial class query :  PClass
+    {
+        SqlDataReader dread;
+        static int k;
+        static string n;
+        SqlDataReader dr;
+        SqlCommand cmd = new SqlCommand();
+        Dictionary<string, int> d = new Dictionary<string, int>();
+        void drop1()
+        {
+            //   DropDownList3.ClearSelection();
+
+            DropDownList2.Items.Add("اختر الغراب");
+            DropDownList2.Text = "اختر الغراب";
+
+            /*   DropDownList2.Items.Add("الريفية");
+               DropDownList2.Items.Add("ك8");*/
+            // DropDownList1.Items.Add("أدخل الحمولة");
+            //  DropDownList1.Items.Add("8");
+            //   DropDownList1.Items.Add("10");
+            // DropDownList1.Items.Add("25");
+
+        }
+        void veiwdata(string sq, string id)
+        {
+            SqlCommand cmd = new SqlCommand(sq, cl.cn);
+            cmd.Parameters.AddWithValue("@id", id);
+            dr = cmd.ExecuteReader();
+            if (dr.HasRows)
+            {
+                while (dr.Read())
+                {
+                    TextBox10.Text = dr["nam"].ToString();
+                    TextBox14.Text = dr["plac"].ToString();
+                    TextBox11.Text = dr["adrs"].ToString();
+                    TextBox12.Text = dr["phon1"].ToString();
+                    TextBox13.Text = dr["phon2"].ToString();
+                    Button1.Enabled = true;
+                }
+            }
+            else
+            {
+                TextBox10.Text = "";
+                TextBox14.Text = "";
+                TextBox11.Text = "";
+                TextBox12.Text = "";
+                TextBox13.Text = "";
+                Button1.Enabled = false;
+                Response.Write("<script>alert('غير مسموح له بالصرف')</script>");
+
+            }
+
+            cl.cn.Close();
+            dr.Close();
+        }
+
+        void graptmp(int kind, string num)
+        {
+            cl.cn.Open();
+            SqlCommand cmd = new SqlCommand("select nam,qunt,ghrpt,dat_hgz from koraptmp where (MONTH (CONVERT(DATE,dat_hgz,103))= MONTH(getdate()) or MONTH(CONVERT(DATE,dat_hgz,103))= MONTH(getdate())-1) and kind=@kind and num=@num", cl.cn);
+            cmd.Parameters.AddWithValue("@kind", kind);
+            cmd.Parameters.AddWithValue("@num", num);
+            DataTable dt = new DataTable();
+            dt.Load(cmd.ExecuteReader());
+            int x = dt.Rows.Count;
+            if (x > 0)
+            {
+                GridView1.Visible = true;
+                GridView1.DataSource = dt;
+                GridView1.DataBind();
+            }
+            else
+            {
+                GridView1.Visible = false;
+            }
+            cl.cn.Close();
+        }
+
+        void grap(int kind, string num)
+        {
+            cl.cn.Open();
+            SqlCommand cmd = new SqlCommand("select nam,qunt,ghrpt,dat_hgz,dat_endtw from korap where (MONTH (CONVERT(DATE,dat_hgz,103))= MONTH(getdate()) or MONTH(CONVERT(DATE,dat_hgz,103))= MONTH(getdate())-1) and kind=@kind and num=@num", cl.cn);
+            cmd.Parameters.AddWithValue("@kind", kind);
+            cmd.Parameters.AddWithValue("@num", num);
+            DataTable dt = new DataTable();
+            dt.Load(cmd.ExecuteReader());
+            int x = dt.Rows.Count;
+            if (x > 0)
+            {
+                GridView2.Visible = true;
+                GridView2.DataSource = dt;
+                GridView2.DataBind();
+            }
+            else
+            {
+                GridView2.Visible = false;
+            }
+            cl.cn.Close();
+
+        }
+        void clear()
+        {
+            TextBox10.Text = "";
+            TextBox14.Text = "";
+            TextBox11.Text = "";
+            TextBox12.Text = "";
+            TextBox13.Text = "";
+            Button1.Enabled = false;
+            GridView1.Visible = false;
+            GridView2.Visible = false;
+        }
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (Page.Request.UrlReferrer == null)
+            {
+                Response.Redirect("index.aspx");
+            }
+
+            lblprnt.Text = "";
+
+            int postBackCount = (Session["postbacks"] == null) ? 0 : (int)Session["postbacks"];
+            if (Page.IsPostBack)
+            {
+                if (postBackCount >= 1)
+                {
+                    Button1.Enabled = false;
+                }
+                else
+                {
+                    if (Convert.ToString(Session["z"]) != "re")
+                    {
+                        Session.Abandon();
+                        Response.Redirect("index.aspx");
+                    }
+                    Session["update"] = Server.UrlEncode(System.DateTime.Now.ToString());
+
+                    drop1();
+                }
+                Session["postbacks"] = postBackCount + 1;
+            }
+            else
+            {
+                clear();
+                Session["postbacks"] = 0;
+            }
+            /*   if (Page.IsPostBack == false)
+           {
+               if (Convert.ToString(Session["z"]) != "kzna")
+               {
+                   Session.Abandon();
+                   Response.Redirect("index.aspx");
+               }
+               Session["update"] = Server.UrlEncode(System.DateTime.Now.ToString());
+
+               drop1();
+
+
+           }
+           else
+           {
+
+               clear();
+           }*/
+        }
+        protected void page_PreRender(object sender, EventArgs e)
+        {
+            ViewState["update"] = Session["update"];
+        }
+
+        protected void Button2_Click(object sender, EventArgs e)
+        {
+
+
+            //     try
+            //        {
+            //   if (ViewState["update"].ToString()==Session["update"].ToString())
+            //       {
+            k = 1;
+            n = TextBox7.Text;
+            string sq = "select * from carts2 where newid=@id";
+            veiwdata(sq, TextBox7.Text);
+            graptmp(k, TextBox7.Text);
+            grap(k, TextBox7.Text);
+            cl.cn.Open();
+            cmd.Connection = cl.cn;
+            cmd.CommandText = "select * from carts2 where newid=@id";
+            cmd.Parameters.AddWithValue("@id", TextBox7.Text);
+            SqlDataReader dre = cmd.ExecuteReader();
+            dre.Read();
+            string stat = "";
+            int num = 0, qunt = 0;
+            bool allow = false;
+            if (dre.HasRows)
+            {
+                stat = dre["stat"].ToString();
+                num = int.Parse(dre["num"].ToString());
+                qunt = int.Parse(dre["qunt"].ToString());
+                allow = bool.Parse(dre["allow"].ToString());
+            }
+            dre.Close();
+            cmd.Clone();
+
+            if (stat == "ساري" && allow == false)
+            {
+                cmd.Connection = cl.cn;
+                sq = "select num from show_gt where id =3";
+                cmd.CommandText = sq;
+                //(Session["postbacks"] == null) ? 0 : (int)Session["postbacks"];
+                int quntw = int.Parse(cmd.ExecuteScalar().ToString());
+
+                cmd.Clone();
+                sq = "select num from show_gt where id =2";
+                cmd.CommandText = sq;
+                int numcar = int.Parse(cmd.ExecuteScalar().ToString());
+                cmd.Clone();
+                sq = "select num from show_gt where id =4";
+                cmd.CommandText = sq;
+                int priod = int.Parse(cmd.ExecuteScalar().ToString());
+                cmd.Clone();
+                sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from koraptmp where id=(select max(id) from koraptmp where  num='" + TextBox7.Text + "' and kind=1)";
+                cmd.CommandText = sq;
+                int df;
+                df = (cmd.ExecuteScalar() == null) ? 30 : int.Parse(cmd.ExecuteScalar().ToString());
+                cmd.Clone();
+                sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from korap where id=(select max(id) from korap where  num='" + TextBox7.Text + "' and kind=1)";
+                cmd.CommandText = sq;
+                int df2;
+                df2 = (cmd.ExecuteScalar() == null) ? 30 : int.Parse(cmd.ExecuteScalar().ToString());
+                cmd.Clone();
+                if (num * qunt <= quntw)
+                {
+                    if (df < priod || df2 < priod)
+                    {
+                        Button1.Enabled = false;
+                        Response.Write("<script>alert(' لا يمكن الصرف لعدم تجاوز الفترة المحددة للسماح بالقطع')</script>");
+                    }
+                    else
+                    {
+                        /*  sq = "select * from carts2 where newid=@id";
+                          veiwdata(sq, TextBox7.Text);
+                          graptmp(k, TextBox7.Text);
+                          grap(k, TextBox7.Text);*/
+                        Button1.Enabled = true;
+                    }
+                }
+                else
+                {
+                    if (df < 30 / num)
+                    {
+                        Button1.Enabled = false;
+                        Response.Write("<script>alert(' لا يمكن الصرف لعدم تجاوز الفترة المحددة للسماح بالقطع')</script>");
+                    }
+                    else
+                    {
+                        /* sq = "select * from carts2 where newid=@id";
+                         veiwdata(sq, TextBox7.Text);
+                         graptmp(k, TextBox7.Text);
+                         grap(k, TextBox7.Text);*/
+                        Button1.Enabled = true;
+                    }
+                }
+            }
+            else if ((stat == "ساري" && allow == true) || (stat == "غير ساري" && allow == true))
+            {
+                /*  sq = "select * from carts2 where newid=@id";
+                  veiwdata(sq, TextBox7.Text);
+                  graptmp(k, TextBox7.Text);
+                  grap(k, TextBox7.Text);   */
+                Button1.Enabled = true;
+
+            }
+            else
+            {
+                Response.Write("<script>alert('رقم الكرتة غير ساري يجب التجديد')</script>");
+                clear();
+            }
+
+
+            /*         else
+                     {
+                 // cmd.Connection = cl.cn;
+                  cmd.CommandText = "select isnull(SUM(qunt),0) from koraptmp where MONTH (CONVERT(DATE,dat_hgz,103))= MONTH(getdate()) and kind=1 and num=" + TextBox7.Text + " ";
+                  int tst1 = int.Parse(cmd.ExecuteScalar().ToString());
+                  cmd.Clone();
+                  // int tst2=0;
+                  //int tst = 0;
+                  cmd.CommandText = "select isnull(SUM(qunt),0) from korap where MONTH (CONVERT(DATE,dat_hgz,103))= MONTH(getdate()) and kind=1 and num=" + TextBox7.Text + " ";
+                  int tst2 = (int)cmd.ExecuteScalar();
+                  int tst = tst1 + tst2;
+                  cmd.Clone();
+                  cmd.CommandText = "select num*qunt as tot from carts2 where newid=@id2";
+                  cmd.Parameters.AddWithValue("@id2", TextBox7.Text);
+
+                 SqlDataReader  dre2 = cmd.ExecuteReader();
+                  dre2.Read();
+                  int oth = 0;
+                   
+                  if (dre2.HasRows)
+                  {
+                      oth = int.Parse(dre2["tot"].ToString());
+                        
+                  }
+                  dre2.Close();
+                   
+                  sq = "select * from carts2 where newid=@id";
+                  veiwdata(sq, TextBox7.Text);
+                  graptmp(k, TextBox7.Text);
+                  grap(k, TextBox7.Text);
+                    
+                      if (tst >= oth)
+                      {
+                          Button1.Enabled = false;
+                          Response.Write("<script>alert('غير مسموح بالصرف لاستكمال الحصة المقررة')</script>");
+
+                      }
+                      else
+                      {
+                          Button1.Enabled = true;
+                      }
+                  }
+                  else
+                  {
+                      Response.Write("<script>alert('رقم الكرتة غير ساري يجب التجديد')</script>");
+                      clear();
+                  }
+                  } Session["update"] = Server.UrlEncode(System.DateTime.Now.ToString());
+           */
+            //  }
+            /*     catch
+                 {
+                     Response.Write("<script>alert('لقد ادخلت رقم غير صحيح')</script>");
+                     clear();
+                 }*/
+        }
+
+
+        protected void Button3_Click(object sender, EventArgs e)
+        {
+            k = 2;
+            n = TextBox8.Text;
+            string sq = "select * from eshtrakat where esh_id=@id and stat=1";
+            veiwdata(sq, TextBox8.Text);
+            graptmp(k, TextBox8.Text);
+            grap(k, TextBox8.Text);
+            // cmd.Clone();
+            /*   cl.cn.Open();
+               cmd.Connection = cl.cn;
+               sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from koraptmp where id=(select max(id) from koraptmp where  num='" + TextBox8.Text + "' and kind=2)";
+               cmd.CommandText = sq;
+               int df ;
+               df = (cmd.ExecuteScalar()==null)?30:int.Parse(cmd.ExecuteScalar().ToString());
+               cmd.Clone();
+               sq = "select num from show_gt where id =4";
+               cmd.CommandText = sq;
+               int priod = int.Parse(cmd.ExecuteScalar().ToString());
+               if (df < priod)
+               {
+                   Button1.Enabled = false;
+                   Response.Write("<script>alert(' لا يمكن الصرف لعدم تجاوز الفترة المحددة للسماح بالقطع')</script>");
+                
+               }*/
+        }
+
+        protected void Button4_Click(object sender, EventArgs e)
+        {
+            k = 3;
+            n = TextBox9.Text;
+            string sq = "select * from komy where kid=@id and stat=1";
+            veiwdata(sq, TextBox9.Text);
+            graptmp(k, TextBox9.Text);
+            grap(k, TextBox9.Text);
+        }
+
+        protected void Button1_Click(object sender, EventArgs e)
+        {
+          /*  if (Session["x"] == null)
+            {
+                Response.Redirect("index.aspx");
+            }
+            else
+            {
+                if (Session["update"].ToString() == ViewState["update"].ToString())
+                {
+                    if (DropDownList2.Text == "اختر الغراب")
+                    {
+                        Label12.Visible = true;
+                        Label12.Text = "حددالغراب ";
+                    }
+                    else
+                    {
+                        if (k == 1 && n != TextBox7.Text)
+                            Response.Write("<script> alert ('يجب البحث عن العميل قبل عملية الارسال ')</script>");
+                        else if (k == 2 && n != TextBox8.Text)
+                            Response.Write("<script> alert ('يجب البحث عن العميل قبل عملية الارسال ')</script>");
+                        else if (k == 3 && n != TextBox9.Text)
+                            Response.Write("<script> alert ('يجب البحث عن العميل قبل عملية الارسال ')</script>");
+                        else
+                        {
+                            Label12.Visible = false;
+                            Label13.Text = DateTime.Now.ToString();
+                            Label14.Text = DateTime.Now.ToString();
+                            Class1 add = new Class1();
+                            add.Add_Cust(TextBox10.Text, TextBox14.Text, TextBox11.Text, TextBox12.Text, TextBox13.Text, int.Parse(TextBox1.Text), DropDownList2.Text, DropDownList2.SelectedItem.ToString(), DateTime.Parse(Label13.Text), DateTime.Parse(Label14.Text), k, n);
+                            cmd.Connection = cl.cn;
+                            string sq = "select * from koraptmp where id=(select max(id) from koraptmp where  nam=@nam)";
+                            cmd.Parameters.AddWithValue("@nam", TextBox10.Text);
+                            cmd.CommandText = sq;
+                            SqlDataReader dd = cmd.ExecuteReader();
+                            int id = 0;
+                            while (dd.Read())
+                            {
+                                if (dd.HasRows)
+                                { id = int.Parse(dd["id"].ToString()); }
+                            }
+                            dd.Close();
+                            cmd.Clone();
+                            cmd.Connection = cl.cn;
+                            cmd.CommandText = "select * from tarifa where id='" + TextBox1.Text + "'";
+                            dread = cmd.ExecuteReader();
+                            while (dread.Read())
+                            {
+                                if (dread.HasRows)
+                                {
+
+                                    add.Add_ksyma(id, TextBox10.Text, n, k, Convert.ToSingle(dread["watrk"]), Convert.ToInt16(dread["watrg"]), Convert.ToSingle(dread["shpk"]), Convert.ToInt16(dread["shpg"]), Convert.ToSingle(dread["drypak"]), Convert.ToInt16(dread["drypag"]), Convert.ToSingle(dread["nklk"]), Convert.ToInt16(dread["nklg"]), Convert.ToSingle(dread["frokk"]), Convert.ToInt16(dread["frokg"]), Convert.ToSingle(dread["othrk"]), Convert.ToInt16(dread["othrg"]), Convert.ToDecimal(dread["sm"]), DateTime.Parse(DateTime.Now.ToShortDateString()), Convert.ToString(Session["x"]));
+                                }
+
+                            }
+                            dread.Close();
+                            if (k == 1)
+                            {
+                                cmd.CommandText = "select * from carts2 where newid=@id";
+                                cmd.Parameters.AddWithValue("@id", TextBox7.Text);
+                                SqlDataReader dre = cmd.ExecuteReader();
+                                dre.Read();
+                                bool allow = false;
+                                if (dre.HasRows)
+                                {
+                                    allow = bool.Parse(dre["allow"].ToString());
+                                }
+                                dre.Close();
+                                cmd.Clone();
+                                if (allow == true)
+                                {
+                                    cmd.CommandText = "update carts2 set allow=0 where newid=" + TextBox7.Text + "";
+                                    cmd.ExecuteNonQuery();
+                                }
+                            }
+                            if (k == 2)
+                            {
+
+                                cmd.CommandText = "update eshtrakat set stat=0 where esh_id=" + TextBox8.Text + "";
+                                cmd.ExecuteNonQuery();
+                            }
+                            if (k == 3)
+                            {
+
+                                cmd.CommandText = "update komy set stat=0 where kid='" + TextBox9.Text + "'";
+                                cmd.ExecuteNonQuery();
+                            }
+
+                            // Label13.Visible = false;
+                            //   Label14.Visible = false;
+                            GridView1.Visible = false;
+                            GridView2.Visible = false;
+                            //   DropDownList2.Text = "أدخل الحمولة";
+
+
+
+                            //    Response.Write("<script>alert('تم الأرسال')</script>");
+                            // Response.Redirect("rp1.aspx");
+
+                           // ReportDocument rd = new ReportDocument();
+                           //  if (DropDownList1.Text == "10")
+                            // {
+                            //     rd.Load(Server.MapPath("CrystalReport1.rpt"));
+                           //  }
+                           //  else
+                         //    {
+                            //     rd.Load(Server.MapPath("CrystalReport25.rpt"));
+                          //   }
+
+                            //  sq = "SELECT id,nam,plac,adrs,phon,phon2,qunt,ghrp,dat_hgz,tim_hgz from koraptmp where nam='" + TextBox10.Text + "' and CONVERT(VARCHAR(23), dat_hgz, 121)=@dat_hgz and CONVERT(VARCHAR(20), tim_hgz, 22)=@tim_hgz";
+
+                            lblnum.Text = id.ToString();
+                            lblnum2.Text = id.ToString();
+                            // lblnum3.Text = id.ToString();
+                            lblnum125.Text = id.ToString();
+                            lblnum225.Text = id.ToString();
+                            lblnum325.Text = id.ToString();
+
+
+                            lblname.Text = TextBox10.Text;
+                            lblname2.Text = TextBox10.Text;
+                            //lblname3.Text = TextBox10.Text;
+                            lblname125.Text = TextBox10.Text;
+                            lblname225.Text = TextBox10.Text;
+                            lblname325.Text = TextBox10.Text;
+                            lbldate.Text = DateTime.Now.ToString("yyyy/MM/dd");
+                            lbldate2.Text = DateTime.Now.ToString("yyyy/MM/dd");
+                            //lbldate3.Text = DateTime.Now.ToString("yyyy/MM/dd");
+                            lbldate125.Text = DateTime.Now.ToString("dd/MM/yyyy");
+                            lbldate225.Text = DateTime.Now.ToString("dd/MM/yyyy");
+                            lbldate325.Text = DateTime.Now.ToString("dd/MM/yyyy");
+
+                            //  Label15.Text = " <script type='text/javascript'>CallPrint('Panel6');</script>"; 
+                            //    if ( TextBox1.Text == "10")
+                            //  {
+                            lblprnt.Text = " <script type='text/javascript'>CallPrint('dv3');</script>";
+                            //    }
+                            //      else if (DropDownList1.Text == "25")
+                            //      { lblprnt.Text = " <script type='text/javascript'>CallPrint('dv4');</script>"; }
+
+                            // cl.cn.Close();
+
+                            TextBox11.Text = "";
+                            TextBox14.Text = "";
+                            TextBox10.Text = "";
+                            TextBox12.Text = "";
+                            TextBox13.Text = "";
+                            TextBox7.Text = "";
+                            TextBox8.Text = "";
+                            TextBox9.Text = "";
+                            //   DropDownList1.Text = "أدخل الحمولة";
+                            DropDownList2.Text = "اختر الغراب";
+                            //SqlDataAdapter ad = new SqlDataAdapter(sq, cl.cn);
+                            //DataSet ds = new DataSet();
+                            //ad.Fill(ds, "koraptmp");
+                            //rd.SetDataSource(ds);
+                            //    rd.PrintOptions.PaperOrientation = CrystalDecisions.Shared.PaperOrientation.DefaultPaperOrientation;
+                            //rd.PrintToPrinter(1, true, 0, 0);
+                            // rd.PrintToPrinter(1, true, 0, 0);
+                            //   CrystalReportViewer1.ReportSource = rd;
+                            cl.cn.Close();
+                            //ad.Dispose();
+                            //ds.Dispose();
+                            Button1.Enabled = false;
+                            Session["update"] = Server.UrlEncode(System.DateTime.Now.ToString());
+                        }
+
+                    }
+
+                }
+
+            }*/
+
+        }
+
+
+
+        protected void Button5_Click(object sender, EventArgs e)
+        {
+            string dat;
+
+            if (TextBox15.Text == "")
+            {
+                TextBox15.Text = DateTime.Now.ToShortDateString();
+            }
+
+
+            Response.Redirect("~/kazrep.aspx?dat=" + TextBox15.Text + "");
+
+
+
+        }
+
+        protected void SqlDataSource1_Selecting(object sender, SqlDataSourceSelectingEventArgs e)
+        {
+
+        }
+
+        protected void TextBox15_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        protected void Page_UnLoad(object sender, EventArgs e)
+        {
+            if (cl.cn.State == ConnectionState.Open)
+            {
+                cl.cn.Close();
+            }
+        }
+
+        
+    }
+}

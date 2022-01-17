@@ -1,0 +1,1300 @@
+C:\Users\prog-zogy\Documents\Visual Studio 2010\Projects\AGHRPA\AGHRPA\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\prog-zogy\Documents\Visual Studio 2010\Projects\AGHRPA\AGHRPA\bin\AGHRPA.dll
+C:\Users\prog-zogy\Documents\Visual Studio 2010\Projects\AGHRPA\AGHRPA\bin\AGHRPA.pdb
+C:\Users\prog-zogy\Documents\Visual Studio 2010\Projects\AGHRPA\AGHRPA\obj\Debug\AGHRPA.dll
+C:\Users\prog-zogy\Documents\Visual Studio 2010\Projects\AGHRPA\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\prog\AGHRPA3\AGHRPA\obj\Debug\ResolveAssemblyReference.cache
+E:\prog\AGHRPA3\AGHRPA\obj\Debug\AGHRPA.dll
+E:\prog\AGHRPA3\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\prog\AGHRPA3\AGHRPA\bin\AGHRPA.dll
+E:\prog\AGHRPA3\AGHRPA\bin\AGHRPA.pdb
+E:\prog\الأغربة\AGHRPA3\AGHRPA\bin\AGHRPA.dll
+E:\prog\الأغربة\AGHRPA3\AGHRPA\bin\AGHRPA.pdb
+E:\prog\الأغربة\AGHRPA3\AGHRPA\obj\Debug\ResolveAssemblyReference.cache
+E:\prog\الأغربة\AGHRPA3\AGHRPA\obj\Debug\AGHRPA.dll
+E:\prog\الأغربة\AGHRPA3\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA3\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA3\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA3\AGHRPA\obj\Debug\ResolveAssemblyReference.cache
+E:\compny work\الأغربة\AGHRPA3\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA3\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA23-5\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA23-5\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA23-5\AGHRPA\obj\Debug\ResolveAssemblyReference.cache
+E:\compny work\الأغربة\AGHRPA23-5\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA23-5\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA11-6-2013\AGHRPA\obj\Debug\ResolveAssemblyReference.cache
+E:\compny work\الأغربة\AGHRPA11-6-2013\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA11-6-2013\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA11-6-2013\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA11-6-2013\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport25.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport1.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport25.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport1.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\mhcnt.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\mnscnt.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\wtrqnt2.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\gmns.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\img.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\kzyn.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\wtrqnt.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\mhcnt.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\mnscnt.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\wtrqnt2.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\gmns.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\img.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\kzyn.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\wtrqnt.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\dri.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\dri.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\drirep.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\gmns2.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\drirep.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\gmns2.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport11.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport11.cs
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport1a.rpt
+E:\compny work\الأغربة\AGHRPA\AGHRPA\bin\CrystalReport1a.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\mhcnt.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\mnscnt.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\wtrqnt2.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\gmns.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\img.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport25.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport1a.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\wtrqnt.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\dri.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\drirep.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\gmns2.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport11.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport1.rpt
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport1.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport11.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\dri.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\drirep.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\gmns2.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\mhcnt.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\mnscnt.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\wtrqnt2.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\gmns.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\img.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport25.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\CrystalReport1a.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\wtrqnt.cs
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 18-9-2014\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\mhcnt.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\mnscnt.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\wtrqnt2.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\gmns.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\img.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport25.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport1a.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\wtrqnt.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\dri.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\drirep.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\gmns2.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport11.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport1.rpt
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport1.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport11.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\dri.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\drirep.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\gmns2.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\mhcnt.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\mnscnt.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\wtrqnt2.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\gmns.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\img.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport25.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\CrystalReport1a.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\wtrqnt.cs
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 4-11-2014\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\mhcnt.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\mnscnt.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\wtrqnt2.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\gmns.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\img.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport25.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport1a.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\wtrqnt.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\dri.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\drirep.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\gmns2.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport11.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport1.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport1.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport11.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\dri.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\drirep.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\gmns2.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\mhcnt.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\mnscnt.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\wtrqnt2.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\gmns.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\img.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport25.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\CrystalReport1a.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\wtrqnt.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 10-11-2014\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mhcnt.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mnscnt.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt2.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\img.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport25.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1a.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\dri.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\drirep.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns2.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport11.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1.rpt
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport11.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\dri.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\drirep.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns2.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mhcnt.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mnscnt.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt2.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\img.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport25.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1a.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt.cs
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\obj\Debug\AGHRPA.dll
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mhcnt.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mnscnt.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt2.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\img.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport25.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1a.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\dri.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\drirep.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns2.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport11.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1.rpt
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport11.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\dri.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\drirep.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns2.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mhcnt.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\mnscnt.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt2.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\gmns.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\img.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport25.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\CrystalReport1a.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\wtrqnt.cs
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\bin\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\obj\Debug\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA - 10-11-2014 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\mhcnt.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\mnscnt.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\wtrqnt2.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\gmns.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\img.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport25.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport1a.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\wtrqnt.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\dri.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\drirep.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\gmns2.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport11.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport1.rpt
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport1.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport11.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\dri.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\drirep.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\gmns2.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\mhcnt.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\mnscnt.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\wtrqnt2.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\gmns.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\img.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport25.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\CrystalReport1a.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\wtrqnt.cs
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\bin\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\obj\Debug\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA - 20-06-2016 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\mhcnt.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\mnscnt.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\wtrqnt2.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\gmns.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\img.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport25.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport1a.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\wtrqnt.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\dri.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\drirep.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\gmns2.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport11.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport1.rpt
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport1.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport11.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\dri.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\drirep.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\gmns2.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\mhcnt.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\mnscnt.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\wtrqnt2.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\gmns.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\img.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport25.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\CrystalReport1a.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\wtrqnt.cs
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\bin\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\obj\Debug\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA -26-1-2017 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\mhcnt.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\mnscnt.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt2.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\img.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport25.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1a.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\dri.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\drirep.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns2.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport11.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport11.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\dri.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\drirep.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns2.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\mhcnt.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\mnscnt.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt2.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\img.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport25.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1a.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.dll
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\drvlist.rpt
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\bin\drvlist.cs
+D:\compny work\الأغربة\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\mhcnt.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\mnscnt.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt2.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\img.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport25.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1a.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\dri.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\drirep.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns2.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport11.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\drvlist.rpt
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport11.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\dri.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\drirep.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\drvlist.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns2.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\mhcnt.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\mnscnt.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt2.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\img.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport25.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1a.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt.cs
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\AGHRPA.dll
+E:\AGHRPA -14-2-2017 the last\AGHRPA\bin\AGHRPA.pdb
+E:\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.dll
+E:\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\mhcnt.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\mnscnt.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt2.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\img.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport25.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1a.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\dri.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\drirep.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns2.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport11.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\drvlist.rpt
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport11.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\dri.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\drirep.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\drvlist.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns2.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\mhcnt.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\mnscnt.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt2.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\gmns.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\img.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport25.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalReport1a.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\wtrqnt.cs
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\AGHRPA.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\AGHRPA.pdb
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.CrystalReports.Engine.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportSource.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.Shared.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.Web.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\bin\stdole.dll
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.csprojAssemblyReference.cache
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.csproj.CoreCompileInputs.cache
+F:\e\AGHRPA -14-2-2017 the last\AGHRPA\obj\Debug\AGHRPA.csproj.CopyComplete
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\mhcnt.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\mnscnt.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\wtrqnt2.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\gmns.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\img.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport25.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport1a.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\wtrqnt.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\dri.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\drirep.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\gmns2.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport11.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport1.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\drvlist.rpt
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport1.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport11.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\dri.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\drirep.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\drvlist.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\gmns2.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\mhcnt.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\mnscnt.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\wtrqnt2.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\gmns.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\img.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport25.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\CrystalReport1a.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\wtrqnt.cs
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\AGHRPA.dll
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\bin\AGHRPA.pdb
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\obj\Debug\AGHRPA.dll
+F:\the last compny work\AGHRPA -19-5-2019 the last\AGHRPA\obj\Debug\AGHRPA.pdb
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\mhcnt.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\mnscnt.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt2.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\gmns.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\img.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport25.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1a.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\dri.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\drirep.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\gmns2.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport11.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\drvlist.rpt
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport11.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\dri.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\drirep.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\drvlist.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\gmns2.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\mhcnt.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\mnscnt.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt2.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\gmns.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\img.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport25.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1a.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt.cs
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\AGHRPA.dll.config
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\AGHRPA.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\AGHRPA.pdb
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.CrystalReports.Engine.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportSource.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.Shared.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.Web.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\stdole.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.pdb
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\EntityFramework.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\EntityFramework.xml
+E:\AGHRPA -entity\AGHRPA\bin\mhcnt.rpt
+E:\AGHRPA -entity\AGHRPA\bin\mnscnt.rpt
+E:\AGHRPA -entity\AGHRPA\bin\wtrqnt2.rpt
+E:\AGHRPA -entity\AGHRPA\bin\gmns.rpt
+E:\AGHRPA -entity\AGHRPA\bin\img.rpt
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport25.rpt
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport1a.rpt
+E:\AGHRPA -entity\AGHRPA\bin\wtrqnt.rpt
+E:\AGHRPA -entity\AGHRPA\bin\dri.rpt
+E:\AGHRPA -entity\AGHRPA\bin\drirep.rpt
+E:\AGHRPA -entity\AGHRPA\bin\gmns2.rpt
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport11.rpt
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport1.rpt
+E:\AGHRPA -entity\AGHRPA\bin\drvlist.rpt
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport1.cs
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport11.cs
+E:\AGHRPA -entity\AGHRPA\bin\dri.cs
+E:\AGHRPA -entity\AGHRPA\bin\drirep.cs
+E:\AGHRPA -entity\AGHRPA\bin\drvlist.cs
+E:\AGHRPA -entity\AGHRPA\bin\gmns2.cs
+E:\AGHRPA -entity\AGHRPA\bin\mhcnt.cs
+E:\AGHRPA -entity\AGHRPA\bin\mnscnt.cs
+E:\AGHRPA -entity\AGHRPA\bin\wtrqnt2.cs
+E:\AGHRPA -entity\AGHRPA\bin\gmns.cs
+E:\AGHRPA -entity\AGHRPA\bin\img.cs
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport25.cs
+E:\AGHRPA -entity\AGHRPA\bin\CrystalReport1a.cs
+E:\AGHRPA -entity\AGHRPA\bin\wtrqnt.cs
+E:\AGHRPA -entity\AGHRPA\bin\AGHRPA.dll.config
+E:\AGHRPA -entity\AGHRPA\bin\AGHRPA.dll
+E:\AGHRPA -entity\AGHRPA\bin\AGHRPA.pdb
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.CrystalReports.Engine.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportSource.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.Shared.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.Web.dll
+E:\AGHRPA -entity\AGHRPA\bin\EntityFramework.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\AGHRPA -entity\AGHRPA\bin\stdole.dll
+E:\AGHRPA -entity\AGHRPA\bin\EntityFramework.xml
+E:\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+E:\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.dll
+E:\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.pdb
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Data.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Printing.v19.1.Core.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.ASPxThemes.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.Resources.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Office.v19.1.Core.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Images.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Data.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Printing.v19.1.Core.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Office.v19.1.Core.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Data.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Data.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Data.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Data.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Printing.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Printing.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Printing.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Printing.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.RichEdit.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.RichEdit.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.RichEdit.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.RichEdit.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Web.Resources.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Web.Resources.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Web.Resources.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Web.Resources.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Web.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Web.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Web.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Web.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Pdf.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Pdf.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Pdf.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Pdf.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Office.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Office.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Office.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Office.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.dll.licenses
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Utils.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraEditors.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraBars.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraLayout.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Utils.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraEditors.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraBars.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraLayout.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.xml
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Utils.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Utils.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Utils.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Utils.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraPrinting.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraPrinting.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraPrinting.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraPrinting.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraEditors.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraEditors.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraEditors.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraEditors.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraBars.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraBars.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraBars.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraBars.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraLayout.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraLayout.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraLayout.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraLayout.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraTreeList.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraTreeList.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraTreeList.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraTreeList.v19.1.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Sparkline.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Sparkline.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Sparkline.v19.1.Core.resources.dll
+F:\the last compny work\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\mhcnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\mnscnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\gmns.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\img.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport25.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1a.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\dri.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\drirep.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\gmns2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport11.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\drvlist.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport11.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\dri.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\drirep.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\drvlist.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\gmns2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\mhcnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\mnscnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\gmns.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\img.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport25.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalReport1a.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\wtrqnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\AGHRPA.dll.config
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.CrystalReports.Engine.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportSource.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.Shared.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.Web.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Data.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Printing.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Utils.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.ASPxThemes.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.Resources.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\EntityFramework.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Office.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Images.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraEditors.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraBars.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraLayout.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\stdole.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Data.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Printing.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Utils.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Web.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\EntityFramework.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Office.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraEditors.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraBars.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraLayout.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\de\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\es\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ja\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\bin\ru\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.dll.licenses
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\mhcnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\mnscnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\wtrqnt2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\gmns.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\img.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport25.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport1a.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\wtrqnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\dri.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\drirep.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\gmns2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport11.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport1.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\drvlist.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport1.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport11.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\dri.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\drirep.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\drvlist.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\gmns2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\mhcnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\mnscnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\wtrqnt2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\gmns.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\img.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport25.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalReport1a.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\wtrqnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\AGHRPA.dll.config
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.CrystalReports.Engine.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportSource.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.Shared.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.Web.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Charts.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.CodeParser.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Data.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.DataAccess.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Office.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.PivotGrid.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Printing.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.RichEdit.v19.1.Export.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Utils.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Web.ASPxThemes.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Web.Resources.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Web.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Xpo.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraCharts.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraGauges.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.WebForms.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\EntityFramework.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Images.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraEditors.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraBars.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraLayout.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\stdole.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Data.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.DataAccess.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Office.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.PivotGrid.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Printing.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Utils.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Web.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.Xpo.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraCharts.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraGauges.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.WebForms.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\EntityFramework.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraEditors.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraBars.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraLayout.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\de\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\es\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ja\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\bin\ru\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.copon.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.csproj.GenerateResource.Cache
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.dll.licenses
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.esal.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.kznakasrepp2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 15-6-2020\AGHRPA\obj\Debug\AGHRPA.esal2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\mhcnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\mnscnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\wtrqnt2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\gmns.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\img.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport25.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport1a.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\wtrqnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\dri.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\drirep.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\gmns2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport11.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport1.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\drvlist.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport1.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport11.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\dri.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\drirep.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\drvlist.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\gmns2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\mhcnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\mnscnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\wtrqnt2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\gmns.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\img.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport25.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\CrystalReport1a.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\wtrqnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\AGHRPA.dll.config
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Charts.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.CodeParser.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Data.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.DataAccess.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Office.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.PivotGrid.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Printing.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.RichEdit.v19.1.Export.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Utils.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Web.ASPxThemes.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Web.Resources.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Web.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Xpo.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraCharts.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraGauges.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.WebForms.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\EntityFramework.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Images.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraEditors.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraBars.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraLayout.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Data.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.DataAccess.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Office.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.PivotGrid.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Printing.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Utils.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Web.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.Xpo.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraCharts.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraGauges.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.WebForms.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\EntityFramework.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraEditors.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraBars.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraLayout.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\de\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\es\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ja\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\ru\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.copon.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.esal.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.esal2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.kznakasrepp2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.csproj.GenerateResource.Cache
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.dll.licenses
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.esalahaly2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
+E:\f partetion\work2\غراب\AGHRPA -entity the last 26-8-2020\AGHRPA\bin\stdole.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\mhcnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\mnscnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\wtrqnt2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\gmns.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\img.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport25.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport1a.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\wtrqnt.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\dri.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\drirep.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\gmns2.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport11.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport1.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\drvlist.rpt
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport1.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport11.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\dri.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\drirep.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\drvlist.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\gmns2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\mhcnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\mnscnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\wtrqnt2.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\gmns.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\img.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport25.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\CrystalReport1a.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\wtrqnt.cs
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\AGHRPA.dll.config
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Charts.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.CodeParser.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Data.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.DataAccess.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Office.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.PivotGrid.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Printing.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.RichEdit.v19.1.Export.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Utils.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Web.ASPxThemes.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Web.Resources.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Web.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Xpo.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraCharts.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraGauges.v19.1.Core.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraReports.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.WebForms.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\EntityFramework.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Images.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraEditors.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraBars.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraLayout.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\stdole.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Data.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.DataAccess.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Office.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Pdf.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.PivotGrid.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Printing.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.RichEdit.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Sparkline.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Utils.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Web.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.Xpo.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraCharts.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraGauges.v19.1.Core.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraPrinting.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraReports.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraReports.v19.1.Web.WebForms.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\EntityFramework.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraEditors.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraBars.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraLayout.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\DevExpress.XtraTreeList.v19.1.xml
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Data.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.DataAccess.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Office.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Pdf.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.PivotGrid.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Printing.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.RichEdit.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Sparkline.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Utils.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Web.Resources.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Web.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.Xpo.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraCharts.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraGauges.v19.1.Core.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraPrinting.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraReports.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraReports.v19.1.Web.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraEditors.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraBars.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraLayout.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\de\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\es\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ja\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\bin\ru\DevExpress.XtraTreeList.v19.1.resources.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.copon.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.esal.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.esal2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.esalahaly2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.kznakasrepp2.resources
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.csproj.GenerateResource.Cache
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.dll.licenses
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.dll
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.pdb
+E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a43991a3dfa64413b572c8f336c5d3a1" Name="Diagram1">
+        <EntityTypeShape EntityType="aghrpaModel.drivr" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.koraptmp" Width="1.5" PointX="9.75" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.carlod" Width="1.5" PointX="2.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.collect" Width="1.5" PointX="11.75" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.emp" Width="1.5" PointX="4.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.kor" Width="1.5" PointX="9.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.korap" Width="1.5" PointX="12.25" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.login" Width="1.5" PointX="0.75" PointY="15.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.plac" Width="1.5" PointX="2.75" PointY="15.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.prv" Width="1.5" PointX="4.75" PointY="15.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.show_gt" Width="1.5" PointX="13.75" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.tarifa" Width="1.5" PointX="13.75" PointY="12.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.sysdiagrams" Width="1.5" PointX="14.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.QuntRsrvd" Width="1.5" PointX="7.5" PointY="6.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.QassOppDtls" Width="1.5" PointX="7.5" PointY="14.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.TarifaKass" Width="1.5" PointX="6.75" PointY="17.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.KznaKass" Width="1.5" PointX="8.375" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.QassOpp" Width="1.5" PointX="5.375" PointY="6.5" IsExpanded="true" />
+        <AssociationConnector Association="aghrpaModel.FK_QassOppDtls_QassOpp" />
+        <AssociationConnector Association="aghrpaModel.FK_QuntRsrvd_QassOpp" />
+        <EntityTypeShape EntityType="aghrpaModel.CoponsView" Width="1.5" PointX="8.75" PointY="17.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.QassView" Width="1.5" PointX="13.75" PointY="17.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.qaas" Width="1.5" PointX="2.75" PointY="8.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.QasCats" Width="1.5" PointX="0.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="aghrpaModel.Sections" Width="1.5" PointX="3" PointY="12.75" IsExpanded="true" />
+        <AssociationConnector Association="aghrpaModel.FK_qaas_QasCats" />
+        <AssociationConnector Association="aghrpaModel.FK_QassOpp_qaas" />
+        <AssociationConnector Association="aghrpaModel.FK_Sections_QasCats" />
+        <EntityTypeShape EntityType="aghrpaModel.TableMaxId" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="aghrpaModel.CoponsUCopHistory" Width="1.5" PointX="16.375" PointY="11.75" />
+        <EntityTypeShape EntityType="aghrpaModel.KznaKasView" Width="1.5" PointX="16.375" PointY="15.75" />
+        <EntityTypeShape EntityType="aghrpaModel.Copons" Width="1.5" PointX="12.375" PointY="2.75" />
+        <EntityTypeShape EntityType="aghrpaModel.CoponsHistory" Width="1.5" PointX="16.875" PointY="0.75" />
+        <AssociationConnector Association="aghrpaModel.FK_Copons_KznaKass" />
+        <AssociationConnector Association="aghrpaModel.FK_Copons_qaas" />
+        <AssociationConnector Association="aghrpaModel.FK_Copons_QassOpp" />
+        <AssociationConnector Association="aghrpaModel.FK_CoponsHistory_KznaKass" />
+        <AssociationConnector Association="aghrpaModel.FK_CoponsHistory_qaas" />
+        <AssociationConnector Association="aghrpaModel.FK_CoponsHistory_QassOpp" />
+        <EntityTypeShape EntityType="aghrpaModel.Esaldeleted" Width="1.5" PointX="18.375" PointY="0.75" />
+        <EntityTypeShape EntityType="aghrpaModel.CoponsHistoryView" Width="1.5" PointX="3.375" PointY="18.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
