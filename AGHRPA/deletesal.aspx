@@ -205,7 +205,7 @@
                  <asp:TextBox ID="txtvlue" runat="server" CssClass="style4" Height="30px" ReadOnly="True" Width="105px"></asp:TextBox>
             </td>
         </tr>
-         <tr>
+      <!--   <tr>
         <td width="15%">
                 &nbsp;</td>
             <td width="35%">
@@ -220,7 +220,7 @@
                     Height="30px" OnClick="Button10_Click"   />
                  
             </td>
-        </tr>
+        </tr>-->
         
      
         
@@ -228,14 +228,14 @@
 
             </td>
         </tr>
-        <tr>
+      <!--  <tr>
             <td class="style4" width="25%">
                 مدير الخزينة</td>
             <td colspan="2">
                 <asp:TextBox ID="txtname" runat="server" Height="30px" Enabled="False" 
                     CssClass="style4" Width="230px"></asp:TextBox>
                  <asp:Button ID="Button2" runat="server" CausesValidation="False" Height="32px" Text="موافق"  />
-              <!--  <asp:RequiredFieldValidator ID="RequiredFieldValidator10" runat="server" ControlToValidate="txtname" ErrorMessage="ادخل الاسم" ForeColor="Red" ValidationGroup="g1"></asp:RequiredFieldValidator>-->
+                <asp:RequiredFieldValidator ID="RequiredFieldValidator10" runat="server" ControlToValidate="txtname" ErrorMessage="ادخل الاسم" ForeColor="Red" ValidationGroup="g1"></asp:RequiredFieldValidator>
           
                  </td>
         </tr>
@@ -250,7 +250,7 @@
                     ErrorMessage="ادخل العنوان" ControlToValidate="txtadrs" 
                     ForeColor="Red" ValidationGroup="g1"></asp:RequiredFieldValidator>-->
             </td>
-        </tr>
+        </tr>-->
       
         <tr>
         <td width="25%">

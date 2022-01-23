@@ -34,31 +34,32 @@ namespace AGHRPA
             if (Session["z"].ToString() == "kzna")
             {
                 Button1.Enabled = false;
-                Button2.Enabled = false;
-                Button3.Enabled = false;
-                Button10.Enabled = true;
+                Button8.Enabled = false;
+               // Button2.Enabled = false;
+          //      Button3.Enabled = false;
+              //  Button10.Enabled = true;
 
             }
             else if (Session["z"].ToString() == "mor")
             {
-                Button10.Enabled = false;
+         //       Button10.Enabled = false;
                 Button1.Enabled = true;
-                Button2.Enabled = true;
-                Button3.Enabled = false;
+           //     Button2.Enabled = true;
+            //    Button3.Enabled = false;
             }
             else if (Session["z"].ToString() == "kzna")
             {
-                Button10.Enabled = false;
-                Button1.Enabled = true;
-                Button2.Enabled = false;
-                Button3.Enabled = true;
+            //    Button10.Enabled = false;
+                Button1.Enabled = false;
+            //    Button2.Enabled = false;
+            //    Button3.Enabled = true;
             }
             else
             {
                 Button1.Enabled = false;
-                Button2.Enabled = false;
-                Button3.Enabled = false;
-                Button10.Enabled = false;
+              //  Button2.Enabled = false;
+              //  Button3.Enabled = false;
+              //  Button10.Enabled = false;
                 Session.Abandon();
                 Response.Redirect("index.aspx");
             }
@@ -98,29 +99,32 @@ namespace AGHRPA
             }
             else
             {
-                txtid.Text = "";
-                txtidop0.Text = "";
-                txtrname.Text = "";
-                txtradrs.Text = "";
-                txtrcat.Text = "";
-                txtrsrf.Text = "";
-                txtkrdon.Text = "";
-                txtdstnc.Text = "";
-                txtnkl.Text = "";
-                txtrdat.Text = "";
-                txtblncrcvd.Text = "";
-                txtvlue.Text = "";
-                grdrcvd.Visible = false;
-                //   btnrcv.Enabled = false;
-                txtkindpaynum.Text = "";
-                txtkindpaystring.Text = "";
-                txtnumorder.Text = "";
-                txtdatconvrt.Text = "";
-                txtblncrcvd.Text = "";
+                ClearText();
             }
 
         }
-
+        void ClearText()
+        {
+            txtid.Text = "";
+            txtidop0.Text = "";
+            txtrname.Text = "";
+            txtradrs.Text = "";
+            txtrcat.Text = "";
+            txtrsrf.Text = "";
+            txtkrdon.Text = "";
+            txtdstnc.Text = "";
+            txtnkl.Text = "";
+            txtrdat.Text = "";
+            txtblncrcvd.Text = "";
+            txtvlue.Text = "";
+            grdrcvd.Visible = false;
+            //   btnrcv.Enabled = false;
+            txtkindpaynum.Text = "";
+            txtkindpaystring.Text = "";
+            txtnumorder.Text = "";
+            txtdatconvrt.Text = "";
+            txtblncrcvd.Text = "";
+        }
         protected void Button10_Click(object sender, EventArgs e)
         {
 
@@ -133,46 +137,59 @@ namespace AGHRPA
             var d = db.KznaKass.FirstOrDefault(c => c.IdKzna == x);
             if (d != null)
             {
-
-                Esaldeleted E = new Esaldeleted()
+                var cop = db.CoponsHistory.FirstOrDefault(y => y.IdKzna == x);
+                if (cop == null)
                 {
-                    IdOp = d.IdOp,
-                    id = d.id,
-                    IdKzna = d.IdKzna,
-                    dat = d.dat,
-                    tim = d.tim,
-                    UserName = d.UserName,
-                    SrfCase = d.SrfCase,
-                    NkCase = d.NkCase,
-                    Cat = d.Cat,
-                    CatId = d.CatId,
-                
-                    MtrPrice = d.MtrPrice,
-                    Qunt = d.Qunt,
-                    total = d.total,
-                    kindpaystring = d.kindpaystring,
-                    kindpaynum = d.kindpaynum,
-                    ordernum = d.ordernum,
-                    datconvert = d.datconvert,
-                    bankname = d.bankname
-                    /* MorgaUser
-                     MgrKznaUser
-                     GMgrUser*/
-                };
+                    Class1 add = new Class1();
+                    add.AddEsaldeleted(d.IdKzna, int.Parse(d.id.ToString()), int.Parse(d.IdOp.ToString()), d.dat, d.tim, d.UserName, d.SrfCase, d.NkCase, int.Parse(d.CatId.ToString()), int.Parse(d.SecId.ToString()), d.Cat, decimal.Parse(d.MtrPrice.ToString()), decimal.Parse(d.Qunt.ToString()), decimal.Parse(d.total.ToString()), d.kindpaystring, int.Parse(d.kindpaynum.ToString()), d.ordernum, d.datconvert, d.bankname, Session["y"].ToString(), DateTime.Parse(DateTime.Now.ToShortDateString()), DateTime.Parse(DateTime.Now.ToShortTimeString()));
+
+                    /*  Esaldeleted E = new Esaldeleted()
+                      {
+                          IdOp = d.IdOp,
+                          id = d.id,
+                          IdKzna = d.IdKzna,
+                          dat = d.dat,
+                          tim = d.tim,
+                          UserName = d.UserName,
+                          SrfCase = d.SrfCase,
+                          NkCase = d.NkCase,
+                          Cat = d.Cat,
+                          CatId = d.CatId,
+
+                          MtrPrice = d.MtrPrice,
+                          Qunt = d.Qunt,
+                          total = d.total,
+                          kindpaystring = d.kindpaystring,
+                          kindpaynum = d.kindpaynum,
+                          ordernum = d.ordernum,
+                          datconvert = d.datconvert,
+                          bankname = d.bankname
+                          /* MorgaUser
+                           MgrKznaUser
+                           GMgrUser
+                      };
 
 
-                db.Esaldeleted.Add(E);
-                db.SaveChanges();
-             //   SqlCommand cmd = new SqlCommand();
-            //    SqlConnection conn = new SqlConnection("your connection string");
-                cmd.CommandText = "dbo.DeletCopons";
-                cmd.CommandType = CommandType.StoredProcedure;
-                cmd.Parameters.Add(new SqlParameter("@id", d.id));
-                cmd.Parameters.Add(new SqlParameter("@qunt", d.Qunt));
-                cmd.Parameters.Add(new SqlParameter("@IdKzna", d.IdKzna));
-                cmd.Parameters.Add(new SqlParameter("@IdOp", d.IdOp));
-                cmd.ExecuteNonQuery();
-                
+                      db.Esaldeleted.Add(E);
+                      db.SaveChanges();
+                  */
+
+                    SqlCommand cmd = new SqlCommand("DeletCopons", cn);
+                    cmd.CommandType = CommandType.StoredProcedure;
+                    cmd.CommandText = "dbo.DeletCopons";
+                    cmd.CommandType = CommandType.StoredProcedure;
+                    cmd.Parameters.Add(new SqlParameter("@id", d.id));
+                    cmd.Parameters.Add(new SqlParameter("@qunt", d.Qunt));
+                    cmd.Parameters.Add(new SqlParameter("@IdKzna", d.IdKzna));
+                    cmd.Parameters.Add(new SqlParameter("@IdOp", d.IdOp));
+                    cmd.ExecuteNonQuery();
+                    ClearText();
+                    Response.Write("<script> alert ('تم الحذف ')</script>");
+
+
+                }
+                else
+                { Response.Write("<script> alert ('لا يمكن الحذف لوجود بونات مصروفة لهذا الإيصال ')</script>"); }
             }
         }
     }

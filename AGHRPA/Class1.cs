@@ -14,7 +14,7 @@ namespace AGHRPA
     public class Class1
     {
        // public SqlConnection cn = new SqlConnection("Data Source=41.39.56.50;Initial Catalog=aghrpa32;Integrated Security=True");
-        public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=aghrpa;Persist Security Info=True;User ID=net;Password=NETwork2000");
+        public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=aghrpa32;Persist Security Info=True;User ID=net;Password=NETwork2000");
        
         public Class1()
         {
@@ -55,7 +55,7 @@ namespace AGHRPA
             cmd.ExecuteNonQuery();
             cn.Close();
         }
-        public void AddEsaldeleted(int IdKzna, int id, int IdOp, string dat, string tim, string UserName, string SrfCase, string NkCase, int CatId, int SecId, string Cat, decimal MtrPrice, decimal Qunt, decimal total, string kindpaystring, int kindpaynum, string ordernum, string datconvert, string bankname)
+        public void AddEsaldeleted(int IdKzna, int id, int IdOp, string dat, string tim, string UserName, string SrfCase, string NkCase, int CatId, int SecId, string Cat, decimal MtrPrice, decimal Qunt, decimal total, string kindpaystring, int kindpaynum, string ordernum, string datconvert, string bankname, string MorgaUser,DateTime DeletingDate,DateTime DeletingTime)
         {
 
             if (cn.State == ConnectionState.Closed)
@@ -84,6 +84,9 @@ namespace AGHRPA
             cmd.Parameters.AddWithValue("@ordernum", ordernum);
             cmd.Parameters.AddWithValue("@datconvert", datconvert);
             cmd.Parameters.AddWithValue("@bankname", bankname);
+            cmd.Parameters.AddWithValue("@MorgaUser", MorgaUser);
+            cmd.Parameters.AddWithValue("@DeletingDate", DeletingDate);
+            cmd.Parameters.AddWithValue("@DeletingTime", DeletingTime);
             cmd.ExecuteNonQuery();
             cn.Close();
         }

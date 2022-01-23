@@ -28,8 +28,22 @@ namespace AGHRPA
             throw new UnintentionalCodeFirstException();
         }
     
+        public DbSet<carts2> carts2 { get; set; }
+        public DbSet<Copons> Copons { get; set; }
+        public DbSet<CoponsHistory> CoponsHistory { get; set; }
         public DbSet<drivr> drivr { get; set; }
+        public DbSet<Esaldeleted> Esaldeleted { get; set; }
         public DbSet<koraptmp> koraptmp { get; set; }
+        public DbSet<KznaKass> KznaKass { get; set; }
+        public DbSet<qaas> qaas { get; set; }
+        public DbSet<QasCats> QasCats { get; set; }
+        public DbSet<QassOpp> QassOpp { get; set; }
+        public DbSet<QassOppDtls> QassOppDtls { get; set; }
+        public DbSet<QuntRsrvd> QuntRsrvd { get; set; }
+        public DbSet<Sections> Sections { get; set; }
+        public DbSet<sysdiagrams> sysdiagrams { get; set; }
+        public DbSet<TableMaxId> TableMaxId { get; set; }
+        public DbSet<TarifaKass> TarifaKass { get; set; }
         public DbSet<carlod> carlod { get; set; }
         public DbSet<collect> collect { get; set; }
         public DbSet<emp> emp { get; set; }
@@ -40,23 +54,12 @@ namespace AGHRPA
         public DbSet<prv> prv { get; set; }
         public DbSet<show_gt> show_gt { get; set; }
         public DbSet<tarifa> tarifa { get; set; }
-        public DbSet<sysdiagrams> sysdiagrams { get; set; }
-        public DbSet<QuntRsrvd> QuntRsrvd { get; set; }
-        public DbSet<QassOppDtls> QassOppDtls { get; set; }
-        public DbSet<TarifaKass> TarifaKass { get; set; }
-        public DbSet<KznaKass> KznaKass { get; set; }
-        public DbSet<QassOpp> QassOpp { get; set; }
-        public DbSet<CoponsView> CoponsView { get; set; }
-        public DbSet<QassView> QassView { get; set; }
-        public DbSet<qaas> qaas { get; set; }
-        public DbSet<QasCats> QasCats { get; set; }
-        public DbSet<Sections> Sections { get; set; }
-        public DbSet<TableMaxId> TableMaxId { get; set; }
+        public DbSet<CoponsHistoryView> CoponsHistoryView { get; set; }
         public DbSet<CoponsUCopHistory> CoponsUCopHistory { get; set; }
+        public DbSet<CoponsView> CoponsView { get; set; }
+        public DbSet<CopUnCopHstry> CopUnCopHstry { get; set; }
         public DbSet<KznaKasView> KznaKasView { get; set; }
-        public DbSet<Copons> Copons { get; set; }
-        public DbSet<CoponsHistory> CoponsHistory { get; set; }
-        public DbSet<Esaldeleted> Esaldeleted { get; set; }
+        public DbSet<QassView> QassView { get; set; }
     
         public virtual int Add_cart(Nullable<int> newid, Nullable<int> krt_id, string nam, string k_id, string plac, string adrs, string phon1, string phon2, Nullable<int> qunt, Nullable<int> num, string dat_esh, string n_esal, string nmc_elec, string stat)
         {
@@ -185,7 +188,7 @@ namespace AGHRPA
             return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_driver_car", namParameter, car_numParameter);
         }
     
-        public virtual int Add_ksyma(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> othrk, Nullable<int> othrg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv, string totalstring, Nullable<int> qunt)
+        public virtual int Add_ksyma(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> othrk, Nullable<int> othrg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv)
         {
             var idParameter = id.HasValue ?
                 new ObjectParameter("id", id) :
@@ -263,15 +266,7 @@ namespace AGHRPA
                 new ObjectParameter("prv", prv) :
                 new ObjectParameter("prv", typeof(string));
     
-            var totalstringParameter = totalstring != null ?
-                new ObjectParameter("totalstring", totalstring) :
-                new ObjectParameter("totalstring", typeof(string));
-    
-            var quntParameter = qunt.HasValue ?
-                new ObjectParameter("qunt", qunt) :
-                new ObjectParameter("qunt", typeof(int));
-    
-            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_ksyma", idParameter, namParameter, num_twParameter, knd_twParameter, watrkParameter, watrgParameter, shpkParameter, shpgParameter, drypakParameter, drypagParameter, nklkParameter, nklgParameter, frokkParameter, frokgParameter, othrkParameter, othrgParameter, smParameter, datParameter, prvParameter, totalstringParameter, quntParameter);
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_ksyma", idParameter, namParameter, num_twParameter, knd_twParameter, watrkParameter, watrgParameter, shpkParameter, shpgParameter, drypakParameter, drypagParameter, nklkParameter, nklgParameter, frokkParameter, frokgParameter, othrkParameter, othrgParameter, smParameter, datParameter, prvParameter);
         }
     
         public virtual int Add_ksyma2(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv)
@@ -416,6 +411,381 @@ namespace AGHRPA
         public virtual ObjectResult<Nullable<int>> qnt()
         {
             return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction<Nullable<int>>("qnt");
+        }
+    
+        public virtual int Add_cart2(Nullable<int> newid, Nullable<int> krt_id, string nam, string k_id, string plac, string adrs, string phon1, string phon2, Nullable<int> qunt, Nullable<int> num, string dat_esh, string n_esal, string nmc_elec, string stat, string user_nam, Nullable<int> centerId)
+        {
+            var newidParameter = newid.HasValue ?
+                new ObjectParameter("newid", newid) :
+                new ObjectParameter("newid", typeof(int));
+    
+            var krt_idParameter = krt_id.HasValue ?
+                new ObjectParameter("krt_id", krt_id) :
+                new ObjectParameter("krt_id", typeof(int));
+    
+            var namParameter = nam != null ?
+                new ObjectParameter("nam", nam) :
+                new ObjectParameter("nam", typeof(string));
+    
+            var k_idParameter = k_id != null ?
+                new ObjectParameter("k_id", k_id) :
+                new ObjectParameter("k_id", typeof(string));
+    
+            var placParameter = plac != null ?
+                new ObjectParameter("plac", plac) :
+                new ObjectParameter("plac", typeof(string));
+    
+            var adrsParameter = adrs != null ?
+                new ObjectParameter("adrs", adrs) :
+                new ObjectParameter("adrs", typeof(string));
+    
+            var phon1Parameter = phon1 != null ?
+                new ObjectParameter("phon1", phon1) :
+                new ObjectParameter("phon1", typeof(string));
+    
+            var phon2Parameter = phon2 != null ?
+                new ObjectParameter("phon2", phon2) :
+                new ObjectParameter("phon2", typeof(string));
+    
+            var quntParameter = qunt.HasValue ?
+                new ObjectParameter("qunt", qunt) :
+                new ObjectParameter("qunt", typeof(int));
+    
+            var numParameter = num.HasValue ?
+                new ObjectParameter("num", num) :
+                new ObjectParameter("num", typeof(int));
+    
+            var dat_eshParameter = dat_esh != null ?
+                new ObjectParameter("dat_esh", dat_esh) :
+                new ObjectParameter("dat_esh", typeof(string));
+    
+            var n_esalParameter = n_esal != null ?
+                new ObjectParameter("n_esal", n_esal) :
+                new ObjectParameter("n_esal", typeof(string));
+    
+            var nmc_elecParameter = nmc_elec != null ?
+                new ObjectParameter("nmc_elec", nmc_elec) :
+                new ObjectParameter("nmc_elec", typeof(string));
+    
+            var statParameter = stat != null ?
+                new ObjectParameter("stat", stat) :
+                new ObjectParameter("stat", typeof(string));
+    
+            var user_namParameter = user_nam != null ?
+                new ObjectParameter("user_nam", user_nam) :
+                new ObjectParameter("user_nam", typeof(string));
+    
+            var centerIdParameter = centerId.HasValue ?
+                new ObjectParameter("CenterId", centerId) :
+                new ObjectParameter("CenterId", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_cart2", newidParameter, krt_idParameter, namParameter, k_idParameter, placParameter, adrsParameter, phon1Parameter, phon2Parameter, quntParameter, numParameter, dat_eshParameter, n_esalParameter, nmc_elecParameter, statParameter, user_namParameter, centerIdParameter);
+        }
+    
+        public virtual int Add_ksyma3(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> othrk, Nullable<int> othrg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv, string totalstring, Nullable<int> qunt)
+        {
+            var idParameter = id.HasValue ?
+                new ObjectParameter("id", id) :
+                new ObjectParameter("id", typeof(int));
+    
+            var namParameter = nam != null ?
+                new ObjectParameter("nam", nam) :
+                new ObjectParameter("nam", typeof(string));
+    
+            var num_twParameter = num_tw != null ?
+                new ObjectParameter("num_tw", num_tw) :
+                new ObjectParameter("num_tw", typeof(string));
+    
+            var knd_twParameter = knd_tw.HasValue ?
+                new ObjectParameter("knd_tw", knd_tw) :
+                new ObjectParameter("knd_tw", typeof(int));
+    
+            var watrkParameter = watrk.HasValue ?
+                new ObjectParameter("watrk", watrk) :
+                new ObjectParameter("watrk", typeof(double));
+    
+            var watrgParameter = watrg.HasValue ?
+                new ObjectParameter("watrg", watrg) :
+                new ObjectParameter("watrg", typeof(int));
+    
+            var shpkParameter = shpk.HasValue ?
+                new ObjectParameter("shpk", shpk) :
+                new ObjectParameter("shpk", typeof(double));
+    
+            var shpgParameter = shpg.HasValue ?
+                new ObjectParameter("shpg", shpg) :
+                new ObjectParameter("shpg", typeof(int));
+    
+            var drypakParameter = drypak.HasValue ?
+                new ObjectParameter("drypak", drypak) :
+                new ObjectParameter("drypak", typeof(double));
+    
+            var drypagParameter = drypag.HasValue ?
+                new ObjectParameter("drypag", drypag) :
+                new ObjectParameter("drypag", typeof(int));
+    
+            var nklkParameter = nklk.HasValue ?
+                new ObjectParameter("nklk", nklk) :
+                new ObjectParameter("nklk", typeof(double));
+    
+            var nklgParameter = nklg.HasValue ?
+                new ObjectParameter("nklg", nklg) :
+                new ObjectParameter("nklg", typeof(int));
+    
+            var frokkParameter = frokk.HasValue ?
+                new ObjectParameter("frokk", frokk) :
+                new ObjectParameter("frokk", typeof(double));
+    
+            var frokgParameter = frokg.HasValue ?
+                new ObjectParameter("frokg", frokg) :
+                new ObjectParameter("frokg", typeof(int));
+    
+            var othrkParameter = othrk.HasValue ?
+                new ObjectParameter("othrk", othrk) :
+                new ObjectParameter("othrk", typeof(double));
+    
+            var othrgParameter = othrg.HasValue ?
+                new ObjectParameter("othrg", othrg) :
+                new ObjectParameter("othrg", typeof(int));
+    
+            var smParameter = sm.HasValue ?
+                new ObjectParameter("sm", sm) :
+                new ObjectParameter("sm", typeof(double));
+    
+            var datParameter = dat.HasValue ?
+                new ObjectParameter("dat", dat) :
+                new ObjectParameter("dat", typeof(System.DateTime));
+    
+            var prvParameter = prv != null ?
+                new ObjectParameter("prv", prv) :
+                new ObjectParameter("prv", typeof(string));
+    
+            var totalstringParameter = totalstring != null ?
+                new ObjectParameter("totalstring", totalstring) :
+                new ObjectParameter("totalstring", typeof(string));
+    
+            var quntParameter = qunt.HasValue ?
+                new ObjectParameter("qunt", qunt) :
+                new ObjectParameter("qunt", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_ksyma3", idParameter, namParameter, num_twParameter, knd_twParameter, watrkParameter, watrgParameter, shpkParameter, shpgParameter, drypakParameter, drypagParameter, nklkParameter, nklgParameter, frokkParameter, frokgParameter, othrkParameter, othrgParameter, smParameter, datParameter, prvParameter, totalstringParameter, quntParameter);
+        }
+    
+        public virtual int DeletCopons(Nullable<int> idKzna, Nullable<int> idOp, Nullable<int> id, Nullable<int> qunt)
+        {
+            var idKznaParameter = idKzna.HasValue ?
+                new ObjectParameter("IdKzna", idKzna) :
+                new ObjectParameter("IdKzna", typeof(int));
+    
+            var idOpParameter = idOp.HasValue ?
+                new ObjectParameter("IdOp", idOp) :
+                new ObjectParameter("IdOp", typeof(int));
+    
+            var idParameter = id.HasValue ?
+                new ObjectParameter("id", id) :
+                new ObjectParameter("id", typeof(int));
+    
+            var quntParameter = qunt.HasValue ?
+                new ObjectParameter("qunt", qunt) :
+                new ObjectParameter("qunt", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("DeletCopons", idKznaParameter, idOpParameter, idParameter, quntParameter);
+        }
+    
+        public virtual int Esaldeletedst(Nullable<int> idKzna, Nullable<int> id, Nullable<int> idOp, string dat, string tim, string userName, string srfCase, string nkCase, Nullable<int> catId, Nullable<int> secId, string cat, Nullable<decimal> mtrPrice, Nullable<decimal> qunt, Nullable<decimal> total, string kindpaystring, Nullable<int> kindpaynum, string ordernum, string datconvert, string bankname, string morgaUser, string mgrKznaUser, string gMgrUser)
+        {
+            var idKznaParameter = idKzna.HasValue ?
+                new ObjectParameter("IdKzna", idKzna) :
+                new ObjectParameter("IdKzna", typeof(int));
+    
+            var idParameter = id.HasValue ?
+                new ObjectParameter("id", id) :
+                new ObjectParameter("id", typeof(int));
+    
+            var idOpParameter = idOp.HasValue ?
+                new ObjectParameter("IdOp", idOp) :
+                new ObjectParameter("IdOp", typeof(int));
+    
+            var datParameter = dat != null ?
+                new ObjectParameter("dat", dat) :
+                new ObjectParameter("dat", typeof(string));
+    
+            var timParameter = tim != null ?
+                new ObjectParameter("tim", tim) :
+                new ObjectParameter("tim", typeof(string));
+    
+            var userNameParameter = userName != null ?
+                new ObjectParameter("UserName", userName) :
+                new ObjectParameter("UserName", typeof(string));
+    
+            var srfCaseParameter = srfCase != null ?
+                new ObjectParameter("SrfCase", srfCase) :
+                new ObjectParameter("SrfCase", typeof(string));
+    
+            var nkCaseParameter = nkCase != null ?
+                new ObjectParameter("NkCase", nkCase) :
+                new ObjectParameter("NkCase", typeof(string));
+    
+            var catIdParameter = catId.HasValue ?
+                new ObjectParameter("CatId", catId) :
+                new ObjectParameter("CatId", typeof(int));
+    
+            var secIdParameter = secId.HasValue ?
+                new ObjectParameter("SecId", secId) :
+                new ObjectParameter("SecId", typeof(int));
+    
+            var catParameter = cat != null ?
+                new ObjectParameter("Cat", cat) :
+                new ObjectParameter("Cat", typeof(string));
+    
+            var mtrPriceParameter = mtrPrice.HasValue ?
+                new ObjectParameter("MtrPrice", mtrPrice) :
+                new ObjectParameter("MtrPrice", typeof(decimal));
+    
+            var quntParameter = qunt.HasValue ?
+                new ObjectParameter("Qunt", qunt) :
+                new ObjectParameter("Qunt", typeof(decimal));
+    
+            var totalParameter = total.HasValue ?
+                new ObjectParameter("total", total) :
+                new ObjectParameter("total", typeof(decimal));
+    
+            var kindpaystringParameter = kindpaystring != null ?
+                new ObjectParameter("kindpaystring", kindpaystring) :
+                new ObjectParameter("kindpaystring", typeof(string));
+    
+            var kindpaynumParameter = kindpaynum.HasValue ?
+                new ObjectParameter("kindpaynum", kindpaynum) :
+                new ObjectParameter("kindpaynum", typeof(int));
+    
+            var ordernumParameter = ordernum != null ?
+                new ObjectParameter("ordernum", ordernum) :
+                new ObjectParameter("ordernum", typeof(string));
+    
+            var datconvertParameter = datconvert != null ?
+                new ObjectParameter("datconvert", datconvert) :
+                new ObjectParameter("datconvert", typeof(string));
+    
+            var banknameParameter = bankname != null ?
+                new ObjectParameter("bankname", bankname) :
+                new ObjectParameter("bankname", typeof(string));
+    
+            var morgaUserParameter = morgaUser != null ?
+                new ObjectParameter("MorgaUser", morgaUser) :
+                new ObjectParameter("MorgaUser", typeof(string));
+    
+            var mgrKznaUserParameter = mgrKznaUser != null ?
+                new ObjectParameter("MgrKznaUser", mgrKznaUser) :
+                new ObjectParameter("MgrKznaUser", typeof(string));
+    
+            var gMgrUserParameter = gMgrUser != null ?
+                new ObjectParameter("GMgrUser", gMgrUser) :
+                new ObjectParameter("GMgrUser", typeof(string));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Esaldeletedst", idKznaParameter, idParameter, idOpParameter, datParameter, timParameter, userNameParameter, srfCaseParameter, nkCaseParameter, catIdParameter, secIdParameter, catParameter, mtrPriceParameter, quntParameter, totalParameter, kindpaystringParameter, kindpaynumParameter, ordernumParameter, datconvertParameter, banknameParameter, morgaUserParameter, mgrKznaUserParameter, gMgrUserParameter);
+        }
+    
+        public virtual int sp_alterdiagram(string diagramname, Nullable<int> owner_id, Nullable<int> version, byte[] definition)
+        {
+            var diagramnameParameter = diagramname != null ?
+                new ObjectParameter("diagramname", diagramname) :
+                new ObjectParameter("diagramname", typeof(string));
+    
+            var owner_idParameter = owner_id.HasValue ?
+                new ObjectParameter("owner_id", owner_id) :
+                new ObjectParameter("owner_id", typeof(int));
+    
+            var versionParameter = version.HasValue ?
+                new ObjectParameter("version", version) :
+                new ObjectParameter("version", typeof(int));
+    
+            var definitionParameter = definition != null ?
+                new ObjectParameter("definition", definition) :
+                new ObjectParameter("definition", typeof(byte[]));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("sp_alterdiagram", diagramnameParameter, owner_idParameter, versionParameter, definitionParameter);
+        }
+    
+        public virtual int sp_creatediagram(string diagramname, Nullable<int> owner_id, Nullable<int> version, byte[] definition)
+        {
+            var diagramnameParameter = diagramname != null ?
+                new ObjectParameter("diagramname", diagramname) :
+                new ObjectParameter("diagramname", typeof(string));
+    
+            var owner_idParameter = owner_id.HasValue ?
+                new ObjectParameter("owner_id", owner_id) :
+                new ObjectParameter("owner_id", typeof(int));
+    
+            var versionParameter = version.HasValue ?
+                new ObjectParameter("version", version) :
+                new ObjectParameter("version", typeof(int));
+    
+            var definitionParameter = definition != null ?
+                new ObjectParameter("definition", definition) :
+                new ObjectParameter("definition", typeof(byte[]));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("sp_creatediagram", diagramnameParameter, owner_idParameter, versionParameter, definitionParameter);
+        }
+    
+        public virtual int sp_dropdiagram(string diagramname, Nullable<int> owner_id)
+        {
+            var diagramnameParameter = diagramname != null ?
+                new ObjectParameter("diagramname", diagramname) :
+                new ObjectParameter("diagramname", typeof(string));
+    
+            var owner_idParameter = owner_id.HasValue ?
+                new ObjectParameter("owner_id", owner_id) :
+                new ObjectParameter("owner_id", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("sp_dropdiagram", diagramnameParameter, owner_idParameter);
+        }
+    
+        public virtual ObjectResult<sp_helpdiagramdefinition_Result> sp_helpdiagramdefinition(string diagramname, Nullable<int> owner_id)
+        {
+            var diagramnameParameter = diagramname != null ?
+                new ObjectParameter("diagramname", diagramname) :
+                new ObjectParameter("diagramname", typeof(string));
+    
+            var owner_idParameter = owner_id.HasValue ?
+                new ObjectParameter("owner_id", owner_id) :
+                new ObjectParameter("owner_id", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction<sp_helpdiagramdefinition_Result>("sp_helpdiagramdefinition", diagramnameParameter, owner_idParameter);
+        }
+    
+        public virtual ObjectResult<sp_helpdiagrams_Result> sp_helpdiagrams(string diagramname, Nullable<int> owner_id)
+        {
+            var diagramnameParameter = diagramname != null ?
+                new ObjectParameter("diagramname", diagramname) :
+                new ObjectParameter("diagramname", typeof(string));
+    
+            var owner_idParameter = owner_id.HasValue ?
+                new ObjectParameter("owner_id", owner_id) :
+                new ObjectParameter("owner_id", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction<sp_helpdiagrams_Result>("sp_helpdiagrams", diagramnameParameter, owner_idParameter);
+        }
+    
+        public virtual int sp_renamediagram(string diagramname, Nullable<int> owner_id, string new_diagramname)
+        {
+            var diagramnameParameter = diagramname != null ?
+                new ObjectParameter("diagramname", diagramname) :
+                new ObjectParameter("diagramname", typeof(string));
+    
+            var owner_idParameter = owner_id.HasValue ?
+                new ObjectParameter("owner_id", owner_id) :
+                new ObjectParameter("owner_id", typeof(int));
+    
+            var new_diagramnameParameter = new_diagramname != null ?
+                new ObjectParameter("new_diagramname", new_diagramname) :
+                new ObjectParameter("new_diagramname", typeof(string));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("sp_renamediagram", diagramnameParameter, owner_idParameter, new_diagramnameParameter);
+        }
+    
+        public virtual int sp_upgraddiagrams()
+        {
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("sp_upgraddiagrams");
         }
     }
 }

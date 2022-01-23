@@ -16,9 +16,9 @@ namespace AGHRPA
     {
         public qaas()
         {
-            this.QassOpp = new HashSet<QassOpp>();
             this.Copons = new HashSet<Copons>();
             this.CoponsHistory = new HashSet<CoponsHistory>();
+            this.QassOpp = new HashSet<QassOpp>();
         }
     
         public int id { get; set; }
@@ -32,9 +32,9 @@ namespace AGHRPA
         public Nullable<double> blnc { get; set; }
         public string phon { get; set; }
     
-        public virtual QasCats QasCats { get; set; }
-        public virtual ICollection<QassOpp> QassOpp { get; set; }
         public virtual ICollection<Copons> Copons { get; set; }
         public virtual ICollection<CoponsHistory> CoponsHistory { get; set; }
+        public virtual QasCats QasCats { get; set; }
+        public virtual ICollection<QassOpp> QassOpp { get; set; }
     }
 }

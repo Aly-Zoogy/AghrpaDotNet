@@ -16,10 +16,10 @@ namespace AGHRPA
     {
         public QassOpp()
         {
-            this.QassOppDtls = new HashSet<QassOppDtls>();
-            this.QuntRsrvd = new HashSet<QuntRsrvd>();
             this.Copons = new HashSet<Copons>();
             this.CoponsHistory = new HashSet<CoponsHistory>();
+            this.QassOppDtls = new HashSet<QassOppDtls>();
+            this.QuntRsrvd = new HashSet<QuntRsrvd>();
         }
     
         public int IdOp { get; set; }
@@ -46,10 +46,10 @@ namespace AGHRPA
         public string datconvert { get; set; }
         public string bankname { get; set; }
     
-        public virtual ICollection<QassOppDtls> QassOppDtls { get; set; }
-        public virtual ICollection<QuntRsrvd> QuntRsrvd { get; set; }
-        public virtual qaas qaas { get; set; }
         public virtual ICollection<Copons> Copons { get; set; }
         public virtual ICollection<CoponsHistory> CoponsHistory { get; set; }
+        public virtual qaas qaas { get; set; }
+        public virtual ICollection<QassOppDtls> QassOppDtls { get; set; }
+        public virtual ICollection<QuntRsrvd> QuntRsrvd { get; set; }
     }
 }

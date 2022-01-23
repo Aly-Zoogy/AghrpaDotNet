@@ -28,6 +28,8 @@ namespace AGHRPA
         public string UserName { get; set; }
         public string SrfCase { get; set; }
         public string NkCase { get; set; }
+        public Nullable<int> CatId { get; set; }
+        public Nullable<int> SecId { get; set; }
         public string Cat { get; set; }
         public Nullable<decimal> MtrPrice { get; set; }
         public Nullable<decimal> Qunt { get; set; }
@@ -39,8 +41,6 @@ namespace AGHRPA
         public Nullable<decimal> tax { get; set; }
         public Nullable<decimal> frok { get; set; }
         public Nullable<decimal> total { get; set; }
-        public Nullable<int> CatId { get; set; }
-        public Nullable<int> SecId { get; set; }
         public Nullable<int> pound { get; set; }
         public Nullable<int> cent { get; set; }
         public string totalstring { get; set; }

@@ -216,6 +216,9 @@
     <Compile Include="carlod.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
+    <Compile Include="carts2.cs">
+      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    </Compile>
     <Compile Include="Class1.cs" />
     <Compile Include="collect.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
@@ -232,10 +235,16 @@
     <Compile Include="CoponsHistory.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
+    <Compile Include="CoponsHistoryView.cs">
+      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    </Compile>
     <Compile Include="CoponsUCopHistory.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
     <Compile Include="CoponsView.cs">
+      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CopUnCopHstry.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
     <Compile Include="CrystalReport1.cs">
@@ -595,6 +604,12 @@
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
     <Compile Include="show_gt.cs">
+      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="sp_helpdiagramdefinition_Result.cs">
+      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="sp_helpdiagrams_Result.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
     <Compile Include="sysdiagrams.cs">

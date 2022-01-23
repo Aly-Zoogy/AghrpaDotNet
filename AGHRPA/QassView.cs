@@ -19,7 +19,7 @@ namespace AGHRPA
         public string adrs { get; set; }
         public int CatId { get; set; }
         public string Cat { get; set; }
-        public int SecId { get; set; }
+        public Nullable<int> SecId { get; set; }
         public string SecName { get; set; }
         public string krdon { get; set; }
         public Nullable<decimal> dstnc { get; set; }

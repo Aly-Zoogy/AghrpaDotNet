@@ -24,15 +24,5 @@ namespace AGHRPA
         public string DatHgz { get; set; }
         public Nullable<bool> srf { get; set; }
         public string DatSrf { get; set; }
-        public int IdCounter { get; set; }
-        public Nullable<int> prvblnc { get; set; }
-        public Nullable<int> crntblnc { get; set; }
-        public Nullable<System.DateTime> DateHgz { get; set; }
-        public Nullable<System.DateTime> DateSrf { get; set; }
-        public string Mnfth { get; set; }
-        public Nullable<int> NklKind { get; set; }
-        public string CarNum { get; set; }
-        public Nullable<System.TimeSpan> tim_srf { get; set; }
-        public Nullable<int> review { get; set; }
     }
 }
