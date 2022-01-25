@@ -192,5 +192,13 @@ namespace AGHRPA
                 { Response.Write("<script> alert ('لا يمكن الحذف لوجود بونات مصروفة لهذا الإيصال ')</script>"); }
             }
         }
+
+        protected void LinkButton1_Click(object sender, EventArgs e)
+        {
+            if (Convert.ToString(Session["z"]) == "mor")
+            {
+                Response.Redirect("morga.aspx");
+            }
+        }
     }
 }

@@ -13,12 +13,16 @@ namespace AGHRPA
         string btn;
         protected void Page_Load(object sender, EventArgs e)
         {
+            if (Page.Request.UrlReferrer == null)
+            {
+                Response.Redirect("index.aspx");
+            }
             if (Convert.ToString(Session["z"]) != "mor")
             {
                 Session.Abandon();
                 Response.Redirect("index.aspx");
             }
-            if (Convert.ToString(Session["x"]) == "morga")
+            if (Convert.ToString(Session["x"]) == "morga" || Convert.ToString(Session["x"]) == "morgaa")
             {
                 Panel2.Enabled = true;
                 Panel5.Enabled = false;
@@ -113,7 +117,10 @@ namespace AGHRPA
 
         protected void LinkButton4_Click(object sender, EventArgs e)
         {
-            Response.Redirect("~/deletesal.aspx");
+            if (Convert.ToString(Session["x"]) == "morgaa")
+            { Response.Redirect("~/deletesal.aspx"); }
+            else
+            { Response.Write("<script> alert ('غير مسموح لهذا الحساب بإجراء عمليات حذف ')</script>"); }
         }
     }
 }

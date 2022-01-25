@@ -18,6 +18,10 @@
     <asp:Panel ID="Panel1" runat="server" BackColor="#DFDFDF">
     <table align="center" class="style3" dir="rtl">
         <tr><td colspan="3" align="center" class="auto-style1" bgcolor="#DFDFDF">حـــــذف إيـصــــال خــاص</td></tr>
+            <tr><td align="left" colspan="3"  bgcolor="#DFDFDF">
+                <asp:LinkButton ID="LinkButton1" runat="server" OnClick="LinkButton1_Click"> &lt;&lt;=back</asp:LinkButton>
+            </td>
+        </tr>
         <tr>
             <td colspan="3">
                  <table align="center" class="style3" dir="rtl">
