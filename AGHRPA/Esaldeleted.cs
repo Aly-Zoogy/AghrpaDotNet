@@ -35,6 +35,8 @@ namespace AGHRPA
         public string datconvert { get; set; }
         public string bankname { get; set; }
         public string MorgaUser { get; set; }
+        public Nullable<System.DateTime> DeletingDate { get; set; }
+        public Nullable<System.TimeSpan> DeletingTime { get; set; }
         public string MgrKznaUser { get; set; }
         public string GMgrUser { get; set; }
     }

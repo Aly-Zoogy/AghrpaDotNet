@@ -17,6 +17,5 @@ namespace AGHRPA
         public int id { get; set; }
         public string dep { get; set; }
         public string name { get; set; }
-        public Nullable<int> CenterId { get; set; }
     }
 }

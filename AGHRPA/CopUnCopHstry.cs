@@ -32,5 +32,7 @@ namespace AGHRPA
         public string Mnfth { get; set; }
         public Nullable<int> NklKind { get; set; }
         public string CarNum { get; set; }
+        public Nullable<System.TimeSpan> tim_srf { get; set; }
+        public Nullable<int> review { get; set; }
     }
 }

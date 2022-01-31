@@ -12,6 +12,7 @@ namespace AGHRPA
 {
     public partial class mnafth3 : System.Web.UI.Page
     {
+        aghrpaEntities1 db = new aghrpaEntities1();
         static Class1 add = new Class1();
         SqlConnection cnn = add.cn;
         SqlDataReader dr;
@@ -311,7 +312,41 @@ namespace AGHRPA
             Button5.Enabled = false;
             MultiView1.ActiveViewIndex = 0;
         }
+        void CartUpdated()
+        {
+            int x = int.Parse(TextBox1.Text);
 
+            var d = db.carts2.FirstOrDefault(c => c.newid == x);
+            if (d != null)
+            {
+                CartsUpdated u = new CartsUpdated()
+                {
+                    newid = d.newid,
+                    krt_id = d.krt_id,
+                    nam = d.nam,
+                    k_id = d.k_id,
+                    plac = d.plac,
+                    adrs = d.adrs,
+                    phon1 = d.phon1,
+                    phon2 = d.phon2,
+                    qunt = d.qunt,
+                    num = d.num,
+                    dat_esh = d.dat_esh,
+                    n_esal = d.n_esal,
+                    nmc_elec = d.nmc_elec,
+                    stat = d.stat,
+                    allow = d.allow,
+                    UserUpdate = d.user_nam,
+                    CenterId = d.CenterId
+                   
+
+                };
+
+
+                db.CartsUpdated.Add(u);
+                db.SaveChanges();
+            }
+        }
         protected void Page_UnLoad(object sender, EventArgs e)
         {
             if (cnn.State == ConnectionState.Open)
@@ -362,3 +397,4 @@ namespace AGHRPA
         }  
     }
 }
+ 

@@ -28,53 +28,6 @@
     <FunctionImportMapping FunctionImportName="Add_ksyma3" FunctionName="aghrpaModel.Store.Add_ksyma3" />
     <FunctionImportMapping FunctionImportName="DeletCopons" FunctionName="aghrpaModel.Store.DeletCopons" />
     <FunctionImportMapping FunctionImportName="Esaldeletedst" FunctionName="aghrpaModel.Store.Esaldeletedst" />
-    <FunctionImportMapping FunctionImportName="sp_alterdiagram" FunctionName="aghrpaModel.Store.sp_alterdiagram" />
-    <FunctionImportMapping FunctionImportName="sp_creatediagram" FunctionName="aghrpaModel.Store.sp_creatediagram" />
-    <FunctionImportMapping FunctionImportName="sp_dropdiagram" FunctionName="aghrpaModel.Store.sp_dropdiagram" />
-    <FunctionImportMapping FunctionImportName="sp_helpdiagramdefinition" FunctionName="aghrpaModel.Store.sp_helpdiagramdefinition">
-      <ResultMapping>
-        <ComplexTypeMapping TypeName="aghrpaModel.sp_helpdiagramdefinition_Result">
-          <ScalarProperty Name="version" ColumnName="version" />
-          <ScalarProperty Name="definition" ColumnName="definition" />
-        </ComplexTypeMapping>
-      </ResultMapping>
-    </FunctionImportMapping>
-    <FunctionImportMapping FunctionImportName="sp_helpdiagrams" FunctionName="aghrpaModel.Store.sp_helpdiagrams">
-      <ResultMapping>
-        <ComplexTypeMapping TypeName="aghrpaModel.sp_helpdiagrams_Result">
-          <ScalarProperty Name="Database" ColumnName="Database" />
-          <ScalarProperty Name="Name" ColumnName="Name" />
-          <ScalarProperty Name="ID" ColumnName="ID" />
-          <ScalarProperty Name="Owner" ColumnName="Owner" />
-          <ScalarProperty Name="OwnerID" ColumnName="OwnerID" />
-        </ComplexTypeMapping>
-      </ResultMapping>
-    </FunctionImportMapping>
-    <FunctionImportMapping FunctionImportName="sp_renamediagram" FunctionName="aghrpaModel.Store.sp_renamediagram" />
-    <FunctionImportMapping FunctionImportName="sp_upgraddiagrams" FunctionName="aghrpaModel.Store.sp_upgraddiagrams" />
-    <EntitySetMapping Name="carts2">
-      <EntityTypeMapping TypeName="aghrpaModel.carts2">
-        <MappingFragment StoreEntitySet="carts2">
-          <ScalarProperty Name="CenterId" ColumnName="CenterId" />
-          <ScalarProperty Name="user_nam" ColumnName="user_nam" />
-          <ScalarProperty Name="allow" ColumnName="allow" />
-          <ScalarProperty Name="stat" ColumnName="stat" />
-          <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
-          <ScalarProperty Name="n_esal" ColumnName="n_esal" />
-          <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
-          <ScalarProperty Name="num" ColumnName="num" />
-          <ScalarProperty Name="qunt" ColumnName="qunt" />
-          <ScalarProperty Name="phon2" ColumnName="phon2" />
-          <ScalarProperty Name="phon1" ColumnName="phon1" />
-          <ScalarProperty Name="adrs" ColumnName="adrs" />
-          <ScalarProperty Name="plac" ColumnName="plac" />
-          <ScalarProperty Name="k_id" ColumnName="k_id" />
-          <ScalarProperty Name="nam" ColumnName="nam" />
-          <ScalarProperty Name="krt_id" ColumnName="krt_id" />
-          <ScalarProperty Name="newid" ColumnName="newid" />
-        </MappingFragment>
-      </EntityTypeMapping>
-    </EntitySetMapping>
     <EntitySetMapping Name="Copons">
       <EntityTypeMapping TypeName="aghrpaModel.Copons">
         <MappingFragment StoreEntitySet="Copons">
@@ -141,6 +94,8 @@
         <MappingFragment StoreEntitySet="Esaldeleted">
           <ScalarProperty Name="GMgrUser" ColumnName="GMgrUser" />
           <ScalarProperty Name="MgrKznaUser" ColumnName="MgrKznaUser" />
+          <ScalarProperty Name="DeletingTime" ColumnName="DeletingTime" />
+          <ScalarProperty Name="DeletingDate" ColumnName="DeletingDate" />
           <ScalarProperty Name="MorgaUser" ColumnName="MorgaUser" />
           <ScalarProperty Name="bankname" ColumnName="bankname" />
           <ScalarProperty Name="datconvert" ColumnName="datconvert" />
@@ -315,17 +270,6 @@
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
-    <EntitySetMapping Name="sysdiagrams">
-      <EntityTypeMapping TypeName="aghrpaModel.sysdiagrams">
-        <MappingFragment StoreEntitySet="sysdiagrams">
-          <ScalarProperty Name="definition" ColumnName="definition" />
-          <ScalarProperty Name="version" ColumnName="version" />
-          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
-          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
-          <ScalarProperty Name="name" ColumnName="name" />
-        </MappingFragment>
-      </EntityTypeMapping>
-    </EntitySetMapping>
     <EntitySetMapping Name="TableMaxId">
       <EntityTypeMapping TypeName="aghrpaModel.TableMaxId">
         <MappingFragment StoreEntitySet="TableMaxId">
@@ -360,6 +304,32 @@
           <ScalarProperty Name="qunt" ColumnName="qunt" />
           <ScalarProperty Name="lod" ColumnName="lod" />
           <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CartsUpdated">
+      <EntityTypeMapping TypeName="aghrpaModel.CartsUpdated">
+        <MappingFragment StoreEntitySet="CartsUpdated">
+          <ScalarProperty Name="TimeUpdate" ColumnName="TimeUpdate" />
+          <ScalarProperty Name="DateUpdate" ColumnName="DateUpdate" />
+          <ScalarProperty Name="CenterId" ColumnName="CenterId" />
+          <ScalarProperty Name="UserUpdate" ColumnName="UserUpdate" />
+          <ScalarProperty Name="allow" ColumnName="allow" />
+          <ScalarProperty Name="stat" ColumnName="stat" />
+          <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
+          <ScalarProperty Name="n_esal" ColumnName="n_esal" />
+          <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
+          <ScalarProperty Name="num" ColumnName="num" />
+          <ScalarProperty Name="qunt" ColumnName="qunt" />
+          <ScalarProperty Name="phon2" ColumnName="phon2" />
+          <ScalarProperty Name="phon1" ColumnName="phon1" />
+          <ScalarProperty Name="adrs" ColumnName="adrs" />
+          <ScalarProperty Name="plac" ColumnName="plac" />
+          <ScalarProperty Name="k_id" ColumnName="k_id" />
+          <ScalarProperty Name="nam" ColumnName="nam" />
+          <ScalarProperty Name="krt_id" ColumnName="krt_id" />
+          <ScalarProperty Name="newid" ColumnName="newid" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
@@ -468,7 +438,6 @@
     <EntitySetMapping Name="emp">
       <EntityTypeMapping TypeName="aghrpaModel.emp">
         <MappingFragment StoreEntitySet="emp">
-          <ScalarProperty Name="CenterId" ColumnName="CenterId" />
           <ScalarProperty Name="name" ColumnName="name" />
           <ScalarProperty Name="dep" ColumnName="dep" />
           <ScalarProperty Name="id" ColumnName="id" />
@@ -603,16 +572,26 @@
     <EntitySetMapping Name="CoponsUCopHistory">
       <EntityTypeMapping TypeName="aghrpaModel.CoponsUCopHistory">
         <MappingFragment StoreEntitySet="CoponsUCopHistory">
+          <ScalarProperty Name="review" ColumnName="review" />
+          <ScalarProperty Name="tim_srf" ColumnName="tim_srf" />
+          <ScalarProperty Name="CarNum" ColumnName="CarNum" />
+          <ScalarProperty Name="NklKind" ColumnName="NklKind" />
+          <ScalarProperty Name="Mnfth" ColumnName="Mnfth" />
+          <ScalarProperty Name="DateSrf" ColumnName="DateSrf" />
           <ScalarProperty Name="DatSrf" ColumnName="DatSrf" />
           <ScalarProperty Name="srf" ColumnName="srf" />
+          <ScalarProperty Name="DateHgz" ColumnName="DateHgz" />
           <ScalarProperty Name="DatHgz" ColumnName="DatHgz" />
+          <ScalarProperty Name="crntblnc" ColumnName="crntblnc" />
           <ScalarProperty Name="qunt" ColumnName="qunt" />
+          <ScalarProperty Name="prvblnc" ColumnName="prvblnc" />
           <ScalarProperty Name="SecId" ColumnName="SecId" />
           <ScalarProperty Name="CatId" ColumnName="CatId" />
           <ScalarProperty Name="id" ColumnName="id" />
           <ScalarProperty Name="IdCopon" ColumnName="IdCopon" />
           <ScalarProperty Name="IdOp" ColumnName="IdOp" />
           <ScalarProperty Name="IdKzna" ColumnName="IdKzna" />
+          <ScalarProperty Name="IdCounter" ColumnName="IdCounter" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
@@ -646,6 +625,8 @@
     <EntitySetMapping Name="CopUnCopHstry">
       <EntityTypeMapping TypeName="aghrpaModel.CopUnCopHstry">
         <MappingFragment StoreEntitySet="CopUnCopHstry">
+          <ScalarProperty Name="review" ColumnName="review" />
+          <ScalarProperty Name="tim_srf" ColumnName="tim_srf" />
           <ScalarProperty Name="CarNum" ColumnName="CarNum" />
           <ScalarProperty Name="NklKind" ColumnName="NklKind" />
           <ScalarProperty Name="Mnfth" ColumnName="Mnfth" />
@@ -718,6 +699,29 @@
           <ScalarProperty Name="adrs" ColumnName="adrs" />
           <ScalarProperty Name="nam" ColumnName="nam" />
           <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="carts2">
+      <EntityTypeMapping TypeName="aghrpaModel.carts2">
+        <MappingFragment StoreEntitySet="carts2">
+          <ScalarProperty Name="CenterId" ColumnName="CenterId" />
+          <ScalarProperty Name="user_nam" ColumnName="user_nam" />
+          <ScalarProperty Name="allow" ColumnName="allow" />
+          <ScalarProperty Name="stat" ColumnName="stat" />
+          <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
+          <ScalarProperty Name="n_esal" ColumnName="n_esal" />
+          <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
+          <ScalarProperty Name="num" ColumnName="num" />
+          <ScalarProperty Name="qunt" ColumnName="qunt" />
+          <ScalarProperty Name="phon2" ColumnName="phon2" />
+          <ScalarProperty Name="phon1" ColumnName="phon1" />
+          <ScalarProperty Name="adrs" ColumnName="adrs" />
+          <ScalarProperty Name="plac" ColumnName="plac" />
+          <ScalarProperty Name="k_id" ColumnName="k_id" />
+          <ScalarProperty Name="nam" ColumnName="nam" />
+          <ScalarProperty Name="krt_id" ColumnName="krt_id" />
+          <ScalarProperty Name="newid" ColumnName="newid" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>

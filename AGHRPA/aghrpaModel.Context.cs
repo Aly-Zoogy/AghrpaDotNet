@@ -28,7 +28,6 @@ namespace AGHRPA
             throw new UnintentionalCodeFirstException();
         }
     
-        public DbSet<carts2> carts2 { get; set; }
         public DbSet<Copons> Copons { get; set; }
         public DbSet<CoponsHistory> CoponsHistory { get; set; }
         public DbSet<drivr> drivr { get; set; }
@@ -41,10 +40,10 @@ namespace AGHRPA
         public DbSet<QassOppDtls> QassOppDtls { get; set; }
         public DbSet<QuntRsrvd> QuntRsrvd { get; set; }
         public DbSet<Sections> Sections { get; set; }
-        public DbSet<sysdiagrams> sysdiagrams { get; set; }
         public DbSet<TableMaxId> TableMaxId { get; set; }
         public DbSet<TarifaKass> TarifaKass { get; set; }
         public DbSet<carlod> carlod { get; set; }
+        public DbSet<CartsUpdated> CartsUpdated { get; set; }
         public DbSet<collect> collect { get; set; }
         public DbSet<emp> emp { get; set; }
         public DbSet<kor> kor { get; set; }
@@ -60,6 +59,7 @@ namespace AGHRPA
         public DbSet<CopUnCopHstry> CopUnCopHstry { get; set; }
         public DbSet<KznaKasView> KznaKasView { get; set; }
         public DbSet<QassView> QassView { get; set; }
+        public DbSet<carts2> carts2 { get; set; }
     
         public virtual int Add_cart(Nullable<int> newid, Nullable<int> krt_id, string nam, string k_id, string plac, string adrs, string phon1, string phon2, Nullable<int> qunt, Nullable<int> num, string dat_esh, string n_esal, string nmc_elec, string stat)
         {
@@ -188,7 +188,7 @@ namespace AGHRPA
             return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_driver_car", namParameter, car_numParameter);
         }
     
-        public virtual int Add_ksyma(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> othrk, Nullable<int> othrg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv)
+        public virtual int Add_ksyma(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> othrk, Nullable<int> othrg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv, string totalstring, Nullable<int> qunt)
         {
             var idParameter = id.HasValue ?
                 new ObjectParameter("id", id) :
@@ -266,7 +266,15 @@ namespace AGHRPA
                 new ObjectParameter("prv", prv) :
                 new ObjectParameter("prv", typeof(string));
     
-            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_ksyma", idParameter, namParameter, num_twParameter, knd_twParameter, watrkParameter, watrgParameter, shpkParameter, shpgParameter, drypakParameter, drypagParameter, nklkParameter, nklgParameter, frokkParameter, frokgParameter, othrkParameter, othrgParameter, smParameter, datParameter, prvParameter);
+            var totalstringParameter = totalstring != null ?
+                new ObjectParameter("totalstring", totalstring) :
+                new ObjectParameter("totalstring", typeof(string));
+    
+            var quntParameter = qunt.HasValue ?
+                new ObjectParameter("qunt", qunt) :
+                new ObjectParameter("qunt", typeof(int));
+    
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Add_ksyma", idParameter, namParameter, num_twParameter, knd_twParameter, watrkParameter, watrgParameter, shpkParameter, shpgParameter, drypakParameter, drypagParameter, nklkParameter, nklgParameter, frokkParameter, frokgParameter, othrkParameter, othrgParameter, smParameter, datParameter, prvParameter, totalstringParameter, quntParameter);
         }
     
         public virtual int Add_ksyma2(Nullable<int> id, string nam, string num_tw, Nullable<int> knd_tw, Nullable<double> watrk, Nullable<int> watrg, Nullable<double> shpk, Nullable<int> shpg, Nullable<double> drypak, Nullable<int> drypag, Nullable<double> nklk, Nullable<int> nklg, Nullable<double> frokk, Nullable<int> frokg, Nullable<double> sm, Nullable<System.DateTime> dat, string prv)
@@ -592,7 +600,7 @@ namespace AGHRPA
             return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("DeletCopons", idKznaParameter, idOpParameter, idParameter, quntParameter);
         }
     
-        public virtual int Esaldeletedst(Nullable<int> idKzna, Nullable<int> id, Nullable<int> idOp, string dat, string tim, string userName, string srfCase, string nkCase, Nullable<int> catId, Nullable<int> secId, string cat, Nullable<decimal> mtrPrice, Nullable<decimal> qunt, Nullable<decimal> total, string kindpaystring, Nullable<int> kindpaynum, string ordernum, string datconvert, string bankname, string morgaUser, string mgrKznaUser, string gMgrUser)
+        public virtual int Esaldeletedst(Nullable<int> idKzna, Nullable<int> id, Nullable<int> idOp, string dat, string tim, string userName, string srfCase, string nkCase, Nullable<int> catId, Nullable<int> secId, string cat, Nullable<decimal> mtrPrice, Nullable<decimal> qunt, Nullable<decimal> total, string kindpaystring, Nullable<int> kindpaynum, string ordernum, string datconvert, string bankname, string morgaUser, Nullable<System.DateTime> deletingDate, Nullable<System.TimeSpan> deletingTime)
         {
             var idKznaParameter = idKzna.HasValue ?
                 new ObjectParameter("IdKzna", idKzna) :
@@ -674,15 +682,15 @@ namespace AGHRPA
                 new ObjectParameter("MorgaUser", morgaUser) :
                 new ObjectParameter("MorgaUser", typeof(string));
     
-            var mgrKznaUserParameter = mgrKznaUser != null ?
-                new ObjectParameter("MgrKznaUser", mgrKznaUser) :
-                new ObjectParameter("MgrKznaUser", typeof(string));
+            var deletingDateParameter = deletingDate.HasValue ?
+                new ObjectParameter("DeletingDate", deletingDate) :
+                new ObjectParameter("DeletingDate", typeof(System.DateTime));
     
-            var gMgrUserParameter = gMgrUser != null ?
-                new ObjectParameter("GMgrUser", gMgrUser) :
-                new ObjectParameter("GMgrUser", typeof(string));
+            var deletingTimeParameter = deletingTime.HasValue ?
+                new ObjectParameter("DeletingTime", deletingTime) :
+                new ObjectParameter("DeletingTime", typeof(System.TimeSpan));
     
-            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Esaldeletedst", idKznaParameter, idParameter, idOpParameter, datParameter, timParameter, userNameParameter, srfCaseParameter, nkCaseParameter, catIdParameter, secIdParameter, catParameter, mtrPriceParameter, quntParameter, totalParameter, kindpaystringParameter, kindpaynumParameter, ordernumParameter, datconvertParameter, banknameParameter, morgaUserParameter, mgrKznaUserParameter, gMgrUserParameter);
+            return ((IObjectContextAdapter)this).ObjectContext.ExecuteFunction("Esaldeletedst", idKznaParameter, idParameter, idOpParameter, datParameter, timParameter, userNameParameter, srfCaseParameter, nkCaseParameter, catIdParameter, secIdParameter, catParameter, mtrPriceParameter, quntParameter, totalParameter, kindpaystringParameter, kindpaynumParameter, ordernumParameter, datconvertParameter, banknameParameter, morgaUserParameter, deletingDateParameter, deletingTimeParameter);
         }
     
         public virtual int sp_alterdiagram(string diagramname, Nullable<int> owner_id, Nullable<int> version, byte[] definition)

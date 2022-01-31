@@ -14,15 +14,25 @@ namespace AGHRPA
     
     public partial class CoponsUCopHistory
     {
+        public int IdCounter { get; set; }
         public Nullable<int> IdKzna { get; set; }
         public Nullable<int> IdOp { get; set; }
         public int IdCopon { get; set; }
         public Nullable<int> id { get; set; }
         public Nullable<int> CatId { get; set; }
         public Nullable<int> SecId { get; set; }
+        public Nullable<int> prvblnc { get; set; }
         public Nullable<int> qunt { get; set; }
+        public Nullable<int> crntblnc { get; set; }
         public string DatHgz { get; set; }
+        public Nullable<System.DateTime> DateHgz { get; set; }
         public Nullable<bool> srf { get; set; }
         public string DatSrf { get; set; }
+        public Nullable<System.DateTime> DateSrf { get; set; }
+        public string Mnfth { get; set; }
+        public Nullable<int> NklKind { get; set; }
+        public string CarNum { get; set; }
+        public Nullable<System.TimeSpan> tim_srf { get; set; }
+        public Nullable<int> review { get; set; }
     }
 }

@@ -55,6 +55,8 @@
       <Parameter Name="sm" Mode="In" Type="Double" />
       <Parameter Name="dat" Mode="In" Type="DateTime" />
       <Parameter Name="prv" Mode="In" Type="String" />
+      <Parameter Name="totalstring" Mode="In" Type="String" />
+      <Parameter Name="qunt" Mode="In" Type="Int32" />
     </FunctionImport>
     <FunctionImport Name="Add_ksyma2">
       <Parameter Name="id" Mode="In" Type="Int32" />
@@ -162,8 +164,8 @@
       <Parameter Name="datconvert" Mode="In" Type="String" />
       <Parameter Name="bankname" Mode="In" Type="String" />
       <Parameter Name="MorgaUser" Mode="In" Type="String" />
-      <Parameter Name="MgrKznaUser" Mode="In" Type="String" />
-      <Parameter Name="GMgrUser" Mode="In" Type="String" />
+      <Parameter Name="DeletingDate" Mode="In" Type="DateTime" />
+      <Parameter Name="DeletingTime" Mode="In" Type="Time" />
     </FunctionImport>
     <FunctionImport Name="sp_alterdiagram">
       <Parameter Name="diagramname" Mode="In" Type="String" />
@@ -195,7 +197,6 @@
       <Parameter Name="new_diagramname" Mode="In" Type="String" />
     </FunctionImport>
     <FunctionImport Name="sp_upgraddiagrams" />
-    <EntitySet Name="carts2" EntityType="aghrpaModel.carts2" />
     <EntitySet Name="Copons" EntityType="aghrpaModel.Copons" />
     <EntitySet Name="CoponsHistory" EntityType="aghrpaModel.CoponsHistory" />
     <EntitySet Name="drivr" EntityType="aghrpaModel.drivr" />
@@ -208,10 +209,10 @@
     <EntitySet Name="QassOppDtls" EntityType="aghrpaModel.QassOppDtls" />
     <EntitySet Name="QuntRsrvd" EntityType="aghrpaModel.QuntRsrvd" />
     <EntitySet Name="Sections" EntityType="aghrpaModel.Sections" />
-    <EntitySet Name="sysdiagrams" EntityType="aghrpaModel.sysdiagrams" />
     <EntitySet Name="TableMaxId" EntityType="aghrpaModel.TableMaxId" />
     <EntitySet Name="TarifaKass" EntityType="aghrpaModel.TarifaKass" />
     <EntitySet Name="carlod" EntityType="aghrpaModel.carlod" />
+    <EntitySet Name="CartsUpdated" EntityType="aghrpaModel.CartsUpdated" />
     <EntitySet Name="collect" EntityType="aghrpaModel.collect" />
     <EntitySet Name="emp" EntityType="aghrpaModel.emp" />
     <EntitySet Name="kor" EntityType="aghrpaModel.kor" />
@@ -271,6 +272,7 @@
       <End Role="QassOpp" EntitySet="QassOpp" />
       <End Role="QuntRsrvd" EntitySet="QuntRsrvd" />
     </AssociationSet>
+    <EntitySet Name="carts2" EntityType="aghrpaModel.carts2" />
   </EntityContainer>
   <ComplexType Name="driv_Result">
     <Property Type="Int32" Name="id" Nullable="false" />
@@ -295,28 +297,6 @@
     <Property Type="String" Name="Owner" Nullable="true" MaxLength="128" />
     <Property Type="Int32" Name="OwnerID" Nullable="false" />
   </ComplexType>
-  <EntityType Name="carts2">
-    <Key>
-      <PropertyRef Name="newid" />
-    </Key>
-    <Property Name="newid" Type="Int32" Nullable="false" />
-    <Property Name="krt_id" Type="Int32" />
-    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
-    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="qunt" Type="Int16" />
-    <Property Name="num" Type="Int16" />
-    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="allow" Type="Boolean" />
-    <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="CenterId" Type="Int32" />
-  </EntityType>
   <EntityType Name="Copons">
     <Key>
       <PropertyRef Name="IdCopon" />
@@ -406,6 +386,8 @@
     <Property Name="datconvert" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="bankname" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="MorgaUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DeletingDate" Type="DateTime" Precision="0" />
+    <Property Name="DeletingTime" Type="Time" Precision="7" />
     <Property Name="MgrKznaUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="GMgrUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
   </EntityType>
@@ -567,16 +549,6 @@
     <Property Name="CatId" Type="Int32" />
     <NavigationProperty Name="QasCats" Relationship="aghrpaModel.FK_Sections_QasCats" FromRole="Sections" ToRole="QasCats" />
   </EntityType>
-  <EntityType Name="sysdiagrams">
-    <Key>
-      <PropertyRef Name="diagram_id" />
-    </Key>
-    <Property Name="name" Type="String" Nullable="false" MaxLength="128" FixedLength="false" Unicode="true" />
-    <Property Name="principal_id" Type="Int32" Nullable="false" />
-    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="version" Type="Int32" />
-    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
-  </EntityType>
   <EntityType Name="TableMaxId">
     <Key>
       <PropertyRef Name="idm" />
@@ -589,18 +561,18 @@
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" />
-    <Property Name="water" Type="Decimal" Precision="8" Scale="3" />
+    <Property Name="water" Type="Decimal" Precision="9" Scale="3" />
     <Property Name="WsfWater" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="tnzemy" Type="Decimal" Precision="8" Scale="2" />
     <Property Name="WsfTnzemy" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="srf" Type="Decimal" Precision="8" Scale="3" />
+    <Property Name="srf" Type="Decimal" Precision="9" Scale="3" />
     <Property Name="WsfSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nkl" Type="Decimal" Precision="8" Scale="3" />
+    <Property Name="nkl" Type="Decimal" Precision="9" Scale="3" />
     <Property Name="WsfNkl" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="MsarifEdaria" Type="Decimal" Precision="8" Scale="4" />
+    <Property Name="MsarifEdaria" Type="Decimal" Precision="9" Scale="4" />
     <Property Name="WsfMEdaria" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="tax" Type="Decimal" Precision="8" Scale="3" />
-    <Property Name="frok" Type="Decimal" Precision="8" Scale="4" />
+    <Property Name="tax" Type="Decimal" Precision="9" Scale="3" />
+    <Property Name="frok" Type="Decimal" Precision="9" Scale="4" />
     <Property Name="WsfFrok" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
   </EntityType>
   <EntityType Name="carlod">
@@ -610,6 +582,32 @@
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
     <Property Name="lod" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
     <Property Name="qunt" Type="Int32" />
+  </EntityType>
+  <EntityType Name="CartsUpdated">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="newid" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="newid" Type="Int32" Nullable="false" />
+    <Property Name="krt_id" Type="Int32" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int16" />
+    <Property Name="num" Type="Int16" />
+    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="allow" Type="Boolean" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="Time" Precision="7" />
   </EntityType>
   <EntityType Name="collect">
     <Key>
@@ -717,9 +715,8 @@
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="dep" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="CenterId" Type="Int32" />
+    <Property Name="dep" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+    <Property Name="name" Type="String" MaxLength="50" FixedLength="true" Unicode="true" />
   </EntityType>
   <EntityType Name="kor">
     <Key>
@@ -842,22 +839,33 @@
     <Property Name="IdCounter" Type="Int32" Nullable="false" />
     <Property Name="NklKind" Type="Int32" />
     <Property Name="tim_srf" Type="Time" Precision="7" />
-    <Property Name="review" Type="Boolean" />
+    <Property Name="review" Type="Int32" />
   </EntityType>
   <EntityType Name="CoponsUCopHistory">
     <Key>
+      <PropertyRef Name="IdCounter" />
       <PropertyRef Name="IdCopon" />
     </Key>
+    <Property Name="IdCounter" Type="Int32" Nullable="false" />
     <Property Name="IdKzna" Type="Int32" />
     <Property Name="IdOp" Type="Int32" />
     <Property Name="IdCopon" Type="Int32" Nullable="false" />
     <Property Name="id" Type="Int32" />
     <Property Name="CatId" Type="Int32" />
     <Property Name="SecId" Type="Int32" />
+    <Property Name="prvblnc" Type="Int32" />
     <Property Name="qunt" Type="Int32" />
+    <Property Name="crntblnc" Type="Int32" />
     <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateHgz" Type="DateTime" Precision="0" />
     <Property Name="srf" Type="Boolean" />
     <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateSrf" Type="DateTime" Precision="0" />
+    <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="NklKind" Type="Int32" />
+    <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="tim_srf" Type="Time" Precision="7" />
+    <Property Name="review" Type="Int32" />
   </EntityType>
   <EntityType Name="CoponsView">
     <Key>
@@ -909,6 +917,8 @@
     <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="NklKind" Type="Int32" />
     <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="tim_srf" Type="Time" Precision="7" />
+    <Property Name="review" Type="Int32" />
   </EntityType>
   <EntityType Name="KznaKasView">
     <Key>
@@ -1095,4 +1105,26 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
+  <EntityType Name="carts2">
+    <Key>
+      <PropertyRef Name="newid" />
+    </Key>
+    <Property Name="newid" Type="Int32" Nullable="false" />
+    <Property Name="krt_id" Type="Int32" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int16" />
+    <Property Name="num" Type="Int16" />
+    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="allow" Type="Boolean" />
+    <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+  </EntityType>
 </Schema>

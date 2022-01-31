@@ -219,6 +219,9 @@
     <Compile Include="carts2.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
+    <Compile Include="CartsUpdated.cs">
+      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    </Compile>
     <Compile Include="Class1.cs" />
     <Compile Include="collect.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
@@ -610,9 +613,6 @@
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
     <Compile Include="sp_helpdiagrams_Result.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
-    </Compile>
-    <Compile Include="sysdiagrams.cs">
       <DependentUpon>aghrpaModel.tt</DependentUpon>
     </Compile>
     <Compile Include="TableMaxId.cs">

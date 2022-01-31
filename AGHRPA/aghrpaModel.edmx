@@ -6,7 +6,7 @@
     <edmx:StorageModels>
     <Schema Namespace="aghrpaModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.carlod' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.carlod' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="carlod">
           <Key>
             <PropertyRef Name="id" />
@@ -38,13 +38,35 @@ warning 6002: The table/view 'aghrpa.dbo.carlod' does not have a primary key def
           <Property Name="CenterId" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.Centers' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="Centers">
+warning 6002: The table/view 'aghrpa32.dbo.CartsUpdated' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="CartsUpdated">
+          <Key>
+            <PropertyRef Name="Id" />
+            <PropertyRef Name="newid" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="newid" Type="int" Nullable="false" />
+          <Property Name="krt_id" Type="int" />
+          <Property Name="nam" Type="nvarchar" MaxLength="50" />
+          <Property Name="k_id" Type="nvarchar" MaxLength="50" />
+          <Property Name="plac" Type="nvarchar" MaxLength="250" />
+          <Property Name="adrs" Type="nvarchar" MaxLength="50" />
+          <Property Name="phon1" Type="nvarchar" MaxLength="50" />
+          <Property Name="phon2" Type="nvarchar" MaxLength="50" />
+          <Property Name="qunt" Type="smallint" />
+          <Property Name="num" Type="smallint" />
+          <Property Name="dat_esh" Type="nvarchar" MaxLength="50" />
+          <Property Name="n_esal" Type="nvarchar" MaxLength="50" />
+          <Property Name="nmc_elec" Type="nvarchar" MaxLength="50" />
+          <Property Name="stat" Type="nvarchar" MaxLength="50" />
+          <Property Name="allow" Type="bit" />
+          <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
           <Property Name="CenterId" Type="int" />
-          <Property Name="CenterName" Type="nvarchar" MaxLength="50" />
-        </EntityType>-->
+          <Property Name="DateUpdate" Type="date" />
+          <Property Name="TimeUpdate" Type="time" Precision="7" />
+        </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.collect' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.collect' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="collect">
           <Key>
             <PropertyRef Name="ID" />
@@ -205,27 +227,15 @@ warning 6002: The table/view 'aghrpa.dbo.collect' does not have a primary key de
           <Property Name="car_num" Type="nvarchar" MaxLength="50" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.emp' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.emp' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="emp">
           <Key>
             <PropertyRef Name="id" />
           </Key>
           <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="dep" Type="nvarchar" MaxLength="50" />
-          <Property Name="name" Type="nvarchar" MaxLength="50" />
-          <Property Name="CenterId" Type="int" />
+          <Property Name="dep" Type="nchar" MaxLength="10" />
+          <Property Name="name" Type="nchar" MaxLength="50" />
         </EntityType>
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.esal' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="esal">
-          <Property Name="id" Type="int" />
-          <Property Name="pound" Type="int" />
-          <Property Name="cent" Type="nvarchar" MaxLength="5" />
-          <Property Name="stringvalue" Type="nvarchar" MaxLength="100" />
-          <Property Name="qunt" Type="int" />
-          <Property Name="phon1" Type="nvarchar" MaxLength="50" />
-          <Property Name="phon2" Type="nvarchar" MaxLength="50" />
-        </EntityType>-->
         <EntityType Name="Esaldeleted">
           <Key>
             <PropertyRef Name="IdCounter" />
@@ -251,55 +261,13 @@ warning 6013: The table/view 'aghrpa.dbo.esal' does not have a primary key defin
           <Property Name="datconvert" Type="nvarchar" MaxLength="50" />
           <Property Name="bankname" Type="nvarchar" MaxLength="50" />
           <Property Name="MorgaUser" Type="nvarchar" MaxLength="50" />
+          <Property Name="DeletingDate" Type="date" />
+          <Property Name="DeletingTime" Type="time" Precision="7" />
           <Property Name="MgrKznaUser" Type="nvarchar" MaxLength="50" />
           <Property Name="GMgrUser" Type="nvarchar" MaxLength="50" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.eshtrakat' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="eshtrakat">
-          <Property Name="esh_id" Type="nvarchar" MaxLength="50" />
-          <Property Name="nam" Type="nvarchar(max)" />
-          <Property Name="plac" Type="nvarchar" MaxLength="50" />
-          <Property Name="adrs" Type="nvarchar(max)" />
-          <Property Name="phon1" Type="nvarchar" MaxLength="50" />
-          <Property Name="phon2" Type="nvarchar" MaxLength="50" />
-          <Property Name="stat" Type="nvarchar" MaxLength="50" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.eshtrakat2' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="eshtrakat2">
-          <Property Name="esh_id" Type="float" />
-          <Property Name="nam" Type="nvarchar" MaxLength="255" />
-          <Property Name="plac" Type="nvarchar" MaxLength="50" />
-          <Property Name="adrs" Type="nvarchar" MaxLength="255" />
-          <Property Name="phon1" Type="nvarchar" MaxLength="50" />
-          <Property Name="phon2" Type="nvarchar" MaxLength="50" />
-          <Property Name="stat" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.eshtrakat3' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="eshtrakat3">
-          <Property Name="esh_id" Type="float" />
-          <Property Name="nam" Type="nvarchar" MaxLength="60" />
-          <Property Name="plac" Type="nvarchar" MaxLength="50" />
-          <Property Name="adrs" Type="nvarchar" MaxLength="255" />
-          <Property Name="phon1" Type="nvarchar" MaxLength="50" />
-          <Property Name="phon2" Type="nvarchar" MaxLength="50" />
-          <Property Name="stat" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.komy' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="komy">
-          <Property Name="kid" Type="nvarchar" MaxLength="50" />
-          <Property Name="nam" Type="nvarchar" MaxLength="50" />
-          <Property Name="plac" Type="nvarchar" MaxLength="50" />
-          <Property Name="adrs" Type="nvarchar" MaxLength="200" />
-          <Property Name="phon1" Type="nvarchar" MaxLength="50" />
-          <Property Name="phon2" Type="nvarchar" MaxLength="50" />
-          <Property Name="stat" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.kor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.kor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="kor">
           <Key>
             <PropertyRef Name="id" />
@@ -308,7 +276,7 @@ warning 6002: The table/view 'aghrpa.dbo.kor' does not have a primary key define
           <Property Name="korn" Type="nvarchar" MaxLength="50" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.korap' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.korap' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="korap">
           <Key>
             <PropertyRef Name="id" />
@@ -402,32 +370,7 @@ warning 6002: The table/view 'aghrpa.dbo.korap' does not have a primary key defi
           <Property Name="bankname" Type="nvarchar" MaxLength="50" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.kzy' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="kzy">
-          <Property Name="id" Type="bigint" />
-          <Property Name="nam" Type="nvarchar" MaxLength="50" />
-          <Property Name="num_tw" Type="nvarchar" MaxLength="50" />
-          <Property Name="knd_tw" Type="int" />
-          <Property Name="watrk" Type="decimal" Precision="3" Scale="2" />
-          <Property Name="watrg" Type="int" />
-          <Property Name="shpk" Type="decimal" Precision="3" Scale="2" />
-          <Property Name="shpg" Type="int" />
-          <Property Name="drypak" Type="decimal" Precision="2" Scale="2" />
-          <Property Name="drypag" Type="int" />
-          <Property Name="nklk" Type="decimal" Precision="2" Scale="2" />
-          <Property Name="nklg" Type="int" />
-          <Property Name="frokk" Type="decimal" Precision="2" Scale="2" />
-          <Property Name="frokg" Type="int" />
-          <Property Name="othrk" Type="decimal" Precision="2" Scale="2" />
-          <Property Name="othrg" Type="int" />
-          <Property Name="sm" Type="decimal" Precision="6" Scale="2" />
-          <Property Name="dat" Type="date" />
-          <Property Name="prv" Type="nvarchar" MaxLength="50" />
-          <Property Name="totalstring" Type="nvarchar" MaxLength="50" />
-          <Property Name="qunt" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.login' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.login' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="login">
           <Key>
             <PropertyRef Name="id" />
@@ -444,7 +387,7 @@ warning 6002: The table/view 'aghrpa.dbo.login' does not have a primary key defi
           <Property Name="CenterId" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.plac' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.plac' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="plac">
           <Key>
             <PropertyRef Name="id" />
@@ -454,7 +397,7 @@ warning 6002: The table/view 'aghrpa.dbo.plac' does not have a primary key defin
           <Property Name="plc" Type="nvarchar" MaxLength="50" Nullable="false" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.prv' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.prv' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="prv">
           <Key>
             <PropertyRef Name="idprv" />
@@ -544,7 +487,7 @@ warning 6002: The table/view 'aghrpa.dbo.prv' does not have a primary key define
           <Property Name="CatId" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.show_gt' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.show_gt' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="show_gt">
           <Key>
             <PropertyRef Name="num" />
@@ -552,16 +495,6 @@ warning 6002: The table/view 'aghrpa.dbo.show_gt' does not have a primary key de
           <Property Name="id" Type="int" />
           <Property Name="num" Type="int" Nullable="false" />
           <Property Name="describ" Type="nvarchar" MaxLength="50" />
-        </EntityType>
-        <EntityType Name="sysdiagrams">
-          <Key>
-            <PropertyRef Name="diagram_id" />
-          </Key>
-          <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
-          <Property Name="principal_id" Type="int" Nullable="false" />
-          <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-          <Property Name="version" Type="int" />
-          <Property Name="definition" Type="varbinary(max)" />
         </EntityType>
         <EntityType Name="TableMaxId">
           <Key>
@@ -571,7 +504,7 @@ warning 6002: The table/view 'aghrpa.dbo.show_gt' does not have a primary key de
           <Property Name="IdKzna" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.tarifa' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.tarifa' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="tarifa">
           <Key>
             <PropertyRef Name="id" />
@@ -596,102 +529,22 @@ warning 6002: The table/view 'aghrpa.dbo.tarifa' does not have a primary key def
             <PropertyRef Name="id" />
           </Key>
           <Property Name="id" Type="int" Nullable="false" />
-          <Property Name="water" Type="decimal" Precision="8" Scale="3" />
+          <Property Name="water" Type="decimal" Precision="9" Scale="3" />
           <Property Name="WsfWater" Type="nvarchar" MaxLength="50" />
           <Property Name="tnzemy" Type="decimal" Precision="8" Scale="2" />
           <Property Name="WsfTnzemy" Type="nvarchar" MaxLength="50" />
-          <Property Name="srf" Type="decimal" Precision="8" Scale="3" />
+          <Property Name="srf" Type="decimal" Precision="9" Scale="3" />
           <Property Name="WsfSrf" Type="nvarchar" MaxLength="50" />
-          <Property Name="nkl" Type="decimal" Precision="8" Scale="3" />
+          <Property Name="nkl" Type="decimal" Precision="9" Scale="3" />
           <Property Name="WsfNkl" Type="nvarchar" MaxLength="50" />
-          <Property Name="MsarifEdaria" Type="decimal" Precision="8" Scale="4" />
+          <Property Name="MsarifEdaria" Type="decimal" Precision="9" Scale="4" />
           <Property Name="WsfMEdaria" Type="nvarchar" MaxLength="50" />
-          <Property Name="tax" Type="decimal" Precision="8" Scale="3" />
-          <Property Name="frok" Type="decimal" Precision="8" Scale="4" />
+          <Property Name="tax" Type="decimal" Precision="9" Scale="3" />
+          <Property Name="frok" Type="decimal" Precision="9" Scale="4" />
           <Property Name="WsfFrok" Type="nvarchar" MaxLength="50" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.test' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="test">
-          <Property Name="id" Type="int" />
-          <Property Name="nam" Type="nvarchar" MaxLength="50" />
-          <Property Name="qunt" Type="int" />
-          <Property Name="flg" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.thlia' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="thlia">
-          <Property Name="name" Type="nvarchar" MaxLength="50" />
-          <Property Name="c1" Type="int" />
-          <Property Name="c2" Type="int" />
-          <Property Name="c3" Type="int" />
-          <Property Name="c4" Type="int" />
-          <Property Name="c5" Type="int" />
-          <Property Name="c6" Type="int" />
-          <Property Name="c7" Type="int" />
-          <Property Name="c8" Type="int" />
-          <Property Name="c9" Type="int" />
-          <Property Name="c10" Type="int" />
-          <Property Name="c11" Type="int" />
-          <Property Name="c12" Type="int" />
-          <Property Name="c13" Type="int" />
-          <Property Name="c14" Type="int" />
-          <Property Name="c15" Type="int" />
-          <Property Name="c16" Type="int" />
-          <Property Name="c17" Type="int" />
-          <Property Name="c18" Type="int" />
-          <Property Name="c19" Type="int" />
-          <Property Name="c20" Type="int" />
-          <Property Name="c21" Type="int" />
-          <Property Name="c22" Type="int" />
-          <Property Name="c23" Type="int" />
-          <Property Name="c24" Type="int" />
-          <Property Name="c25" Type="int" />
-          <Property Name="c26" Type="int" />
-          <Property Name="c27" Type="int" />
-          <Property Name="c28" Type="int" />
-          <Property Name="c29" Type="int" />
-          <Property Name="c30" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.thlia2' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="thlia2">
-          <Property Name="nam" Type="nvarchar" MaxLength="50" />
-          <Property Name="k1" Type="int" />
-          <Property Name="k2" Type="int" />
-          <Property Name="k3" Type="int" />
-          <Property Name="k4" Type="int" />
-          <Property Name="k5" Type="int" />
-          <Property Name="k6" Type="int" />
-          <Property Name="k7" Type="int" />
-          <Property Name="k8" Type="int" />
-          <Property Name="k9" Type="int" />
-          <Property Name="k10" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.trnsactions' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="trnsactions">
-          <Property Name="OpId" Type="int" />
-          <Property Name="id" Type="int" />
-          <Property Name="ResVlue" Type="decimal" Precision="8" Scale="2" />
-          <Property Name="Resqunt" Type="decimal" Precision="8" Scale="2" />
-          <Property Name="shp" Type="decimal" Precision="8" Scale="2" />
-          <Property Name="plnc" Type="decimal" Precision="8" Scale="2" />
-          <Property Name="dat" Type="date" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.CoponsHistoryNameView' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="CoponsHistoryNameView">
-          <Property Name="id" Type="int" />
-          <Property Name="nam" Type="nvarchar" MaxLength="50" />
-          <Property Name="adrs" Type="nvarchar" MaxLength="50" />
-          <Property Name="SecId" Type="int" />
-          <Property Name="NklKind" Type="int" />
-          <Property Name="sumqunt" Type="int" />
-          <Property Name="blnc" Type="float" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.CoponsHistoryView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.CoponsHistoryView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="CoponsHistoryView">
           <Key>
             <PropertyRef Name="IdCopon" />
@@ -718,27 +571,38 @@ warning 6002: The table/view 'aghrpa.dbo.CoponsHistoryView' does not have a prim
           <Property Name="IdCounter" Type="int" Nullable="false" />
           <Property Name="NklKind" Type="int" />
           <Property Name="tim_srf" Type="time" Precision="7" />
-          <Property Name="review" Type="bit" />
+          <Property Name="review" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.CoponsUCopHistory' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.CoponsUCopHistory' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="CoponsUCopHistory">
           <Key>
+            <PropertyRef Name="IdCounter" />
             <PropertyRef Name="IdCopon" />
           </Key>
+          <Property Name="IdCounter" Type="int" Nullable="false" />
           <Property Name="IdKzna" Type="int" />
           <Property Name="IdOp" Type="int" />
           <Property Name="IdCopon" Type="int" Nullable="false" />
           <Property Name="id" Type="int" />
           <Property Name="CatId" Type="int" />
           <Property Name="SecId" Type="int" />
+          <Property Name="prvblnc" Type="int" />
           <Property Name="qunt" Type="int" />
+          <Property Name="crntblnc" Type="int" />
           <Property Name="DatHgz" Type="nvarchar" MaxLength="50" />
+          <Property Name="DateHgz" Type="date" />
           <Property Name="srf" Type="bit" />
           <Property Name="DatSrf" Type="nvarchar" MaxLength="50" />
+          <Property Name="DateSrf" Type="date" />
+          <Property Name="Mnfth" Type="nvarchar" MaxLength="50" />
+          <Property Name="NklKind" Type="int" />
+          <Property Name="CarNum" Type="nvarchar" MaxLength="50" />
+          <Property Name="tim_srf" Type="time" Precision="7" />
+          <Property Name="review" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.CoponsView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.CoponsView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="CoponsView">
           <Key>
             <PropertyRef Name="IdCopon" />
@@ -767,7 +631,7 @@ warning 6002: The table/view 'aghrpa.dbo.CoponsView' does not have a primary key
           <Property Name="DateHgz" Type="date" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.CopUnCopHstry' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.CopUnCopHstry' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="CopUnCopHstry">
           <Key>
             <PropertyRef Name="IdCounter" />
@@ -791,9 +655,11 @@ warning 6002: The table/view 'aghrpa.dbo.CopUnCopHstry' does not have a primary 
           <Property Name="Mnfth" Type="nvarchar" MaxLength="50" />
           <Property Name="NklKind" Type="int" />
           <Property Name="CarNum" Type="nvarchar" MaxLength="50" />
+          <Property Name="tim_srf" Type="time" Precision="7" />
+          <Property Name="review" Type="int" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.KznaKasView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.KznaKasView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="KznaKasView">
           <Key>
             <PropertyRef Name="IdKzna" />
@@ -831,19 +697,7 @@ warning 6002: The table/view 'aghrpa.dbo.KznaKasView' does not have a primary ke
           <Property Name="bankname" Type="nvarchar" MaxLength="50" />
         </EntityType>
         <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.MhgozView' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="MhgozView">
-          <Property Name="id" Type="int" />
-          <Property Name="mhgoz" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.MnsrfView' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="MnsrfView">
-          <Property Name="id" Type="int" />
-          <Property Name="mnsrf" Type="int" />
-        </EntityType>-->
-        <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa.dbo.QassView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'aghrpa32.dbo.QassView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
         <EntityType Name="QassView">
           <Key>
             <PropertyRef Name="id" />
@@ -861,13 +715,6 @@ warning 6002: The table/view 'aghrpa.dbo.QassView' does not have a primary key d
           <Property Name="srf" Type="nvarchar" MaxLength="50" />
           <Property Name="blnc" Type="float" />
         </EntityType>
-        <!--Errors Found During Generation:
-warning 6013: The table/view 'aghrpa.dbo.SumCoponsHistoryView' does not have a primary key defined and no valid primary key could be inferred. This table/view has been excluded. To use the entity, you will need to review your schema, add the correct keys, and uncomment it.
-        <EntityType Name="SumCoponsHistoryView">
-          <Property Name="id" Type="int" />
-          <Property Name="NklKind" Type="int" />
-          <Property Name="sumqunt" Type="int" />
-        </EntityType>-->
         <Association Name="FK_Copons_KznaKass">
           <End Role="KznaKass" Type="Self.KznaKass" Multiplicity="0..1" />
           <End Role="Copons" Type="Self.Copons" Multiplicity="*" />
@@ -1072,6 +919,8 @@ warning 6013: The table/view 'aghrpa.dbo.SumCoponsHistoryView' does not have a p
           <Parameter Name="sm" Type="float" Mode="In" />
           <Parameter Name="dat" Type="date" Mode="In" />
           <Parameter Name="prv" Type="nvarchar" Mode="In" />
+          <Parameter Name="totalstring" Type="nvarchar" Mode="In" />
+          <Parameter Name="qunt" Type="int" Mode="In" />
         </Function>
         <Function Name="Add_ksyma2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
           <Parameter Name="id" Type="int" Mode="In" />
@@ -1160,41 +1009,10 @@ warning 6013: The table/view 'aghrpa.dbo.SumCoponsHistoryView' does not have a p
           <Parameter Name="datconvert" Type="nvarchar" Mode="In" />
           <Parameter Name="bankname" Type="nvarchar" Mode="In" />
           <Parameter Name="MorgaUser" Type="nvarchar" Mode="In" />
-          <Parameter Name="MgrKznaUser" Type="nvarchar" Mode="In" />
-          <Parameter Name="GMgrUser" Type="nvarchar" Mode="In" />
+          <Parameter Name="DeletingDate" Type="date" Mode="In" />
+          <Parameter Name="DeletingTime" Type="time" Mode="In" />
         </Function>
-        <Function Name="fn_diagramobjects" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int" />
         <Function Name="qnt" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
-        <Function Name="sp_alterdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-          <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
-          <Parameter Name="owner_id" Type="int" Mode="In" />
-          <Parameter Name="version" Type="int" Mode="In" />
-          <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
-        </Function>
-        <Function Name="sp_creatediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-          <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
-          <Parameter Name="owner_id" Type="int" Mode="In" />
-          <Parameter Name="version" Type="int" Mode="In" />
-          <Parameter Name="definition" Type="varbinary(max)" Mode="In" />
-        </Function>
-        <Function Name="sp_dropdiagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-          <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
-          <Parameter Name="owner_id" Type="int" Mode="In" />
-        </Function>
-        <Function Name="sp_helpdiagramdefinition" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-          <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
-          <Parameter Name="owner_id" Type="int" Mode="In" />
-        </Function>
-        <Function Name="sp_helpdiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-          <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
-          <Parameter Name="owner_id" Type="int" Mode="In" />
-        </Function>
-        <Function Name="sp_renamediagram" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-          <Parameter Name="diagramname" Type="nvarchar" Mode="In" />
-          <Parameter Name="owner_id" Type="int" Mode="In" />
-          <Parameter Name="new_diagramname" Type="nvarchar" Mode="In" />
-        </Function>
-        <Function Name="sp_upgraddiagrams" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
         <EntityContainer Name="aghrpaModelStoreContainer">
           <EntitySet Name="carts2" EntityType="Self.carts2" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Copons" EntityType="Self.Copons" Schema="dbo" store:Type="Tables" />
@@ -1209,7 +1027,6 @@ warning 6013: The table/view 'aghrpa.dbo.SumCoponsHistoryView' does not have a p
           <EntitySet Name="QassOppDtls" EntityType="Self.QassOppDtls" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="QuntRsrvd" EntityType="Self.QuntRsrvd" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Sections" EntityType="Self.Sections" Schema="dbo" store:Type="Tables" />
-          <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TableMaxId" EntityType="Self.TableMaxId" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="TarifaKass" EntityType="Self.TarifaKass" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="carlod" EntityType="Self.carlod" store:Type="Tables" store:Schema="dbo">
@@ -1218,6 +1035,30 @@ warning 6013: The table/view 'aghrpa.dbo.SumCoponsHistoryView' does not have a p
 [carlod].[lod] AS [lod], 
 [carlod].[qunt] AS [qunt]
 FROM [dbo].[carlod] AS [carlod]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="CartsUpdated" EntityType="Self.CartsUpdated" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+[CartsUpdated].[Id] AS [Id], 
+[CartsUpdated].[newid] AS [newid], 
+[CartsUpdated].[krt_id] AS [krt_id], 
+[CartsUpdated].[nam] AS [nam], 
+[CartsUpdated].[k_id] AS [k_id], 
+[CartsUpdated].[plac] AS [plac], 
+[CartsUpdated].[adrs] AS [adrs], 
+[CartsUpdated].[phon1] AS [phon1], 
+[CartsUpdated].[phon2] AS [phon2], 
+[CartsUpdated].[qunt] AS [qunt], 
+[CartsUpdated].[num] AS [num], 
+[CartsUpdated].[dat_esh] AS [dat_esh], 
+[CartsUpdated].[n_esal] AS [n_esal], 
+[CartsUpdated].[nmc_elec] AS [nmc_elec], 
+[CartsUpdated].[stat] AS [stat], 
+[CartsUpdated].[allow] AS [allow], 
+[CartsUpdated].[UserUpdate] AS [UserUpdate], 
+[CartsUpdated].[CenterId] AS [CenterId], 
+[CartsUpdated].[DateUpdate] AS [DateUpdate], 
+[CartsUpdated].[TimeUpdate] AS [TimeUpdate]
+FROM [dbo].[CartsUpdated] AS [CartsUpdated]</DefiningQuery>
           </EntitySet>
           <EntitySet Name="collect" EntityType="Self.collect" store:Type="Tables" store:Schema="dbo">
             <DefiningQuery>SELECT 
@@ -1323,8 +1164,7 @@ FROM [dbo].[collect] AS [collect]</DefiningQuery>
             <DefiningQuery>SELECT 
 [emp].[id] AS [id], 
 [emp].[dep] AS [dep], 
-[emp].[name] AS [name], 
-[emp].[CenterId] AS [CenterId]
+[emp].[name] AS [name]
 FROM [dbo].[emp] AS [emp]</DefiningQuery>
           </EntitySet>
           <EntitySet Name="kor" EntityType="Self.kor" store:Type="Tables" store:Schema="dbo">
@@ -1438,16 +1278,26 @@ FROM [dbo].[CoponsHistoryView] AS [CoponsHistoryView]</DefiningQuery>
           </EntitySet>
           <EntitySet Name="CoponsUCopHistory" EntityType="Self.CoponsUCopHistory" store:Type="Views" store:Schema="dbo">
             <DefiningQuery>SELECT 
+[CoponsUCopHistory].[IdCounter] AS [IdCounter], 
 [CoponsUCopHistory].[IdKzna] AS [IdKzna], 
 [CoponsUCopHistory].[IdOp] AS [IdOp], 
 [CoponsUCopHistory].[IdCopon] AS [IdCopon], 
 [CoponsUCopHistory].[id] AS [id], 
 [CoponsUCopHistory].[CatId] AS [CatId], 
 [CoponsUCopHistory].[SecId] AS [SecId], 
+[CoponsUCopHistory].[prvblnc] AS [prvblnc], 
 [CoponsUCopHistory].[qunt] AS [qunt], 
+[CoponsUCopHistory].[crntblnc] AS [crntblnc], 
 [CoponsUCopHistory].[DatHgz] AS [DatHgz], 
+[CoponsUCopHistory].[DateHgz] AS [DateHgz], 
 [CoponsUCopHistory].[srf] AS [srf], 
-[CoponsUCopHistory].[DatSrf] AS [DatSrf]
+[CoponsUCopHistory].[DatSrf] AS [DatSrf], 
+[CoponsUCopHistory].[DateSrf] AS [DateSrf], 
+[CoponsUCopHistory].[Mnfth] AS [Mnfth], 
+[CoponsUCopHistory].[NklKind] AS [NklKind], 
+[CoponsUCopHistory].[CarNum] AS [CarNum], 
+[CoponsUCopHistory].[tim_srf] AS [tim_srf], 
+[CoponsUCopHistory].[review] AS [review]
 FROM [dbo].[CoponsUCopHistory] AS [CoponsUCopHistory]</DefiningQuery>
           </EntitySet>
           <EntitySet Name="CoponsView" EntityType="Self.CoponsView" store:Type="Views" store:Schema="dbo">
@@ -1494,7 +1344,9 @@ FROM [dbo].[CoponsView] AS [CoponsView]</DefiningQuery>
 [CopUnCopHstry].[DateSrf] AS [DateSrf], 
 [CopUnCopHstry].[Mnfth] AS [Mnfth], 
 [CopUnCopHstry].[NklKind] AS [NklKind], 
-[CopUnCopHstry].[CarNum] AS [CarNum]
+[CopUnCopHstry].[CarNum] AS [CarNum], 
+[CopUnCopHstry].[tim_srf] AS [tim_srf], 
+[CopUnCopHstry].[review] AS [review]
 FROM [dbo].[CopUnCopHstry] AS [CopUnCopHstry]</DefiningQuery>
           </EntitySet>
           <EntitySet Name="KznaKasView" EntityType="Self.KznaKasView" store:Type="Views" store:Schema="dbo">
@@ -1651,6 +1503,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             <Parameter Name="sm" Mode="In" Type="Double" />
             <Parameter Name="dat" Mode="In" Type="DateTime" />
             <Parameter Name="prv" Mode="In" Type="String" />
+            <Parameter Name="totalstring" Mode="In" Type="String" />
+            <Parameter Name="qunt" Mode="In" Type="Int32" />
           </FunctionImport>
           <FunctionImport Name="Add_ksyma2">
             <Parameter Name="id" Mode="In" Type="Int32" />
@@ -1758,8 +1612,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             <Parameter Name="datconvert" Mode="In" Type="String" />
             <Parameter Name="bankname" Mode="In" Type="String" />
             <Parameter Name="MorgaUser" Mode="In" Type="String" />
-            <Parameter Name="MgrKznaUser" Mode="In" Type="String" />
-            <Parameter Name="GMgrUser" Mode="In" Type="String" />
+            <Parameter Name="DeletingDate" Mode="In" Type="DateTime" />
+            <Parameter Name="DeletingTime" Mode="In" Type="Time" />
           </FunctionImport>
           <FunctionImport Name="sp_alterdiagram">
             <Parameter Name="diagramname" Mode="In" Type="String" />
@@ -1791,7 +1645,6 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             <Parameter Name="new_diagramname" Mode="In" Type="String" />
           </FunctionImport>
           <FunctionImport Name="sp_upgraddiagrams" />
-          <EntitySet Name="carts2" EntityType="aghrpaModel.carts2" />
           <EntitySet Name="Copons" EntityType="aghrpaModel.Copons" />
           <EntitySet Name="CoponsHistory" EntityType="aghrpaModel.CoponsHistory" />
           <EntitySet Name="drivr" EntityType="aghrpaModel.drivr" />
@@ -1804,10 +1657,10 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <EntitySet Name="QassOppDtls" EntityType="aghrpaModel.QassOppDtls" />
           <EntitySet Name="QuntRsrvd" EntityType="aghrpaModel.QuntRsrvd" />
           <EntitySet Name="Sections" EntityType="aghrpaModel.Sections" />
-          <EntitySet Name="sysdiagrams" EntityType="aghrpaModel.sysdiagrams" />
           <EntitySet Name="TableMaxId" EntityType="aghrpaModel.TableMaxId" />
           <EntitySet Name="TarifaKass" EntityType="aghrpaModel.TarifaKass" />
           <EntitySet Name="carlod" EntityType="aghrpaModel.carlod" />
+          <EntitySet Name="CartsUpdated" EntityType="aghrpaModel.CartsUpdated" />
           <EntitySet Name="collect" EntityType="aghrpaModel.collect" />
           <EntitySet Name="emp" EntityType="aghrpaModel.emp" />
           <EntitySet Name="kor" EntityType="aghrpaModel.kor" />
@@ -1867,6 +1720,7 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             <End Role="QassOpp" EntitySet="QassOpp" />
             <End Role="QuntRsrvd" EntitySet="QuntRsrvd" />
           </AssociationSet>
+          <EntitySet Name="carts2" EntityType="aghrpaModel.carts2" />
           </EntityContainer>
         <ComplexType Name="driv_Result">
           <Property Type="Int32" Name="id" Nullable="false" />
@@ -1891,28 +1745,6 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <Property Type="String" Name="Owner" Nullable="true" MaxLength="128" />
           <Property Type="Int32" Name="OwnerID" Nullable="false" />
         </ComplexType>
-        <EntityType Name="carts2">
-          <Key>
-            <PropertyRef Name="newid" />
-          </Key>
-          <Property Name="newid" Type="Int32" Nullable="false" />
-          <Property Name="krt_id" Type="Int32" />
-          <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
-          <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="qunt" Type="Int16" />
-          <Property Name="num" Type="Int16" />
-          <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="allow" Type="Boolean" />
-          <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="CenterId" Type="Int32" />
-        </EntityType>
         <EntityType Name="Copons">
           <Key>
             <PropertyRef Name="IdCopon" />
@@ -2002,6 +1834,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <Property Name="datconvert" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
           <Property Name="bankname" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
           <Property Name="MorgaUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DeletingDate" Type="DateTime" Precision="0" />
+          <Property Name="DeletingTime" Type="Time" Precision="7" />
           <Property Name="MgrKznaUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
           <Property Name="GMgrUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
         </EntityType>
@@ -2163,16 +1997,6 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <Property Name="CatId" Type="Int32" />
           <NavigationProperty Name="QasCats" Relationship="aghrpaModel.FK_Sections_QasCats" FromRole="Sections" ToRole="QasCats" />
         </EntityType>
-        <EntityType Name="sysdiagrams">
-          <Key>
-            <PropertyRef Name="diagram_id" />
-          </Key>
-          <Property Name="name" Type="String" Nullable="false" MaxLength="128" FixedLength="false" Unicode="true" />
-          <Property Name="principal_id" Type="Int32" Nullable="false" />
-          <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="version" Type="Int32" />
-          <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
-        </EntityType>
         <EntityType Name="TableMaxId">
           <Key>
             <PropertyRef Name="idm" />
@@ -2185,18 +2009,18 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             <PropertyRef Name="id" />
           </Key>
           <Property Name="id" Type="Int32" Nullable="false" />
-          <Property Name="water" Type="Decimal" Precision="8" Scale="3" />
+          <Property Name="water" Type="Decimal" Precision="9" Scale="3" />
           <Property Name="WsfWater" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
           <Property Name="tnzemy" Type="Decimal" Precision="8" Scale="2" />
           <Property Name="WsfTnzemy" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="srf" Type="Decimal" Precision="8" Scale="3" />
+          <Property Name="srf" Type="Decimal" Precision="9" Scale="3" />
           <Property Name="WsfSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="nkl" Type="Decimal" Precision="8" Scale="3" />
+          <Property Name="nkl" Type="Decimal" Precision="9" Scale="3" />
           <Property Name="WsfNkl" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="MsarifEdaria" Type="Decimal" Precision="8" Scale="4" />
+          <Property Name="MsarifEdaria" Type="Decimal" Precision="9" Scale="4" />
           <Property Name="WsfMEdaria" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="tax" Type="Decimal" Precision="8" Scale="3" />
-          <Property Name="frok" Type="Decimal" Precision="8" Scale="4" />
+          <Property Name="tax" Type="Decimal" Precision="9" Scale="3" />
+          <Property Name="frok" Type="Decimal" Precision="9" Scale="4" />
           <Property Name="WsfFrok" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
         </EntityType>
         <EntityType Name="carlod">
@@ -2206,6 +2030,32 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
           <Property Name="lod" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
           <Property Name="qunt" Type="Int32" />
+        </EntityType>
+        <EntityType Name="CartsUpdated">
+          <Key>
+            <PropertyRef Name="Id" />
+            <PropertyRef Name="newid" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="newid" Type="Int32" Nullable="false" />
+          <Property Name="krt_id" Type="Int32" />
+          <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+          <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="qunt" Type="Int16" />
+          <Property Name="num" Type="Int16" />
+          <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="allow" Type="Boolean" />
+          <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="CenterId" Type="Int32" />
+          <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+          <Property Name="TimeUpdate" Type="Time" Precision="7" />
         </EntityType>
         <EntityType Name="collect">
           <Key>
@@ -2313,9 +2163,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             <PropertyRef Name="id" />
           </Key>
           <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-          <Property Name="dep" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-          <Property Name="CenterId" Type="Int32" />
+          <Property Name="dep" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="name" Type="String" MaxLength="50" FixedLength="true" Unicode="true" />
         </EntityType>
         <EntityType Name="kor">
           <Key>
@@ -2438,22 +2287,33 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <Property Name="IdCounter" Type="Int32" Nullable="false" />
           <Property Name="NklKind" Type="Int32" />
           <Property Name="tim_srf" Type="Time" Precision="7" />
-          <Property Name="review" Type="Boolean" />
+          <Property Name="review" Type="Int32" />
         </EntityType>
         <EntityType Name="CoponsUCopHistory">
           <Key>
+            <PropertyRef Name="IdCounter" />
             <PropertyRef Name="IdCopon" />
           </Key>
+          <Property Name="IdCounter" Type="Int32" Nullable="false" />
           <Property Name="IdKzna" Type="Int32" />
           <Property Name="IdOp" Type="Int32" />
           <Property Name="IdCopon" Type="Int32" Nullable="false" />
           <Property Name="id" Type="Int32" />
           <Property Name="CatId" Type="Int32" />
           <Property Name="SecId" Type="Int32" />
+          <Property Name="prvblnc" Type="Int32" />
           <Property Name="qunt" Type="Int32" />
+          <Property Name="crntblnc" Type="Int32" />
           <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DateHgz" Type="DateTime" Precision="0" />
           <Property Name="srf" Type="Boolean" />
           <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="DateSrf" Type="DateTime" Precision="0" />
+          <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="NklKind" Type="Int32" />
+          <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="tim_srf" Type="Time" Precision="7" />
+          <Property Name="review" Type="Int32" />
         </EntityType>
         <EntityType Name="CoponsView">
           <Key>
@@ -2505,6 +2365,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
           <Property Name="NklKind" Type="Int32" />
           <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="tim_srf" Type="Time" Precision="7" />
+          <Property Name="review" Type="Int32" />
         </EntityType>
         <EntityType Name="KznaKasView">
           <Key>
@@ -2691,6 +2553,28 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
             </Dependent>
           </ReferentialConstraint>
         </Association>
+        <EntityType Name="carts2">
+          <Key>
+            <PropertyRef Name="newid" />
+          </Key>
+          <Property Name="newid" Type="Int32" Nullable="false" />
+          <Property Name="krt_id" Type="Int32" />
+          <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+          <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="qunt" Type="Int16" />
+          <Property Name="num" Type="Int16" />
+          <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="allow" Type="Boolean" />
+          <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="CenterId" Type="Int32" />
+        </EntityType>
         </Schema>
     </edmx:ConceptualModels>
     <!-- C-S mapping content -->
@@ -2724,53 +2608,6 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <FunctionImportMapping FunctionImportName="Add_ksyma3" FunctionName="aghrpaModel.Store.Add_ksyma3" />
           <FunctionImportMapping FunctionImportName="DeletCopons" FunctionName="aghrpaModel.Store.DeletCopons" />
           <FunctionImportMapping FunctionImportName="Esaldeletedst" FunctionName="aghrpaModel.Store.Esaldeletedst" />
-          <FunctionImportMapping FunctionImportName="sp_alterdiagram" FunctionName="aghrpaModel.Store.sp_alterdiagram" />
-          <FunctionImportMapping FunctionImportName="sp_creatediagram" FunctionName="aghrpaModel.Store.sp_creatediagram" />
-          <FunctionImportMapping FunctionImportName="sp_dropdiagram" FunctionName="aghrpaModel.Store.sp_dropdiagram" />
-          <FunctionImportMapping FunctionImportName="sp_helpdiagramdefinition" FunctionName="aghrpaModel.Store.sp_helpdiagramdefinition">
-            <ResultMapping>
-              <ComplexTypeMapping TypeName="aghrpaModel.sp_helpdiagramdefinition_Result">
-                <ScalarProperty Name="version" ColumnName="version" />
-                <ScalarProperty Name="definition" ColumnName="definition" />
-              </ComplexTypeMapping>
-            </ResultMapping>
-          </FunctionImportMapping>
-          <FunctionImportMapping FunctionImportName="sp_helpdiagrams" FunctionName="aghrpaModel.Store.sp_helpdiagrams">
-            <ResultMapping>
-              <ComplexTypeMapping TypeName="aghrpaModel.sp_helpdiagrams_Result">
-                <ScalarProperty Name="Database" ColumnName="Database" />
-                <ScalarProperty Name="Name" ColumnName="Name" />
-                <ScalarProperty Name="ID" ColumnName="ID" />
-                <ScalarProperty Name="Owner" ColumnName="Owner" />
-                <ScalarProperty Name="OwnerID" ColumnName="OwnerID" />
-              </ComplexTypeMapping>
-            </ResultMapping>
-          </FunctionImportMapping>
-          <FunctionImportMapping FunctionImportName="sp_renamediagram" FunctionName="aghrpaModel.Store.sp_renamediagram" />
-          <FunctionImportMapping FunctionImportName="sp_upgraddiagrams" FunctionName="aghrpaModel.Store.sp_upgraddiagrams" />
-          <EntitySetMapping Name="carts2">
-            <EntityTypeMapping TypeName="aghrpaModel.carts2">
-              <MappingFragment StoreEntitySet="carts2">
-                <ScalarProperty Name="CenterId" ColumnName="CenterId" />
-                <ScalarProperty Name="user_nam" ColumnName="user_nam" />
-                <ScalarProperty Name="allow" ColumnName="allow" />
-                <ScalarProperty Name="stat" ColumnName="stat" />
-                <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
-                <ScalarProperty Name="n_esal" ColumnName="n_esal" />
-                <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
-                <ScalarProperty Name="num" ColumnName="num" />
-                <ScalarProperty Name="qunt" ColumnName="qunt" />
-                <ScalarProperty Name="phon2" ColumnName="phon2" />
-                <ScalarProperty Name="phon1" ColumnName="phon1" />
-                <ScalarProperty Name="adrs" ColumnName="adrs" />
-                <ScalarProperty Name="plac" ColumnName="plac" />
-                <ScalarProperty Name="k_id" ColumnName="k_id" />
-                <ScalarProperty Name="nam" ColumnName="nam" />
-                <ScalarProperty Name="krt_id" ColumnName="krt_id" />
-                <ScalarProperty Name="newid" ColumnName="newid" />
-              </MappingFragment>
-            </EntityTypeMapping>
-          </EntitySetMapping>
           <EntitySetMapping Name="Copons">
             <EntityTypeMapping TypeName="aghrpaModel.Copons">
               <MappingFragment StoreEntitySet="Copons">
@@ -2837,6 +2674,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
               <MappingFragment StoreEntitySet="Esaldeleted">
                 <ScalarProperty Name="GMgrUser" ColumnName="GMgrUser" />
                 <ScalarProperty Name="MgrKznaUser" ColumnName="MgrKznaUser" />
+                <ScalarProperty Name="DeletingTime" ColumnName="DeletingTime" />
+                <ScalarProperty Name="DeletingDate" ColumnName="DeletingDate" />
                 <ScalarProperty Name="MorgaUser" ColumnName="MorgaUser" />
                 <ScalarProperty Name="bankname" ColumnName="bankname" />
                 <ScalarProperty Name="datconvert" ColumnName="datconvert" />
@@ -3011,17 +2850,6 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>
-          <EntitySetMapping Name="sysdiagrams">
-            <EntityTypeMapping TypeName="aghrpaModel.sysdiagrams">
-              <MappingFragment StoreEntitySet="sysdiagrams">
-                <ScalarProperty Name="definition" ColumnName="definition" />
-                <ScalarProperty Name="version" ColumnName="version" />
-                <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
-                <ScalarProperty Name="principal_id" ColumnName="principal_id" />
-                <ScalarProperty Name="name" ColumnName="name" />
-              </MappingFragment>
-            </EntityTypeMapping>
-          </EntitySetMapping>
           <EntitySetMapping Name="TableMaxId">
             <EntityTypeMapping TypeName="aghrpaModel.TableMaxId">
               <MappingFragment StoreEntitySet="TableMaxId">
@@ -3056,6 +2884,32 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
                 <ScalarProperty Name="qunt" ColumnName="qunt" />
                 <ScalarProperty Name="lod" ColumnName="lod" />
                 <ScalarProperty Name="id" ColumnName="id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CartsUpdated">
+            <EntityTypeMapping TypeName="aghrpaModel.CartsUpdated">
+              <MappingFragment StoreEntitySet="CartsUpdated">
+                <ScalarProperty Name="TimeUpdate" ColumnName="TimeUpdate" />
+                <ScalarProperty Name="DateUpdate" ColumnName="DateUpdate" />
+                <ScalarProperty Name="CenterId" ColumnName="CenterId" />
+                <ScalarProperty Name="UserUpdate" ColumnName="UserUpdate" />
+                <ScalarProperty Name="allow" ColumnName="allow" />
+                <ScalarProperty Name="stat" ColumnName="stat" />
+                <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
+                <ScalarProperty Name="n_esal" ColumnName="n_esal" />
+                <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
+                <ScalarProperty Name="num" ColumnName="num" />
+                <ScalarProperty Name="qunt" ColumnName="qunt" />
+                <ScalarProperty Name="phon2" ColumnName="phon2" />
+                <ScalarProperty Name="phon1" ColumnName="phon1" />
+                <ScalarProperty Name="adrs" ColumnName="adrs" />
+                <ScalarProperty Name="plac" ColumnName="plac" />
+                <ScalarProperty Name="k_id" ColumnName="k_id" />
+                <ScalarProperty Name="nam" ColumnName="nam" />
+                <ScalarProperty Name="krt_id" ColumnName="krt_id" />
+                <ScalarProperty Name="newid" ColumnName="newid" />
+                <ScalarProperty Name="Id" ColumnName="Id" />
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>
@@ -3164,7 +3018,6 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <EntitySetMapping Name="emp">
             <EntityTypeMapping TypeName="aghrpaModel.emp">
               <MappingFragment StoreEntitySet="emp">
-                <ScalarProperty Name="CenterId" ColumnName="CenterId" />
                 <ScalarProperty Name="name" ColumnName="name" />
                 <ScalarProperty Name="dep" ColumnName="dep" />
                 <ScalarProperty Name="id" ColumnName="id" />
@@ -3299,16 +3152,26 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <EntitySetMapping Name="CoponsUCopHistory">
             <EntityTypeMapping TypeName="aghrpaModel.CoponsUCopHistory">
               <MappingFragment StoreEntitySet="CoponsUCopHistory">
+                <ScalarProperty Name="review" ColumnName="review" />
+                <ScalarProperty Name="tim_srf" ColumnName="tim_srf" />
+                <ScalarProperty Name="CarNum" ColumnName="CarNum" />
+                <ScalarProperty Name="NklKind" ColumnName="NklKind" />
+                <ScalarProperty Name="Mnfth" ColumnName="Mnfth" />
+                <ScalarProperty Name="DateSrf" ColumnName="DateSrf" />
                 <ScalarProperty Name="DatSrf" ColumnName="DatSrf" />
                 <ScalarProperty Name="srf" ColumnName="srf" />
+                <ScalarProperty Name="DateHgz" ColumnName="DateHgz" />
                 <ScalarProperty Name="DatHgz" ColumnName="DatHgz" />
+                <ScalarProperty Name="crntblnc" ColumnName="crntblnc" />
                 <ScalarProperty Name="qunt" ColumnName="qunt" />
+                <ScalarProperty Name="prvblnc" ColumnName="prvblnc" />
                 <ScalarProperty Name="SecId" ColumnName="SecId" />
                 <ScalarProperty Name="CatId" ColumnName="CatId" />
                 <ScalarProperty Name="id" ColumnName="id" />
                 <ScalarProperty Name="IdCopon" ColumnName="IdCopon" />
                 <ScalarProperty Name="IdOp" ColumnName="IdOp" />
                 <ScalarProperty Name="IdKzna" ColumnName="IdKzna" />
+                <ScalarProperty Name="IdCounter" ColumnName="IdCounter" />
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>
@@ -3342,6 +3205,8 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
           <EntitySetMapping Name="CopUnCopHstry">
             <EntityTypeMapping TypeName="aghrpaModel.CopUnCopHstry">
               <MappingFragment StoreEntitySet="CopUnCopHstry">
+                <ScalarProperty Name="review" ColumnName="review" />
+                <ScalarProperty Name="tim_srf" ColumnName="tim_srf" />
                 <ScalarProperty Name="CarNum" ColumnName="CarNum" />
                 <ScalarProperty Name="NklKind" ColumnName="NklKind" />
                 <ScalarProperty Name="Mnfth" ColumnName="Mnfth" />
@@ -3417,7 +3282,30 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
               </MappingFragment>
             </EntityTypeMapping>
           </EntitySetMapping>
-        </EntityContainerMapping>
+          <EntitySetMapping Name="carts2">
+            <EntityTypeMapping TypeName="aghrpaModel.carts2">
+              <MappingFragment StoreEntitySet="carts2">
+                <ScalarProperty Name="CenterId" ColumnName="CenterId" />
+                <ScalarProperty Name="user_nam" ColumnName="user_nam" />
+                <ScalarProperty Name="allow" ColumnName="allow" />
+                <ScalarProperty Name="stat" ColumnName="stat" />
+                <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
+                <ScalarProperty Name="n_esal" ColumnName="n_esal" />
+                <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
+                <ScalarProperty Name="num" ColumnName="num" />
+                <ScalarProperty Name="qunt" ColumnName="qunt" />
+                <ScalarProperty Name="phon2" ColumnName="phon2" />
+                <ScalarProperty Name="phon1" ColumnName="phon1" />
+                <ScalarProperty Name="adrs" ColumnName="adrs" />
+                <ScalarProperty Name="plac" ColumnName="plac" />
+                <ScalarProperty Name="k_id" ColumnName="k_id" />
+                <ScalarProperty Name="nam" ColumnName="nam" />
+                <ScalarProperty Name="krt_id" ColumnName="krt_id" />
+                <ScalarProperty Name="newid" ColumnName="newid" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          </EntityContainerMapping>
       </Mapping>
     </edmx:Mappings>
   </edmx:Runtime>

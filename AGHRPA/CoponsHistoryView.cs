@@ -35,6 +35,6 @@ namespace AGHRPA
         public int IdCounter { get; set; }
         public Nullable<int> NklKind { get; set; }
         public Nullable<System.TimeSpan> tim_srf { get; set; }
-        public Nullable<bool> review { get; set; }
+        public Nullable<int> review { get; set; }
     }
 }

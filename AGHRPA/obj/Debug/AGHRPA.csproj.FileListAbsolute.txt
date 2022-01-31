@@ -1297,4 +1297,3 @@ E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug
 E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.dll.licenses
 E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.dll
 E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.pdb
-E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\obj\Debug\AGHRPA.csprojResolveAssemblyReference.cache
