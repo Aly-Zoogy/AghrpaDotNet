@@ -229,7 +229,7 @@ namespace AGHRPA
                     break;
                 case "الرقم الألي":
 
-                    sql = "SELECT * FROM [aghrpa].[dbo].[carts2] where newid=@id";
+                    sql = "SELECT * FROM carts2 where newid=@id";
                     n = 1;
                  
                     break;
@@ -298,6 +298,7 @@ namespace AGHRPA
 
         protected void Button5_Click(object sender, EventArgs e)
         {
+            CrtUpdated();
            Boolean b = CheckBox1.Checked;
             if (DropDownList1.Text == "اختر منطقة")
             {
@@ -312,14 +313,16 @@ namespace AGHRPA
             Button5.Enabled = false;
             MultiView1.ActiveViewIndex = 0;
         }
-        void CartUpdated()
+        void CrtUpdated()
         {
-            int x = int.Parse(TextBox1.Text);
-
+            // TimeSpan t = TimeSpan.Parse(DateTime.Now.ToShortTimeString());
+            //int x = int.Parse(TextBox1.Text);
+            int x = btn;
             var d = db.carts2.FirstOrDefault(c => c.newid == x);
             if (d != null)
             {
-                CartsUpdated u = new CartsUpdated()
+                add.AddCartsUpdated(d.newid,int.Parse(d.krt_id.ToString()), d.nam, d.k_id, d.plac, d.adrs, d.phon1, d.phon2, int.Parse(d.qunt.ToString()), int.Parse(d.num.ToString()), d.dat_esh, d.n_esal, d.nmc_elec, d.stat,Boolean.Parse(d.allow.ToString()), Convert.ToString(Session["y"]), DateTime.Parse(DateTime.Now.ToShortDateString()), DateTime.Parse(DateTime.Now.ToShortTimeString()));
+                /* CartsUpdated u = new CartsUpdated()
                 {
                     newid = d.newid,
                     krt_id = d.krt_id,
@@ -336,15 +339,16 @@ namespace AGHRPA
                     nmc_elec = d.nmc_elec,
                     stat = d.stat,
                     allow = d.allow,
-                    UserUpdate = d.user_nam,
-                    CenterId = d.CenterId
-                   
+                    UserUpdate = Convert.ToString(Session["y"]),
+                    CenterId = d.CenterId,
+                    DateUpdate =DateTime.Parse(DateTime.Now.ToShortDateString()),
+                    TimeUpdate =DateTime.Parse(DateTime.Now.ToShortTimeString())
 
-                };
+            };
 
 
                 db.CartsUpdated.Add(u);
-                db.SaveChanges();
+                db.SaveChanges();*/
             }
         }
         protected void Page_UnLoad(object sender, EventArgs e)

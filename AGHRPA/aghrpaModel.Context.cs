@@ -43,7 +43,6 @@ namespace AGHRPA
         public DbSet<TableMaxId> TableMaxId { get; set; }
         public DbSet<TarifaKass> TarifaKass { get; set; }
         public DbSet<carlod> carlod { get; set; }
-        public DbSet<CartsUpdated> CartsUpdated { get; set; }
         public DbSet<collect> collect { get; set; }
         public DbSet<emp> emp { get; set; }
         public DbSet<kor> kor { get; set; }
@@ -60,6 +59,7 @@ namespace AGHRPA
         public DbSet<KznaKasView> KznaKasView { get; set; }
         public DbSet<QassView> QassView { get; set; }
         public DbSet<carts2> carts2 { get; set; }
+        public DbSet<CartsUpdated> CartsUpdated { get; set; }
     
         public virtual int Add_cart(Nullable<int> newid, Nullable<int> krt_id, string nam, string k_id, string plac, string adrs, string phon1, string phon2, Nullable<int> qunt, Nullable<int> num, string dat_esh, string n_esal, string nmc_elec, string stat)
         {

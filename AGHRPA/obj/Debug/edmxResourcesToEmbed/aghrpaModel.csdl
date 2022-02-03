@@ -212,7 +212,6 @@
     <EntitySet Name="TableMaxId" EntityType="aghrpaModel.TableMaxId" />
     <EntitySet Name="TarifaKass" EntityType="aghrpaModel.TarifaKass" />
     <EntitySet Name="carlod" EntityType="aghrpaModel.carlod" />
-    <EntitySet Name="CartsUpdated" EntityType="aghrpaModel.CartsUpdated" />
     <EntitySet Name="collect" EntityType="aghrpaModel.collect" />
     <EntitySet Name="emp" EntityType="aghrpaModel.emp" />
     <EntitySet Name="kor" EntityType="aghrpaModel.kor" />
@@ -273,6 +272,7 @@
       <End Role="QuntRsrvd" EntitySet="QuntRsrvd" />
     </AssociationSet>
     <EntitySet Name="carts2" EntityType="aghrpaModel.carts2" />
+    <EntitySet Name="CartsUpdated" EntityType="aghrpaModel.CartsUpdated" />
   </EntityContainer>
   <ComplexType Name="driv_Result">
     <Property Type="Int32" Name="id" Nullable="false" />
@@ -582,32 +582,6 @@
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
     <Property Name="lod" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
     <Property Name="qunt" Type="Int32" />
-  </EntityType>
-  <EntityType Name="CartsUpdated">
-    <Key>
-      <PropertyRef Name="Id" />
-      <PropertyRef Name="newid" />
-    </Key>
-    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="newid" Type="Int32" Nullable="false" />
-    <Property Name="krt_id" Type="Int32" />
-    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
-    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="qunt" Type="Int16" />
-    <Property Name="num" Type="Int16" />
-    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="allow" Type="Boolean" />
-    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="CenterId" Type="Int32" />
-    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
-    <Property Name="TimeUpdate" Type="Time" Precision="7" />
   </EntityType>
   <EntityType Name="collect">
     <Key>
@@ -1126,5 +1100,31 @@
     <Property Name="allow" Type="Boolean" />
     <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="CenterId" Type="Int32" />
+  </EntityType>
+  <EntityType Name="CartsUpdated">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="newid" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="newid" Type="Int32" Nullable="false" />
+    <Property Name="krt_id" Type="Int32" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int16" />
+    <Property Name="num" Type="Int16" />
+    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="allow" Type="Boolean" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="DateTime" Precision="3" />
   </EntityType>
 </Schema>

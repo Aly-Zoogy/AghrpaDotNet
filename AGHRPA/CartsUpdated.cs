@@ -33,6 +33,6 @@ namespace AGHRPA
         public string UserUpdate { get; set; }
         public Nullable<int> CenterId { get; set; }
         public Nullable<System.DateTime> DateUpdate { get; set; }
-        public Nullable<System.TimeSpan> TimeUpdate { get; set; }
+        public Nullable<System.DateTime> TimeUpdate { get; set; }
     }
 }

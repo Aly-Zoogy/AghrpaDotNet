@@ -120,6 +120,37 @@ namespace AGHRPA
             cmd.ExecuteNonQuery();
             cn.Close();
         }
+        public void AddCartsUpdated(int newid, int crt_id, string nam, string k_id, string plac, string adrs, string phon1, string phon2, int qunt, int num, string dat_esh, string n_esal, string nmc_elec, string stat, Boolean allow, string UserUpdate,DateTime DateUpdate,DateTime TimeUpdate)
+        {
+
+            if (cn.State == ConnectionState.Closed)
+            {
+                cn.Open();
+
+            }
+            SqlCommand cmd = new SqlCommand("AddCartsUpdated", cn);
+            cmd.CommandType = CommandType.StoredProcedure;
+            cmd.Parameters.AddWithValue("@newid", newid);
+            cmd.Parameters.AddWithValue("@krt_id", crt_id);
+            cmd.Parameters.AddWithValue("@nam", nam);
+            cmd.Parameters.AddWithValue("@k_id", k_id);
+            cmd.Parameters.AddWithValue("@plac", plac);
+            cmd.Parameters.AddWithValue("@adrs", adrs);
+            cmd.Parameters.AddWithValue("@phon1", phon1);
+            cmd.Parameters.AddWithValue("@phon2", phon2);
+            cmd.Parameters.AddWithValue("@qunt", qunt);
+            cmd.Parameters.AddWithValue("@num", num);
+            cmd.Parameters.AddWithValue("@dat_esh", dat_esh);
+            cmd.Parameters.AddWithValue("@n_esal", n_esal);
+            cmd.Parameters.AddWithValue("@nmc_elec", nmc_elec);
+            cmd.Parameters.AddWithValue("@stat", stat);
+            cmd.Parameters.AddWithValue("@allow", allow);
+            cmd.Parameters.AddWithValue("@UserUpdate", UserUpdate);
+            cmd.Parameters.AddWithValue("@DateUpdate", DateUpdate);
+            cmd.Parameters.AddWithValue("@TimeUpdate", TimeUpdate);
+            cmd.ExecuteNonQuery();
+            cn.Close();
+        }
         public void Add_ksyma(int id, string nam, string num_tw, int knd_tw, Single watrk, int watrg, Single shpk, int shpg, Single drypak, int drypag, Single nklk, int nklg, Single frokk, int frokg, Single othrk, int othrg, decimal sm, DateTime dat, string prv,string totalstring,int qunt)
         {
 

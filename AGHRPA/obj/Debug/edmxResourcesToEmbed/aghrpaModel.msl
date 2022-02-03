@@ -307,32 +307,6 @@
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
-    <EntitySetMapping Name="CartsUpdated">
-      <EntityTypeMapping TypeName="aghrpaModel.CartsUpdated">
-        <MappingFragment StoreEntitySet="CartsUpdated">
-          <ScalarProperty Name="TimeUpdate" ColumnName="TimeUpdate" />
-          <ScalarProperty Name="DateUpdate" ColumnName="DateUpdate" />
-          <ScalarProperty Name="CenterId" ColumnName="CenterId" />
-          <ScalarProperty Name="UserUpdate" ColumnName="UserUpdate" />
-          <ScalarProperty Name="allow" ColumnName="allow" />
-          <ScalarProperty Name="stat" ColumnName="stat" />
-          <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
-          <ScalarProperty Name="n_esal" ColumnName="n_esal" />
-          <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
-          <ScalarProperty Name="num" ColumnName="num" />
-          <ScalarProperty Name="qunt" ColumnName="qunt" />
-          <ScalarProperty Name="phon2" ColumnName="phon2" />
-          <ScalarProperty Name="phon1" ColumnName="phon1" />
-          <ScalarProperty Name="adrs" ColumnName="adrs" />
-          <ScalarProperty Name="plac" ColumnName="plac" />
-          <ScalarProperty Name="k_id" ColumnName="k_id" />
-          <ScalarProperty Name="nam" ColumnName="nam" />
-          <ScalarProperty Name="krt_id" ColumnName="krt_id" />
-          <ScalarProperty Name="newid" ColumnName="newid" />
-          <ScalarProperty Name="Id" ColumnName="Id" />
-        </MappingFragment>
-      </EntityTypeMapping>
-    </EntitySetMapping>
     <EntitySetMapping Name="collect">
       <EntityTypeMapping TypeName="aghrpaModel.collect">
         <MappingFragment StoreEntitySet="collect">
@@ -722,6 +696,32 @@
           <ScalarProperty Name="nam" ColumnName="nam" />
           <ScalarProperty Name="krt_id" ColumnName="krt_id" />
           <ScalarProperty Name="newid" ColumnName="newid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CartsUpdated">
+      <EntityTypeMapping TypeName="aghrpaModel.CartsUpdated">
+        <MappingFragment StoreEntitySet="CartsUpdated">
+          <ScalarProperty Name="TimeUpdate" ColumnName="TimeUpdate" />
+          <ScalarProperty Name="DateUpdate" ColumnName="DateUpdate" />
+          <ScalarProperty Name="CenterId" ColumnName="CenterId" />
+          <ScalarProperty Name="UserUpdate" ColumnName="UserUpdate" />
+          <ScalarProperty Name="allow" ColumnName="allow" />
+          <ScalarProperty Name="stat" ColumnName="stat" />
+          <ScalarProperty Name="nmc_elec" ColumnName="nmc_elec" />
+          <ScalarProperty Name="n_esal" ColumnName="n_esal" />
+          <ScalarProperty Name="dat_esh" ColumnName="dat_esh" />
+          <ScalarProperty Name="num" ColumnName="num" />
+          <ScalarProperty Name="qunt" ColumnName="qunt" />
+          <ScalarProperty Name="phon2" ColumnName="phon2" />
+          <ScalarProperty Name="phon1" ColumnName="phon1" />
+          <ScalarProperty Name="adrs" ColumnName="adrs" />
+          <ScalarProperty Name="plac" ColumnName="plac" />
+          <ScalarProperty Name="k_id" ColumnName="k_id" />
+          <ScalarProperty Name="nam" ColumnName="nam" />
+          <ScalarProperty Name="krt_id" ColumnName="krt_id" />
+          <ScalarProperty Name="newid" ColumnName="newid" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>

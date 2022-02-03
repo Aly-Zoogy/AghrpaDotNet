@@ -58,7 +58,7 @@ warning 6002: The table/view 'aghrpa32.dbo.CartsUpdated' does not have a primary
     <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
     <Property Name="CenterId" Type="int" />
     <Property Name="DateUpdate" Type="date" />
-    <Property Name="TimeUpdate" Type="time" Precision="7" />
+    <Property Name="TimeUpdate" Type="datetime" />
   </EntityType>
   <!--Errors Found During Generation:
 warning 6002: The table/view 'aghrpa32.dbo.collect' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
