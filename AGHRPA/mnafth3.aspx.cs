@@ -300,13 +300,13 @@ namespace AGHRPA
         {
             CrtUpdated();
            Boolean b = CheckBox1.Checked;
-            if (DropDownList1.Text == "اختر منطقة")
+            if (DropDownList1.SelectedItem.Text == "اختر منطقة")
             {
                 add.edtcart(TextBox3.Text, TextBox12.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox8.Text, TextBox9.Text, DropDownList4.Text,btn,CheckBox1.Checked);
             }
             else
             {
-                add.edtcart(TextBox3.Text, DropDownList1.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox8.Text, TextBox9.Text, DropDownList4.Text, btn, CheckBox1.Checked);
+                add.edtcart(TextBox3.Text, DropDownList1.SelectedItem.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox8.Text, TextBox9.Text, DropDownList4.Text, btn, CheckBox1.Checked);
             }
             Response.Write("<script>alert('تم التعديل')</script>");
             cler();

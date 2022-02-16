@@ -14,7 +14,7 @@ namespace AGHRPA
     public class Class1
     {
        // public SqlConnection cn = new SqlConnection("Data Source=41.39.56.50;Initial Catalog=aghrpa32;Integrated Security=True");
-        public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=aghrpa32;Persist Security Info=True;User ID=net;Password=NETwork2000");
+        public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=aghrpa;Persist Security Info=True;User ID=net;Password=NETwork2000");
        
         public Class1()
         {
