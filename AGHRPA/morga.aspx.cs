@@ -48,7 +48,11 @@ namespace AGHRPA
             {
                 TextBox2.Text = DateTime.Now.ToShortDateString();
             }
-            Response.Redirect("~/wtrmn.aspx?dat=" + TextBox2.Text + "&kor=" + DropDownList2.Text + "");
+            DateTime d = DateTime.Parse(TextBox2.Text);
+            string da = d.Date.ToString("dd/MM/yyyy");
+            //  Response.Redirect("~/wtrmn.aspx?dat=" + TextBox2.Text + "&kor=" + DropDownList2.Text + "");
+            Response.Redirect("~/rep_home_done.aspx?d=" + da+ "&k=" + DropDownList2.Text + "");
+
         }
 
         
@@ -63,7 +67,7 @@ namespace AGHRPA
                 TextBox1.Text = DateTime.Now.ToShortDateString();
             }
 
-            Response.Redirect("~/kazrep.aspx?dat=" + TextBox1.Text + "&emp=" + DropDownList1.SelectedValue + "");
+            Response.Redirect("~/kazrep2.aspx?dat=" + TextBox1.Text + "&prv=" + DropDownList1.SelectedValue + "");
             
 
         }

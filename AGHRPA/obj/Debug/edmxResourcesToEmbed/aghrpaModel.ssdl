@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Schema Namespace="aghrpaModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+<Schema Namespace="Aghreba_GharbModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.carlod' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.carlod' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="carlod">
     <Key>
       <PropertyRef Name="id" />
@@ -9,6 +9,17 @@ warning 6002: The table/view 'aghrpa32.dbo.carlod' does not have a primary key d
     <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
     <Property Name="lod" Type="nvarchar" MaxLength="20" />
     <Property Name="qunt" Type="int" />
+  </EntityType>
+  <EntityType Name="cart_hist">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="new_id" Type="int" />
+    <Property Name="cart_no" Type="nvarchar" MaxLength="50" />
+    <Property Name="date" Type="date" />
+    <Property Name="username" Type="nvarchar" MaxLength="150" />
+    <Property Name="CenterId" Type="int" />
   </EntityType>
   <EntityType Name="carts2">
     <Key>
@@ -31,13 +42,12 @@ warning 6002: The table/view 'aghrpa32.dbo.carlod' does not have a primary key d
     <Property Name="allow" Type="bit" />
     <Property Name="user_nam" Type="nvarchar" MaxLength="50" />
     <Property Name="CenterId" Type="int" />
+    <Property Name="file_no" Type="nvarchar" MaxLength="50" />
+    <Property Name="distn" Type="int" />
   </EntityType>
-  <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.CartsUpdated' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="CartsUpdated">
     <Key>
       <PropertyRef Name="Id" />
-      <PropertyRef Name="newid" />
     </Key>
     <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
     <Property Name="newid" Type="int" Nullable="false" />
@@ -58,10 +68,17 @@ warning 6002: The table/view 'aghrpa32.dbo.CartsUpdated' does not have a primary
     <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
     <Property Name="CenterId" Type="int" />
     <Property Name="DateUpdate" Type="date" />
-    <Property Name="TimeUpdate" Type="datetime" />
+    <Property Name="TimeUpdate" Type="time" Precision="7" />
+  </EntityType>
+  <EntityType Name="Centers">
+    <Key>
+      <PropertyRef Name="CenterId" />
+    </Key>
+    <Property Name="CenterId" Type="int" Nullable="false" />
+    <Property Name="CenterName" Type="nvarchar" MaxLength="50" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.collect' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.collect' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="collect">
     <Key>
       <PropertyRef Name="ID" />
@@ -221,15 +238,35 @@ warning 6002: The table/view 'aghrpa32.dbo.collect' does not have a primary key 
     <Property Name="nam" Type="nvarchar" MaxLength="50" />
     <Property Name="car_num" Type="nvarchar" MaxLength="50" />
   </EntityType>
+  <EntityType Name="EditIngInqaas">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="IdQaas" Type="int" Nullable="false" />
+    <Property Name="nam" Type="nvarchar" MaxLength="50" />
+    <Property Name="adrs" Type="nvarchar" MaxLength="50" />
+    <Property Name="CatId" Type="int" />
+    <Property Name="SecId" Type="int" />
+    <Property Name="krdon" Type="nvarchar" MaxLength="50" />
+    <Property Name="dstnc" Type="decimal" Precision="8" Scale="2" />
+    <Property Name="srf" Type="nvarchar" MaxLength="50" />
+    <Property Name="blnc" Type="float" />
+    <Property Name="phon" Type="nvarchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateOfCreate" Type="datetime" />
+    <Property Name="nots" Type="nvarchar" MaxLength="300" />
+  </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.emp' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.emp' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="emp">
     <Key>
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
-    <Property Name="dep" Type="nchar" MaxLength="10" />
-    <Property Name="name" Type="nchar" MaxLength="50" />
+    <Property Name="dep" Type="nvarchar" MaxLength="50" />
+    <Property Name="name" Type="nvarchar" MaxLength="50" />
+    <Property Name="CenterId" Type="int" />
   </EntityType>
   <EntityType Name="Esaldeleted">
     <Key>
@@ -261,8 +298,67 @@ warning 6002: The table/view 'aghrpa32.dbo.emp' does not have a primary key defi
     <Property Name="MgrKznaUser" Type="nvarchar" MaxLength="50" />
     <Property Name="GMgrUser" Type="nvarchar" MaxLength="50" />
   </EntityType>
+  <EntityType Name="eshtrakat">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="esh_id" Type="nvarchar" MaxLength="50" />
+    <Property Name="nam" Type="nvarchar(max)" />
+    <Property Name="plac" Type="nvarchar" MaxLength="50" />
+    <Property Name="adrs" Type="nvarchar(max)" />
+    <Property Name="phon1" Type="nvarchar" MaxLength="50" />
+    <Property Name="phon2" Type="nvarchar" MaxLength="50" />
+    <Property Name="stat" Type="nvarchar" MaxLength="50" />
+    <Property Name="sarf" Type="nvarchar" MaxLength="50" />
+    <Property Name="distnace" Type="nvarchar" MaxLength="50" />
+    <Property Name="quan" Type="int" />
+    <Property Name="mnfz" Type="nvarchar" MaxLength="50" />
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+  </EntityType>
+  <EntityType Name="komy">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="50" />
+    <Property Name="nam" Type="nvarchar" MaxLength="50" />
+    <Property Name="plac" Type="nvarchar" MaxLength="50" />
+    <Property Name="adrs" Type="nvarchar" MaxLength="200" />
+    <Property Name="phon1" Type="nvarchar" MaxLength="50" />
+    <Property Name="phon2" Type="nvarchar" MaxLength="50" />
+    <Property Name="stat" Type="int" />
+    <Property Name="sarf" Type="nvarchar" MaxLength="50" />
+    <Property Name="distnace" Type="nvarchar" MaxLength="50" />
+    <Property Name="quan" Type="int" />
+    <Property Name="mnfz" Type="nvarchar" MaxLength="50" />
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
+    <Property Name="CenterId" Type="int" />
+    <Property Name="DateUpdate" Type="date" />
+    <Property Name="TimeUpdate" Type="time" Precision="7" />
+  </EntityType>
+  <EntityType Name="komyFrequent">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="50" />
+    <Property Name="nam" Type="nvarchar" MaxLength="50" />
+    <Property Name="plac" Type="nvarchar" MaxLength="50" />
+    <Property Name="adrs" Type="nvarchar" MaxLength="200" />
+    <Property Name="phon1" Type="nvarchar" MaxLength="50" />
+    <Property Name="phon2" Type="nvarchar" MaxLength="50" />
+    <Property Name="stat" Type="int" />
+    <Property Name="sarf" Type="nvarchar" MaxLength="50" />
+    <Property Name="distnace" Type="nvarchar" MaxLength="50" />
+    <Property Name="quan" Type="int" />
+    <Property Name="mnfz" Type="nvarchar" MaxLength="50" />
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
+    <Property Name="CenterId" Type="int" />
+    <Property Name="DateUpdate" Type="date" />
+    <Property Name="TimeUpdate" Type="time" Precision="7" />
+  </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.kor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.kor' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="kor">
     <Key>
       <PropertyRef Name="id" />
@@ -270,11 +366,9 @@ warning 6002: The table/view 'aghrpa32.dbo.kor' does not have a primary key defi
     <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
     <Property Name="korn" Type="nvarchar" MaxLength="50" />
   </EntityType>
-  <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.korap' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="korap">
     <Key>
-      <PropertyRef Name="id" />
+      <PropertyRef Name="pid" />
     </Key>
     <Property Name="id" Type="int" Nullable="false" />
     <Property Name="nam" Type="nchar" MaxLength="50" />
@@ -300,6 +394,12 @@ warning 6002: The table/view 'aghrpa32.dbo.korap' does not have a primary key de
     <Property Name="ghrpmnsrfn" Type="int" />
     <Property Name="port" Type="nvarchar" MaxLength="50" />
     <Property Name="review" Type="int" />
+    <Property Name="car_no" Type="nvarchar" MaxLength="50" />
+    <Property Name="CenterId" Type="int" />
+    <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateUpdate" Type="date" />
+    <Property Name="TimeUpdate" Type="time" Precision="7" />
+    <Property Name="pid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
   </EntityType>
   <EntityType Name="koraptmp">
     <Key>
@@ -329,6 +429,12 @@ warning 6002: The table/view 'aghrpa32.dbo.korap' does not have a primary key de
     <Property Name="ghrpmnsrfn" Type="int" />
     <Property Name="port" Type="nvarchar" MaxLength="50" />
     <Property Name="review" Type="int" />
+    <Property Name="car_no" Type="nvarchar" MaxLength="50" />
+    <Property Name="CenterId" Type="int" />
+    <Property Name="UserUpdate" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateUpdate" Type="date" />
+    <Property Name="TimeUpdate" Type="time" Precision="7" />
+    <Property Name="pid" Type="int" />
   </EntityType>
   <EntityType Name="KznaKass">
     <Key>
@@ -364,8 +470,39 @@ warning 6002: The table/view 'aghrpa32.dbo.korap' does not have a primary key de
     <Property Name="datconvert" Type="nvarchar" MaxLength="50" />
     <Property Name="bankname" Type="nvarchar" MaxLength="50" />
   </EntityType>
+  <EntityType Name="kzy">
+    <Key>
+      <PropertyRef Name="id_pk" />
+    </Key>
+    <Property Name="id" Type="bigint" />
+    <Property Name="nam" Type="nvarchar" MaxLength="150" />
+    <Property Name="num_tw" Type="nvarchar" MaxLength="150" />
+    <Property Name="knd_tw" Type="int" />
+    <Property Name="watrk" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="watrg" Type="int" />
+    <Property Name="shpk" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="shpg" Type="int" />
+    <Property Name="drypak" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="drypag" Type="int" />
+    <Property Name="nklk" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="nklg" Type="int" />
+    <Property Name="frokk" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="frokg" Type="int" />
+    <Property Name="othrk" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="othrg" Type="int" />
+    <Property Name="sm" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="dat" Type="date" />
+    <Property Name="prv" Type="nvarchar" MaxLength="150" />
+    <Property Name="totalstring" Type="nvarchar" MaxLength="150" />
+    <Property Name="qunt" Type="int" />
+    <Property Name="id_pk" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="sarf" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="address" Type="nvarchar" MaxLength="350" />
+    <Property Name="phone" Type="nvarchar" MaxLength="50" />
+    <Property Name="CenterId" Type="int" />
+  </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.login' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.login' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="login">
     <Key>
       <PropertyRef Name="id" />
@@ -381,8 +518,16 @@ warning 6002: The table/view 'aghrpa32.dbo.login' does not have a primary key de
     <Property Name="name" Type="nvarchar" MaxLength="50" />
     <Property Name="CenterId" Type="int" />
   </EntityType>
+  <EntityType Name="MaxNumber">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CenterId" Type="int" Nullable="false" />
+    <Property Name="KorapMaxNumber" Type="bigint" />
+  </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.plac' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.plac' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="plac">
     <Key>
       <PropertyRef Name="id" />
@@ -392,7 +537,7 @@ warning 6002: The table/view 'aghrpa32.dbo.plac' does not have a primary key def
     <Property Name="plc" Type="nvarchar" MaxLength="50" Nullable="false" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.prv' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.prv' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="prv">
     <Key>
       <PropertyRef Name="idprv" />
@@ -416,6 +561,9 @@ warning 6002: The table/view 'aghrpa32.dbo.prv' does not have a primary key defi
     <Property Name="srf" Type="nvarchar" MaxLength="50" />
     <Property Name="blnc" Type="float" />
     <Property Name="phon" Type="nvarchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateOfCreate" Type="datetime" />
+    <Property Name="nots" Type="nvarchar" MaxLength="300" />
   </EntityType>
   <EntityType Name="QasCats">
     <Key>
@@ -473,6 +621,17 @@ warning 6002: The table/view 'aghrpa32.dbo.prv' does not have a primary key defi
     <Property Name="IdOp" Type="int" />
     <Property Name="done" Type="bit" />
   </EntityType>
+  <EntityType Name="read_data">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="mnfaz_id" Type="nvarchar" MaxLength="50" />
+    <Property Name="date" Type="date" />
+    <Property Name="start" Type="nvarchar" MaxLength="50" />
+    <Property Name="read_end" Type="nvarchar" MaxLength="50" />
+    <Property Name="int_id" Type="nvarchar" MaxLength="50" />
+  </EntityType>
   <EntityType Name="Sections">
     <Key>
       <PropertyRef Name="SecId" />
@@ -482,7 +641,7 @@ warning 6002: The table/view 'aghrpa32.dbo.prv' does not have a primary key defi
     <Property Name="CatId" Type="int" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.show_gt' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.show_gt' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="show_gt">
     <Key>
       <PropertyRef Name="num" />
@@ -490,6 +649,16 @@ warning 6002: The table/view 'aghrpa32.dbo.show_gt' does not have a primary key 
     <Property Name="id" Type="int" />
     <Property Name="num" Type="int" Nullable="false" />
     <Property Name="describ" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
   </EntityType>
   <EntityType Name="TableMaxId">
     <Key>
@@ -499,7 +668,7 @@ warning 6002: The table/view 'aghrpa32.dbo.show_gt' does not have a primary key 
     <Property Name="IdKzna" Type="int" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.tarifa' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.tarifa' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="tarifa">
     <Key>
       <PropertyRef Name="id" />
@@ -518,28 +687,30 @@ warning 6002: The table/view 'aghrpa32.dbo.tarifa' does not have a primary key d
     <Property Name="othrk" Type="decimal" Precision="2" Scale="2" />
     <Property Name="othrg" Type="int" />
     <Property Name="sm" Type="decimal" Precision="9" Scale="2" />
+    <Property Name="sarf" Type="bit" />
+    <Property Name="sarf_val" Type="decimal" Precision="18" Scale="2" />
   </EntityType>
   <EntityType Name="TarifaKass">
     <Key>
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="int" Nullable="false" />
-    <Property Name="water" Type="decimal" Precision="9" Scale="3" />
+    <Property Name="water" Type="decimal" Precision="8" Scale="3" />
     <Property Name="WsfWater" Type="nvarchar" MaxLength="50" />
     <Property Name="tnzemy" Type="decimal" Precision="8" Scale="2" />
     <Property Name="WsfTnzemy" Type="nvarchar" MaxLength="50" />
-    <Property Name="srf" Type="decimal" Precision="9" Scale="3" />
+    <Property Name="srf" Type="decimal" Precision="8" Scale="3" />
     <Property Name="WsfSrf" Type="nvarchar" MaxLength="50" />
-    <Property Name="nkl" Type="decimal" Precision="9" Scale="3" />
+    <Property Name="nkl" Type="decimal" Precision="8" Scale="3" />
     <Property Name="WsfNkl" Type="nvarchar" MaxLength="50" />
-    <Property Name="MsarifEdaria" Type="decimal" Precision="9" Scale="4" />
+    <Property Name="MsarifEdaria" Type="decimal" Precision="8" Scale="4" />
     <Property Name="WsfMEdaria" Type="nvarchar" MaxLength="50" />
-    <Property Name="tax" Type="decimal" Precision="9" Scale="3" />
-    <Property Name="frok" Type="decimal" Precision="9" Scale="4" />
+    <Property Name="tax" Type="decimal" Precision="8" Scale="3" />
+    <Property Name="frok" Type="decimal" Precision="8" Scale="4" />
     <Property Name="WsfFrok" Type="nvarchar" MaxLength="50" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.CoponsHistoryView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.CoponsHistoryView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="CoponsHistoryView">
     <Key>
       <PropertyRef Name="IdCopon" />
@@ -566,38 +737,27 @@ warning 6002: The table/view 'aghrpa32.dbo.CoponsHistoryView' does not have a pr
     <Property Name="IdCounter" Type="int" Nullable="false" />
     <Property Name="NklKind" Type="int" />
     <Property Name="tim_srf" Type="time" Precision="7" />
-    <Property Name="review" Type="int" />
+    <Property Name="review" Type="bit" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.CoponsUCopHistory' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.CoponsUCopHistory' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="CoponsUCopHistory">
     <Key>
-      <PropertyRef Name="IdCounter" />
       <PropertyRef Name="IdCopon" />
     </Key>
-    <Property Name="IdCounter" Type="int" Nullable="false" />
     <Property Name="IdKzna" Type="int" />
     <Property Name="IdOp" Type="int" />
     <Property Name="IdCopon" Type="int" Nullable="false" />
     <Property Name="id" Type="int" />
     <Property Name="CatId" Type="int" />
     <Property Name="SecId" Type="int" />
-    <Property Name="prvblnc" Type="int" />
     <Property Name="qunt" Type="int" />
-    <Property Name="crntblnc" Type="int" />
     <Property Name="DatHgz" Type="nvarchar" MaxLength="50" />
-    <Property Name="DateHgz" Type="date" />
     <Property Name="srf" Type="bit" />
     <Property Name="DatSrf" Type="nvarchar" MaxLength="50" />
-    <Property Name="DateSrf" Type="date" />
-    <Property Name="Mnfth" Type="nvarchar" MaxLength="50" />
-    <Property Name="NklKind" Type="int" />
-    <Property Name="CarNum" Type="nvarchar" MaxLength="50" />
-    <Property Name="tim_srf" Type="time" Precision="7" />
-    <Property Name="review" Type="int" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.CoponsView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.CoponsView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="CoponsView">
     <Key>
       <PropertyRef Name="IdCopon" />
@@ -624,9 +784,10 @@ warning 6002: The table/view 'aghrpa32.dbo.CoponsView' does not have a primary k
     <Property Name="NklKind" Type="int" />
     <Property Name="adrs" Type="nvarchar" MaxLength="50" />
     <Property Name="DateHgz" Type="date" />
+    <Property Name="Sanitation" Type="nvarchar" MaxLength="50" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.CopUnCopHstry' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.CopUnCopHstry' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="CopUnCopHstry">
     <Key>
       <PropertyRef Name="IdCounter" />
@@ -650,11 +811,19 @@ warning 6002: The table/view 'aghrpa32.dbo.CopUnCopHstry' does not have a primar
     <Property Name="Mnfth" Type="nvarchar" MaxLength="50" />
     <Property Name="NklKind" Type="int" />
     <Property Name="CarNum" Type="nvarchar" MaxLength="50" />
-    <Property Name="tim_srf" Type="time" Precision="7" />
-    <Property Name="review" Type="int" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.KznaKasView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.KznaInYear' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="KznaInYear">
+    <Key>
+      <PropertyRef Name="الشهر" />
+    </Key>
+    <Property Name="عدد الايصالات" Type="int" />
+    <Property Name="مجموع الاطنان" Type="int" />
+    <Property Name="الشهر" Type="varchar" MaxLength="25" Nullable="false" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'Aghreba_Gharb.dbo.KznaKasView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="KznaKasView">
     <Key>
       <PropertyRef Name="IdKzna" />
@@ -692,7 +861,7 @@ warning 6002: The table/view 'aghrpa32.dbo.KznaKasView' does not have a primary 
     <Property Name="bankname" Type="nvarchar" MaxLength="50" />
   </EntityType>
   <!--Errors Found During Generation:
-warning 6002: The table/view 'aghrpa32.dbo.QassView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+warning 6002: The table/view 'Aghreba_Gharb.dbo.QassView' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
   <EntityType Name="QassView">
     <Key>
       <PropertyRef Name="id" />
@@ -782,6 +951,18 @@ warning 6002: The table/view 'aghrpa32.dbo.QassView' does not have a primary key
       </Dependent>
     </ReferentialConstraint>
   </Association>
+  <Association Name="FK_KorapMaxNumber_Centers">
+    <End Role="Centers" Type="Self.Centers" Multiplicity="1" />
+    <End Role="MaxNumber" Type="Self.MaxNumber" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Centers">
+        <PropertyRef Name="CenterId" />
+      </Principal>
+      <Dependent Role="MaxNumber">
+        <PropertyRef Name="CenterId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
   <Association Name="FK_qaas_QasCats">
     <End Role="QasCats" Type="Self.QasCats" Multiplicity="0..1" />
     <End Role="qaas" Type="Self.qaas" Multiplicity="*" />
@@ -842,557 +1023,350 @@ warning 6002: The table/view 'aghrpa32.dbo.QassView' does not have a primary key
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Function Name="Add_cart" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="newid" Type="int" Mode="In" />
-    <Parameter Name="krt_id" Type="int" Mode="In" />
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="k_id" Type="nvarchar" Mode="In" />
-    <Parameter Name="plac" Type="nvarchar" Mode="In" />
-    <Parameter Name="adrs" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon1" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon2" Type="nvarchar" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-    <Parameter Name="num" Type="int" Mode="In" />
-    <Parameter Name="dat_esh" Type="nvarchar" Mode="In" />
-    <Parameter Name="n_esal" Type="nvarchar" Mode="In" />
-    <Parameter Name="nmc_elec" Type="nvarchar" Mode="In" />
-    <Parameter Name="stat" Type="nvarchar" Mode="In" />
-  </Function>
-  <Function Name="Add_cart2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="newid" Type="int" Mode="In" />
-    <Parameter Name="krt_id" Type="int" Mode="In" />
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="k_id" Type="nvarchar" Mode="In" />
-    <Parameter Name="plac" Type="nvarchar" Mode="In" />
-    <Parameter Name="adrs" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon1" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon2" Type="nvarchar" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-    <Parameter Name="num" Type="int" Mode="In" />
-    <Parameter Name="dat_esh" Type="nvarchar" Mode="In" />
-    <Parameter Name="n_esal" Type="nvarchar" Mode="In" />
-    <Parameter Name="nmc_elec" Type="nvarchar" Mode="In" />
-    <Parameter Name="stat" Type="nvarchar" Mode="In" />
-    <Parameter Name="user_nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="CenterId" Type="int" Mode="In" />
-  </Function>
-  <Function Name="Add_Cust" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="plac" Type="nvarchar" Mode="In" />
-    <Parameter Name="adrs" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon2" Type="nvarchar" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-    <Parameter Name="ghrp" Type="nvarchar" Mode="In" />
-    <Parameter Name="ghrpt" Type="nvarchar" Mode="In" />
-    <Parameter Name="dat_hgz" Type="datetime" Mode="In" />
-    <Parameter Name="tim_hgz" Type="datetime" Mode="In" />
-    <Parameter Name="kind" Type="int" Mode="In" />
-    <Parameter Name="num" Type="nvarchar" Mode="In" />
-  </Function>
-  <Function Name="Add_driver_car" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="car_num" Type="nvarchar" Mode="In" />
-  </Function>
-  <Function Name="Add_ksyma" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="id" Type="int" Mode="In" />
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="num_tw" Type="nvarchar" Mode="In" />
-    <Parameter Name="knd_tw" Type="int" Mode="In" />
-    <Parameter Name="watrk" Type="float" Mode="In" />
-    <Parameter Name="watrg" Type="int" Mode="In" />
-    <Parameter Name="shpk" Type="float" Mode="In" />
-    <Parameter Name="shpg" Type="int" Mode="In" />
-    <Parameter Name="drypak" Type="float" Mode="In" />
-    <Parameter Name="drypag" Type="int" Mode="In" />
-    <Parameter Name="nklk" Type="float" Mode="In" />
-    <Parameter Name="nklg" Type="int" Mode="In" />
-    <Parameter Name="frokk" Type="float" Mode="In" />
-    <Parameter Name="frokg" Type="int" Mode="In" />
-    <Parameter Name="othrk" Type="float" Mode="In" />
-    <Parameter Name="othrg" Type="int" Mode="In" />
-    <Parameter Name="sm" Type="float" Mode="In" />
-    <Parameter Name="dat" Type="date" Mode="In" />
-    <Parameter Name="prv" Type="nvarchar" Mode="In" />
-    <Parameter Name="totalstring" Type="nvarchar" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-  </Function>
-  <Function Name="Add_ksyma2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="id" Type="int" Mode="In" />
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="num_tw" Type="nvarchar" Mode="In" />
-    <Parameter Name="knd_tw" Type="int" Mode="In" />
-    <Parameter Name="watrk" Type="float" Mode="In" />
-    <Parameter Name="watrg" Type="int" Mode="In" />
-    <Parameter Name="shpk" Type="float" Mode="In" />
-    <Parameter Name="shpg" Type="int" Mode="In" />
-    <Parameter Name="drypak" Type="float" Mode="In" />
-    <Parameter Name="drypag" Type="int" Mode="In" />
-    <Parameter Name="nklk" Type="float" Mode="In" />
-    <Parameter Name="nklg" Type="int" Mode="In" />
-    <Parameter Name="frokk" Type="float" Mode="In" />
-    <Parameter Name="frokg" Type="int" Mode="In" />
-    <Parameter Name="sm" Type="float" Mode="In" />
-    <Parameter Name="dat" Type="date" Mode="In" />
-    <Parameter Name="prv" Type="nvarchar" Mode="In" />
-  </Function>
-  <Function Name="Add_ksyma3" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="id" Type="int" Mode="In" />
-    <Parameter Name="nam" Type="nvarchar" Mode="In" />
-    <Parameter Name="num_tw" Type="nvarchar" Mode="In" />
-    <Parameter Name="knd_tw" Type="int" Mode="In" />
-    <Parameter Name="watrk" Type="float" Mode="In" />
-    <Parameter Name="watrg" Type="int" Mode="In" />
-    <Parameter Name="shpk" Type="float" Mode="In" />
-    <Parameter Name="shpg" Type="int" Mode="In" />
-    <Parameter Name="drypak" Type="float" Mode="In" />
-    <Parameter Name="drypag" Type="int" Mode="In" />
-    <Parameter Name="nklk" Type="float" Mode="In" />
-    <Parameter Name="nklg" Type="int" Mode="In" />
-    <Parameter Name="frokk" Type="float" Mode="In" />
-    <Parameter Name="frokg" Type="int" Mode="In" />
-    <Parameter Name="othrk" Type="float" Mode="In" />
-    <Parameter Name="othrg" Type="int" Mode="In" />
-    <Parameter Name="sm" Type="float" Mode="In" />
-    <Parameter Name="dat" Type="date" Mode="In" />
-    <Parameter Name="prv" Type="nvarchar" Mode="In" />
-    <Parameter Name="totalstring" Type="nvarchar" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-  </Function>
-  <Function Name="DeletCopons" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="IdKzna" Type="int" Mode="In" />
-    <Parameter Name="IdOp" Type="int" Mode="In" />
-    <Parameter Name="id" Type="int" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-  </Function>
-  <Function Name="driv" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="dat_endtw" Type="date" Mode="In" />
-    <Parameter Name="drivr" Type="nvarchar" Mode="In" />
-  </Function>
-  <Function Name="edtcrt" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="k_id" Type="nvarchar" Mode="In" />
-    <Parameter Name="plac" Type="nvarchar" Mode="In" />
-    <Parameter Name="adrs" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon1" Type="nvarchar" Mode="In" />
-    <Parameter Name="phon2" Type="nvarchar" Mode="In" />
-    <Parameter Name="qunt" Type="int" Mode="In" />
-    <Parameter Name="num" Type="int" Mode="In" />
-    <Parameter Name="n_esal" Type="nvarchar" Mode="In" />
-    <Parameter Name="nmc_elec" Type="nvarchar" Mode="In" />
-    <Parameter Name="stat" Type="nvarchar" Mode="In" />
-    <Parameter Name="newid" Type="int" Mode="In" />
-    <Parameter Name="allow" Type="bit" Mode="In" />
-  </Function>
-  <Function Name="Esaldeletedst" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
-    <Parameter Name="IdKzna" Type="int" Mode="In" />
-    <Parameter Name="id" Type="int" Mode="In" />
-    <Parameter Name="IdOp" Type="int" Mode="In" />
-    <Parameter Name="dat" Type="nvarchar" Mode="In" />
-    <Parameter Name="tim" Type="nvarchar" Mode="In" />
-    <Parameter Name="UserName" Type="nvarchar" Mode="In" />
-    <Parameter Name="SrfCase" Type="nvarchar" Mode="In" />
-    <Parameter Name="NkCase" Type="nvarchar" Mode="In" />
-    <Parameter Name="CatId" Type="int" Mode="In" />
-    <Parameter Name="SecId" Type="int" Mode="In" />
-    <Parameter Name="Cat" Type="nvarchar" Mode="In" />
-    <Parameter Name="MtrPrice" Type="decimal" Mode="In" />
-    <Parameter Name="Qunt" Type="decimal" Mode="In" />
-    <Parameter Name="total" Type="decimal" Mode="In" />
-    <Parameter Name="kindpaystring" Type="nvarchar" Mode="In" />
-    <Parameter Name="kindpaynum" Type="int" Mode="In" />
-    <Parameter Name="ordernum" Type="nvarchar" Mode="In" />
-    <Parameter Name="datconvert" Type="nvarchar" Mode="In" />
-    <Parameter Name="bankname" Type="nvarchar" Mode="In" />
-    <Parameter Name="MorgaUser" Type="nvarchar" Mode="In" />
-    <Parameter Name="DeletingDate" Type="date" Mode="In" />
-    <Parameter Name="DeletingTime" Type="time" Mode="In" />
-  </Function>
-  <Function Name="qnt" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
-  <EntityContainer Name="aghrpaModelStoreContainer">
+  <EntityContainer Name="Aghreba_GharbModelStoreContainer">
+    <EntitySet Name="cart_hist" EntityType="Self.cart_hist" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="carts2" EntityType="Self.carts2" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CartsUpdated" EntityType="Self.CartsUpdated" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Centers" EntityType="Self.Centers" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="Copons" EntityType="Self.Copons" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="CoponsHistory" EntityType="Self.CoponsHistory" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="drivr" EntityType="Self.drivr" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="EditIngInqaas" EntityType="Self.EditIngInqaas" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="Esaldeleted" EntityType="Self.Esaldeleted" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="eshtrakat" EntityType="Self.eshtrakat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="komy" EntityType="Self.komy" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="komyFrequent" EntityType="Self.komyFrequent" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="korap" EntityType="Self.korap" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="koraptmp" EntityType="Self.koraptmp" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="KznaKass" EntityType="Self.KznaKass" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="kzy" EntityType="Self.kzy" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="MaxNumber" EntityType="Self.MaxNumber" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="qaas" EntityType="Self.qaas" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="QasCats" EntityType="Self.QasCats" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="QassOpp" EntityType="Self.QassOpp" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="QassOppDtls" EntityType="Self.QassOppDtls" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="QuntRsrvd" EntityType="Self.QuntRsrvd" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="read_data" EntityType="Self.read_data" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="Sections" EntityType="Self.Sections" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="TableMaxId" EntityType="Self.TableMaxId" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="TarifaKass" EntityType="Self.TarifaKass" Schema="dbo" store:Type="Tables" />
     <EntitySet Name="carlod" EntityType="Self.carlod" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[carlod].[id] AS [id], 
-[carlod].[lod] AS [lod], 
-[carlod].[qunt] AS [qunt]
-FROM [dbo].[carlod] AS [carlod]</DefiningQuery>
-    </EntitySet>
-    <EntitySet Name="CartsUpdated" EntityType="Self.CartsUpdated" store:Type="Tables" store:Schema="dbo">
-      <DefiningQuery>SELECT 
-[CartsUpdated].[Id] AS [Id], 
-[CartsUpdated].[newid] AS [newid], 
-[CartsUpdated].[krt_id] AS [krt_id], 
-[CartsUpdated].[nam] AS [nam], 
-[CartsUpdated].[k_id] AS [k_id], 
-[CartsUpdated].[plac] AS [plac], 
-[CartsUpdated].[adrs] AS [adrs], 
-[CartsUpdated].[phon1] AS [phon1], 
-[CartsUpdated].[phon2] AS [phon2], 
-[CartsUpdated].[qunt] AS [qunt], 
-[CartsUpdated].[num] AS [num], 
-[CartsUpdated].[dat_esh] AS [dat_esh], 
-[CartsUpdated].[n_esal] AS [n_esal], 
-[CartsUpdated].[nmc_elec] AS [nmc_elec], 
-[CartsUpdated].[stat] AS [stat], 
-[CartsUpdated].[allow] AS [allow], 
-[CartsUpdated].[UserUpdate] AS [UserUpdate], 
-[CartsUpdated].[CenterId] AS [CenterId], 
-[CartsUpdated].[DateUpdate] AS [DateUpdate], 
-[CartsUpdated].[TimeUpdate] AS [TimeUpdate]
-FROM [dbo].[CartsUpdated] AS [CartsUpdated]</DefiningQuery>
+    [carlod].[id] AS [id], 
+    [carlod].[lod] AS [lod], 
+    [carlod].[qunt] AS [qunt]
+    FROM [dbo].[carlod] AS [carlod]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="collect" EntityType="Self.collect" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[collect].[comp_id] AS [comp_id], 
-[collect].[ID] AS [ID], 
-[collect].[BILLINGRUN_ID] AS [BILLINGRUN_ID], 
-[collect].[ISSUE_MONTH] AS [ISSUE_MONTH], 
-[collect].[ISSUE_YEAR] AS [ISSUE_YEAR], 
-[collect].[NO_OF_MONTH] AS [NO_OF_MONTH], 
-[collect].[SECTION_CODE] AS [SECTION_CODE], 
-[collect].[BRANCH_CODE] AS [BRANCH_CODE], 
-[collect].[AREA_CODE] AS [AREA_CODE], 
-[collect].[STREET_CODE] AS [STREET_CODE], 
-[collect].[UNIT_NO] AS [UNIT_NO], 
-[collect].[CUSTOMER_ACCOUNT_ID] AS [CUSTOMER_ACCOUNT_ID], 
-[collect].[FILE_NO] AS [FILE_NO], 
-[collect].[LARGE_CUSTOMER_CODE] AS [LARGE_CUSTOMER_CODE], 
-[collect].[CUSTOMER_NAME] AS [CUSTOMER_NAME], 
-[collect].[CUSTOMER_ADDRESS] AS [CUSTOMER_ADDRESS], 
-[collect].[METER_STATUS_CODE] AS [METER_STATUS_CODE], 
-[collect].[CURRENT_READING] AS [CURRENT_READING], 
-[collect].[PREVIOUS_READING] AS [PREVIOUS_READING], 
-[collect].[USAGE] AS [USAGE], 
-[collect].[USAGE_VALUE] AS [USAGE_VALUE], 
-[collect].[SANITARY] AS [SANITARY], 
-[collect].[MAINTENANCE] AS [MAINTENANCE], 
-[collect].[REVENUE_STAMP] AS [REVENUE_STAMP], 
-[collect].[CONTRACT_STAMP] AS [CONTRACT_STAMP], 
-[collect].[RECEIPT_STAMP] AS [RECEIPT_STAMP], 
-[collect].[INSTALLMENT] AS [INSTALLMENT], 
-[collect].[AMOUNT_DUE] AS [AMOUNT_DUE], 
-[collect].[TOTAL_DUE] AS [TOTAL_DUE], 
-[collect].[PAY_STATUS_CODE] AS [PAY_STATUS_CODE], 
-[collect].[CHECK_NO] AS [CHECK_NO], 
-[collect].[CHECK_DATE] AS [CHECK_DATE], 
-[collect].[BANCK_NAME] AS [BANCK_NAME], 
-[collect].[PRINTED] AS [PRINTED], 
-[collect].[CAL_METHOD_CODE] AS [CAL_METHOD_CODE], 
-[collect].[REVIEWED] AS [REVIEWED], 
-[collect].[ADJUST_DOC_NO] AS [ADJUST_DOC_NO], 
-[collect].[ADJUSTMENT_CODE] AS [ADJUSTMENT_CODE], 
-[collect].[ADJUST_DATE] AS [ADJUST_DATE], 
-[collect].[ADJUST_VALUE] AS [ADJUST_VALUE], 
-[collect].[ADJ_SIGEN] AS [ADJ_SIGEN], 
-[collect].[ACCOUNT_STATUS_CODE] AS [ACCOUNT_STATUS_CODE], 
-[collect].[PAY_DATE] AS [PAY_DATE], 
-[collect].[ADJ_BILL_ID] AS [ADJ_BILL_ID], 
-[collect].[NO_OF_UNITS] AS [NO_OF_UNITS], 
-[collect].[AVG_USG] AS [AVG_USG], 
-[collect].[SANITARY_STATUS_CODE] AS [SANITARY_STATUS_CODE], 
-[collect].[METER_MAX] AS [METER_MAX], 
-[collect].[READ_CHANGE_DOCNO] AS [READ_CHANGE_DOCNO], 
-[collect].[UPDATED_BY] AS [UPDATED_BY], 
-[collect].[UPDATED_DATE] AS [UPDATED_DATE], 
-[collect].[DTAX_VAL] AS [DTAX_VAL], 
-[collect].[READER_CODE] AS [READER_CODE], 
-[collect].[COLLECTOR_CODE] AS [COLLECTOR_CODE], 
-[collect].[DOC_DATE] AS [DOC_DATE], 
-[collect].[DOC_NO] AS [DOC_NO], 
-[collect].[SAVE_CODE] AS [SAVE_CODE], 
-[collect].[PATH_SEQ] AS [PATH_SEQ], 
-[collect].[ADD_VAL] AS [ADD_VAL], 
-[collect].[DEDUCT_VAL] AS [DEDUCT_VAL], 
-[collect].[NO_OF_ROOM] AS [NO_OF_ROOM], 
-[collect].[GOV_STAMP] AS [GOV_STAMP], 
-[collect].[INSTALLMENT_ID] AS [INSTALLMENT_ID], 
-[collect].[PRE_COMMIT] AS [PRE_COMMIT], 
-[collect].[BILL_REVIEWED] AS [BILL_REVIEWED], 
-[collect].[METER_MAX_DOCNO] AS [METER_MAX_DOCNO], 
-[collect].[METER_MAX_DATE] AS [METER_MAX_DATE], 
-[collect].[METER_MAX_USERID] AS [METER_MAX_USERID], 
-[collect].[SANITAX] AS [SANITAX], 
-[collect].[PAY_TYPE] AS [PAY_TYPE], 
-[collect].[ISPRINT] AS [ISPRINT], 
-[collect].[PRINT_DATE] AS [PRINT_DATE], 
-[collect].[METER_SIZE_CODE] AS [METER_SIZE_CODE], 
-[collect].[PRIME_ACC_TYPE] AS [PRIME_ACC_TYPE], 
-[collect].[ISCALC] AS [ISCALC], 
-[collect].[other_val] AS [other_val], 
-[collect].[clean_val] AS [clean_val], 
-[collect].[location] AS [location], 
-[collect].[pay_time] AS [pay_time], 
-[collect].[distribution_date] AS [distribution_date], 
-[collect].[stamp_date] AS [stamp_date], 
-[collect].[stamp_time] AS [stamp_time], 
-[collect].[stamp_user] AS [stamp_user], 
-[collect].[geha_code] AS [geha_code], 
-[collect].[inv_date] AS [inv_date], 
-[collect].[BUILDing_no] AS [BUILDing_no], 
-[collect].[zone_code] AS [zone_code], 
-[collect].[block_code] AS [block_code], 
-[collect].[due_db] AS [due_db], 
-[collect].[due_cr] AS [due_cr], 
-[collect].[kst5] AS [kst5], 
-[collect].[kst6] AS [kst6], 
-[collect].[kst7] AS [kst7], 
-[collect].[kst8] AS [kst8], 
-[collect].[route_seq] AS [route_seq], 
-[collect].[gio_code] AS [gio_code]
-FROM [dbo].[collect] AS [collect]</DefiningQuery>
+    [collect].[comp_id] AS [comp_id], 
+    [collect].[ID] AS [ID], 
+    [collect].[BILLINGRUN_ID] AS [BILLINGRUN_ID], 
+    [collect].[ISSUE_MONTH] AS [ISSUE_MONTH], 
+    [collect].[ISSUE_YEAR] AS [ISSUE_YEAR], 
+    [collect].[NO_OF_MONTH] AS [NO_OF_MONTH], 
+    [collect].[SECTION_CODE] AS [SECTION_CODE], 
+    [collect].[BRANCH_CODE] AS [BRANCH_CODE], 
+    [collect].[AREA_CODE] AS [AREA_CODE], 
+    [collect].[STREET_CODE] AS [STREET_CODE], 
+    [collect].[UNIT_NO] AS [UNIT_NO], 
+    [collect].[CUSTOMER_ACCOUNT_ID] AS [CUSTOMER_ACCOUNT_ID], 
+    [collect].[FILE_NO] AS [FILE_NO], 
+    [collect].[LARGE_CUSTOMER_CODE] AS [LARGE_CUSTOMER_CODE], 
+    [collect].[CUSTOMER_NAME] AS [CUSTOMER_NAME], 
+    [collect].[CUSTOMER_ADDRESS] AS [CUSTOMER_ADDRESS], 
+    [collect].[METER_STATUS_CODE] AS [METER_STATUS_CODE], 
+    [collect].[CURRENT_READING] AS [CURRENT_READING], 
+    [collect].[PREVIOUS_READING] AS [PREVIOUS_READING], 
+    [collect].[USAGE] AS [USAGE], 
+    [collect].[USAGE_VALUE] AS [USAGE_VALUE], 
+    [collect].[SANITARY] AS [SANITARY], 
+    [collect].[MAINTENANCE] AS [MAINTENANCE], 
+    [collect].[REVENUE_STAMP] AS [REVENUE_STAMP], 
+    [collect].[CONTRACT_STAMP] AS [CONTRACT_STAMP], 
+    [collect].[RECEIPT_STAMP] AS [RECEIPT_STAMP], 
+    [collect].[INSTALLMENT] AS [INSTALLMENT], 
+    [collect].[AMOUNT_DUE] AS [AMOUNT_DUE], 
+    [collect].[TOTAL_DUE] AS [TOTAL_DUE], 
+    [collect].[PAY_STATUS_CODE] AS [PAY_STATUS_CODE], 
+    [collect].[CHECK_NO] AS [CHECK_NO], 
+    [collect].[CHECK_DATE] AS [CHECK_DATE], 
+    [collect].[BANCK_NAME] AS [BANCK_NAME], 
+    [collect].[PRINTED] AS [PRINTED], 
+    [collect].[CAL_METHOD_CODE] AS [CAL_METHOD_CODE], 
+    [collect].[REVIEWED] AS [REVIEWED], 
+    [collect].[ADJUST_DOC_NO] AS [ADJUST_DOC_NO], 
+    [collect].[ADJUSTMENT_CODE] AS [ADJUSTMENT_CODE], 
+    [collect].[ADJUST_DATE] AS [ADJUST_DATE], 
+    [collect].[ADJUST_VALUE] AS [ADJUST_VALUE], 
+    [collect].[ADJ_SIGEN] AS [ADJ_SIGEN], 
+    [collect].[ACCOUNT_STATUS_CODE] AS [ACCOUNT_STATUS_CODE], 
+    [collect].[PAY_DATE] AS [PAY_DATE], 
+    [collect].[ADJ_BILL_ID] AS [ADJ_BILL_ID], 
+    [collect].[NO_OF_UNITS] AS [NO_OF_UNITS], 
+    [collect].[AVG_USG] AS [AVG_USG], 
+    [collect].[SANITARY_STATUS_CODE] AS [SANITARY_STATUS_CODE], 
+    [collect].[METER_MAX] AS [METER_MAX], 
+    [collect].[READ_CHANGE_DOCNO] AS [READ_CHANGE_DOCNO], 
+    [collect].[UPDATED_BY] AS [UPDATED_BY], 
+    [collect].[UPDATED_DATE] AS [UPDATED_DATE], 
+    [collect].[DTAX_VAL] AS [DTAX_VAL], 
+    [collect].[READER_CODE] AS [READER_CODE], 
+    [collect].[COLLECTOR_CODE] AS [COLLECTOR_CODE], 
+    [collect].[DOC_DATE] AS [DOC_DATE], 
+    [collect].[DOC_NO] AS [DOC_NO], 
+    [collect].[SAVE_CODE] AS [SAVE_CODE], 
+    [collect].[PATH_SEQ] AS [PATH_SEQ], 
+    [collect].[ADD_VAL] AS [ADD_VAL], 
+    [collect].[DEDUCT_VAL] AS [DEDUCT_VAL], 
+    [collect].[NO_OF_ROOM] AS [NO_OF_ROOM], 
+    [collect].[GOV_STAMP] AS [GOV_STAMP], 
+    [collect].[INSTALLMENT_ID] AS [INSTALLMENT_ID], 
+    [collect].[PRE_COMMIT] AS [PRE_COMMIT], 
+    [collect].[BILL_REVIEWED] AS [BILL_REVIEWED], 
+    [collect].[METER_MAX_DOCNO] AS [METER_MAX_DOCNO], 
+    [collect].[METER_MAX_DATE] AS [METER_MAX_DATE], 
+    [collect].[METER_MAX_USERID] AS [METER_MAX_USERID], 
+    [collect].[SANITAX] AS [SANITAX], 
+    [collect].[PAY_TYPE] AS [PAY_TYPE], 
+    [collect].[ISPRINT] AS [ISPRINT], 
+    [collect].[PRINT_DATE] AS [PRINT_DATE], 
+    [collect].[METER_SIZE_CODE] AS [METER_SIZE_CODE], 
+    [collect].[PRIME_ACC_TYPE] AS [PRIME_ACC_TYPE], 
+    [collect].[ISCALC] AS [ISCALC], 
+    [collect].[other_val] AS [other_val], 
+    [collect].[clean_val] AS [clean_val], 
+    [collect].[location] AS [location], 
+    [collect].[pay_time] AS [pay_time], 
+    [collect].[distribution_date] AS [distribution_date], 
+    [collect].[stamp_date] AS [stamp_date], 
+    [collect].[stamp_time] AS [stamp_time], 
+    [collect].[stamp_user] AS [stamp_user], 
+    [collect].[geha_code] AS [geha_code], 
+    [collect].[inv_date] AS [inv_date], 
+    [collect].[BUILDing_no] AS [BUILDing_no], 
+    [collect].[zone_code] AS [zone_code], 
+    [collect].[block_code] AS [block_code], 
+    [collect].[due_db] AS [due_db], 
+    [collect].[due_cr] AS [due_cr], 
+    [collect].[kst5] AS [kst5], 
+    [collect].[kst6] AS [kst6], 
+    [collect].[kst7] AS [kst7], 
+    [collect].[kst8] AS [kst8], 
+    [collect].[route_seq] AS [route_seq], 
+    [collect].[gio_code] AS [gio_code]
+    FROM [dbo].[collect] AS [collect]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="emp" EntityType="Self.emp" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[emp].[id] AS [id], 
-[emp].[dep] AS [dep], 
-[emp].[name] AS [name]
-FROM [dbo].[emp] AS [emp]</DefiningQuery>
+    [emp].[id] AS [id], 
+    [emp].[dep] AS [dep], 
+    [emp].[name] AS [name], 
+    [emp].[CenterId] AS [CenterId]
+    FROM [dbo].[emp] AS [emp]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="kor" EntityType="Self.kor" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[kor].[id] AS [id], 
-[kor].[korn] AS [korn]
-FROM [dbo].[kor] AS [kor]</DefiningQuery>
-    </EntitySet>
-    <EntitySet Name="korap" EntityType="Self.korap" store:Type="Tables" store:Schema="dbo">
-      <DefiningQuery>SELECT 
-[korap].[id] AS [id], 
-[korap].[nam] AS [nam], 
-[korap].[plac] AS [plac], 
-[korap].[adrs] AS [adrs], 
-[korap].[phon] AS [phon], 
-[korap].[phon2] AS [phon2], 
-[korap].[qunt] AS [qunt], 
-[korap].[ghrp] AS [ghrp], 
-[korap].[ghrpt] AS [ghrpt], 
-[korap].[dat_hgz] AS [dat_hgz], 
-[korap].[tim_hgz] AS [tim_hgz], 
-[korap].[drivr] AS [drivr], 
-[korap].[dat_tw] AS [dat_tw], 
-[korap].[tim_tw] AS [tim_tw], 
-[korap].[dat_endtw] AS [dat_endtw], 
-[korap].[tim_entw] AS [tim_entw], 
-[korap].[flg] AS [flg], 
-[korap].[kind] AS [kind], 
-[korap].[num] AS [num], 
-[korap].[nots] AS [nots], 
-[korap].[ghrpmnsrf] AS [ghrpmnsrf], 
-[korap].[ghrpmnsrfn] AS [ghrpmnsrfn], 
-[korap].[port] AS [port], 
-[korap].[review] AS [review]
-FROM [dbo].[korap] AS [korap]</DefiningQuery>
+    [kor].[id] AS [id], 
+    [kor].[korn] AS [korn]
+    FROM [dbo].[kor] AS [kor]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="login" EntityType="Self.login" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[login].[id] AS [id], 
-[login].[dep] AS [dep], 
-[login].[u_name] AS [u_name], 
-[login].[pass] AS [pass], 
-[login].[prev] AS [prev], 
-[login].[name] AS [name], 
-[login].[CenterId] AS [CenterId]
-FROM [dbo].[login] AS [login]</DefiningQuery>
+    [login].[id] AS [id], 
+    [login].[dep] AS [dep], 
+    [login].[u_name] AS [u_name], 
+    [login].[pass] AS [pass], 
+    [login].[prev] AS [prev], 
+    [login].[name] AS [name], 
+    [login].[CenterId] AS [CenterId]
+    FROM [dbo].[login] AS [login]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="plac" EntityType="Self.plac" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[plac].[id] AS [id], 
-[plac].[plc] AS [plc]
-FROM [dbo].[plac] AS [plac]</DefiningQuery>
+    [plac].[id] AS [id], 
+    [plac].[plc] AS [plc]
+    FROM [dbo].[plac] AS [plac]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="prv" EntityType="Self.prv" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[prv].[idprv] AS [idprv], 
-[prv].[depprv] AS [depprv], 
-[prv].[idkor] AS [idkor]
-FROM [dbo].[prv] AS [prv]</DefiningQuery>
+    [prv].[idprv] AS [idprv], 
+    [prv].[depprv] AS [depprv], 
+    [prv].[idkor] AS [idkor]
+    FROM [dbo].[prv] AS [prv]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="show_gt" EntityType="Self.show_gt" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[show_gt].[id] AS [id], 
-[show_gt].[num] AS [num], 
-[show_gt].[describ] AS [describ]
-FROM [dbo].[show_gt] AS [show_gt]</DefiningQuery>
+    [show_gt].[id] AS [id], 
+    [show_gt].[num] AS [num], 
+    [show_gt].[describ] AS [describ]
+    FROM [dbo].[show_gt] AS [show_gt]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="tarifa" EntityType="Self.tarifa" store:Type="Tables" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[tarifa].[id] AS [id], 
-[tarifa].[watrk] AS [watrk], 
-[tarifa].[watrg] AS [watrg], 
-[tarifa].[shpk] AS [shpk], 
-[tarifa].[shpg] AS [shpg], 
-[tarifa].[drypak] AS [drypak], 
-[tarifa].[drypag] AS [drypag], 
-[tarifa].[nklk] AS [nklk], 
-[tarifa].[nklg] AS [nklg], 
-[tarifa].[frokk] AS [frokk], 
-[tarifa].[frokg] AS [frokg], 
-[tarifa].[othrk] AS [othrk], 
-[tarifa].[othrg] AS [othrg], 
-[tarifa].[sm] AS [sm]
-FROM [dbo].[tarifa] AS [tarifa]</DefiningQuery>
+    [tarifa].[id] AS [id], 
+    [tarifa].[watrk] AS [watrk], 
+    [tarifa].[watrg] AS [watrg], 
+    [tarifa].[shpk] AS [shpk], 
+    [tarifa].[shpg] AS [shpg], 
+    [tarifa].[drypak] AS [drypak], 
+    [tarifa].[drypag] AS [drypag], 
+    [tarifa].[nklk] AS [nklk], 
+    [tarifa].[nklg] AS [nklg], 
+    [tarifa].[frokk] AS [frokk], 
+    [tarifa].[frokg] AS [frokg], 
+    [tarifa].[othrk] AS [othrk], 
+    [tarifa].[othrg] AS [othrg], 
+    [tarifa].[sm] AS [sm], 
+    [tarifa].[sarf] AS [sarf], 
+    [tarifa].[sarf_val] AS [sarf_val]
+    FROM [dbo].[tarifa] AS [tarifa]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="CoponsHistoryView" EntityType="Self.CoponsHistoryView" store:Type="Views" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[CoponsHistoryView].[IdKzna] AS [IdKzna], 
-[CoponsHistoryView].[IdOp] AS [IdOp], 
-[CoponsHistoryView].[IdCopon] AS [IdCopon], 
-[CoponsHistoryView].[id] AS [id], 
-[CoponsHistoryView].[nam] AS [nam], 
-[CoponsHistoryView].[CatId] AS [CatId], 
-[CoponsHistoryView].[Cat] AS [Cat], 
-[CoponsHistoryView].[SecId] AS [SecId], 
-[CoponsHistoryView].[SecName] AS [SecName], 
-[CoponsHistoryView].[qunt] AS [qunt], 
-[CoponsHistoryView].[DateHgz] AS [DateHgz], 
-[CoponsHistoryView].[srf] AS [srf], 
-[CoponsHistoryView].[DatSrf] AS [DatSrf], 
-[CoponsHistoryView].[DateSrf] AS [DateSrf], 
-[CoponsHistoryView].[prvblnc] AS [prvblnc], 
-[CoponsHistoryView].[crntblnc] AS [crntblnc], 
-[CoponsHistoryView].[Mnfth] AS [Mnfth], 
-[CoponsHistoryView].[CarNum] AS [CarNum], 
-[CoponsHistoryView].[IdCounter] AS [IdCounter], 
-[CoponsHistoryView].[NklKind] AS [NklKind], 
-[CoponsHistoryView].[tim_srf] AS [tim_srf], 
-[CoponsHistoryView].[review] AS [review]
-FROM [dbo].[CoponsHistoryView] AS [CoponsHistoryView]</DefiningQuery>
+    [CoponsHistoryView].[IdKzna] AS [IdKzna], 
+    [CoponsHistoryView].[IdOp] AS [IdOp], 
+    [CoponsHistoryView].[IdCopon] AS [IdCopon], 
+    [CoponsHistoryView].[id] AS [id], 
+    [CoponsHistoryView].[nam] AS [nam], 
+    [CoponsHistoryView].[CatId] AS [CatId], 
+    [CoponsHistoryView].[Cat] AS [Cat], 
+    [CoponsHistoryView].[SecId] AS [SecId], 
+    [CoponsHistoryView].[SecName] AS [SecName], 
+    [CoponsHistoryView].[qunt] AS [qunt], 
+    [CoponsHistoryView].[DateHgz] AS [DateHgz], 
+    [CoponsHistoryView].[srf] AS [srf], 
+    [CoponsHistoryView].[DatSrf] AS [DatSrf], 
+    [CoponsHistoryView].[DateSrf] AS [DateSrf], 
+    [CoponsHistoryView].[prvblnc] AS [prvblnc], 
+    [CoponsHistoryView].[crntblnc] AS [crntblnc], 
+    [CoponsHistoryView].[Mnfth] AS [Mnfth], 
+    [CoponsHistoryView].[CarNum] AS [CarNum], 
+    [CoponsHistoryView].[IdCounter] AS [IdCounter], 
+    [CoponsHistoryView].[NklKind] AS [NklKind], 
+    [CoponsHistoryView].[tim_srf] AS [tim_srf], 
+    [CoponsHistoryView].[review] AS [review]
+    FROM [dbo].[CoponsHistoryView] AS [CoponsHistoryView]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="CoponsUCopHistory" EntityType="Self.CoponsUCopHistory" store:Type="Views" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[CoponsUCopHistory].[IdCounter] AS [IdCounter], 
-[CoponsUCopHistory].[IdKzna] AS [IdKzna], 
-[CoponsUCopHistory].[IdOp] AS [IdOp], 
-[CoponsUCopHistory].[IdCopon] AS [IdCopon], 
-[CoponsUCopHistory].[id] AS [id], 
-[CoponsUCopHistory].[CatId] AS [CatId], 
-[CoponsUCopHistory].[SecId] AS [SecId], 
-[CoponsUCopHistory].[prvblnc] AS [prvblnc], 
-[CoponsUCopHistory].[qunt] AS [qunt], 
-[CoponsUCopHistory].[crntblnc] AS [crntblnc], 
-[CoponsUCopHistory].[DatHgz] AS [DatHgz], 
-[CoponsUCopHistory].[DateHgz] AS [DateHgz], 
-[CoponsUCopHistory].[srf] AS [srf], 
-[CoponsUCopHistory].[DatSrf] AS [DatSrf], 
-[CoponsUCopHistory].[DateSrf] AS [DateSrf], 
-[CoponsUCopHistory].[Mnfth] AS [Mnfth], 
-[CoponsUCopHistory].[NklKind] AS [NklKind], 
-[CoponsUCopHistory].[CarNum] AS [CarNum], 
-[CoponsUCopHistory].[tim_srf] AS [tim_srf], 
-[CoponsUCopHistory].[review] AS [review]
-FROM [dbo].[CoponsUCopHistory] AS [CoponsUCopHistory]</DefiningQuery>
+    [CoponsUCopHistory].[IdKzna] AS [IdKzna], 
+    [CoponsUCopHistory].[IdOp] AS [IdOp], 
+    [CoponsUCopHistory].[IdCopon] AS [IdCopon], 
+    [CoponsUCopHistory].[id] AS [id], 
+    [CoponsUCopHistory].[CatId] AS [CatId], 
+    [CoponsUCopHistory].[SecId] AS [SecId], 
+    [CoponsUCopHistory].[qunt] AS [qunt], 
+    [CoponsUCopHistory].[DatHgz] AS [DatHgz], 
+    [CoponsUCopHistory].[srf] AS [srf], 
+    [CoponsUCopHistory].[DatSrf] AS [DatSrf]
+    FROM [dbo].[CoponsUCopHistory] AS [CoponsUCopHistory]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="CoponsView" EntityType="Self.CoponsView" store:Type="Views" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[CoponsView].[IdKzna] AS [IdKzna], 
-[CoponsView].[IdOp] AS [IdOp], 
-[CoponsView].[IdCopon] AS [IdCopon], 
-[CoponsView].[id] AS [id], 
-[CoponsView].[nam] AS [nam], 
-[CoponsView].[CatId] AS [CatId], 
-[CoponsView].[Cat] AS [Cat], 
-[CoponsView].[SecId] AS [SecId], 
-[CoponsView].[SecName] AS [SecName], 
-[CoponsView].[qunt] AS [qunt], 
-[CoponsView].[DatHgz] AS [DatHgz], 
-[CoponsView].[srf] AS [srf], 
-[CoponsView].[DatSrf] AS [DatSrf], 
-[CoponsView].[prvblnc] AS [prvblnc], 
-[CoponsView].[crntblnc] AS [crntblnc], 
-[CoponsView].[Mnfth] AS [Mnfth], 
-[CoponsView].[CarNum] AS [CarNum], 
-[CoponsView].[IdCounter] AS [IdCounter], 
-[CoponsView].[NklKind] AS [NklKind], 
-[CoponsView].[adrs] AS [adrs], 
-[CoponsView].[DateHgz] AS [DateHgz]
-FROM [dbo].[CoponsView] AS [CoponsView]</DefiningQuery>
+    [CoponsView].[IdKzna] AS [IdKzna], 
+    [CoponsView].[IdOp] AS [IdOp], 
+    [CoponsView].[IdCopon] AS [IdCopon], 
+    [CoponsView].[id] AS [id], 
+    [CoponsView].[nam] AS [nam], 
+    [CoponsView].[CatId] AS [CatId], 
+    [CoponsView].[Cat] AS [Cat], 
+    [CoponsView].[SecId] AS [SecId], 
+    [CoponsView].[SecName] AS [SecName], 
+    [CoponsView].[qunt] AS [qunt], 
+    [CoponsView].[DatHgz] AS [DatHgz], 
+    [CoponsView].[srf] AS [srf], 
+    [CoponsView].[DatSrf] AS [DatSrf], 
+    [CoponsView].[prvblnc] AS [prvblnc], 
+    [CoponsView].[crntblnc] AS [crntblnc], 
+    [CoponsView].[Mnfth] AS [Mnfth], 
+    [CoponsView].[CarNum] AS [CarNum], 
+    [CoponsView].[IdCounter] AS [IdCounter], 
+    [CoponsView].[NklKind] AS [NklKind], 
+    [CoponsView].[adrs] AS [adrs], 
+    [CoponsView].[DateHgz] AS [DateHgz], 
+    [CoponsView].[Sanitation] AS [Sanitation]
+    FROM [dbo].[CoponsView] AS [CoponsView]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="CopUnCopHstry" EntityType="Self.CopUnCopHstry" store:Type="Views" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[CopUnCopHstry].[IdCounter] AS [IdCounter], 
-[CopUnCopHstry].[IdKzna] AS [IdKzna], 
-[CopUnCopHstry].[IdOp] AS [IdOp], 
-[CopUnCopHstry].[IdCopon] AS [IdCopon], 
-[CopUnCopHstry].[id] AS [id], 
-[CopUnCopHstry].[CatId] AS [CatId], 
-[CopUnCopHstry].[SecId] AS [SecId], 
-[CopUnCopHstry].[prvblnc] AS [prvblnc], 
-[CopUnCopHstry].[qunt] AS [qunt], 
-[CopUnCopHstry].[crntblnc] AS [crntblnc], 
-[CopUnCopHstry].[DatHgz] AS [DatHgz], 
-[CopUnCopHstry].[DateHgz] AS [DateHgz], 
-[CopUnCopHstry].[srf] AS [srf], 
-[CopUnCopHstry].[DatSrf] AS [DatSrf], 
-[CopUnCopHstry].[DateSrf] AS [DateSrf], 
-[CopUnCopHstry].[Mnfth] AS [Mnfth], 
-[CopUnCopHstry].[NklKind] AS [NklKind], 
-[CopUnCopHstry].[CarNum] AS [CarNum], 
-[CopUnCopHstry].[tim_srf] AS [tim_srf], 
-[CopUnCopHstry].[review] AS [review]
-FROM [dbo].[CopUnCopHstry] AS [CopUnCopHstry]</DefiningQuery>
+    [CopUnCopHstry].[IdCounter] AS [IdCounter], 
+    [CopUnCopHstry].[IdKzna] AS [IdKzna], 
+    [CopUnCopHstry].[IdOp] AS [IdOp], 
+    [CopUnCopHstry].[IdCopon] AS [IdCopon], 
+    [CopUnCopHstry].[id] AS [id], 
+    [CopUnCopHstry].[CatId] AS [CatId], 
+    [CopUnCopHstry].[SecId] AS [SecId], 
+    [CopUnCopHstry].[prvblnc] AS [prvblnc], 
+    [CopUnCopHstry].[qunt] AS [qunt], 
+    [CopUnCopHstry].[crntblnc] AS [crntblnc], 
+    [CopUnCopHstry].[DatHgz] AS [DatHgz], 
+    [CopUnCopHstry].[DateHgz] AS [DateHgz], 
+    [CopUnCopHstry].[srf] AS [srf], 
+    [CopUnCopHstry].[DatSrf] AS [DatSrf], 
+    [CopUnCopHstry].[DateSrf] AS [DateSrf], 
+    [CopUnCopHstry].[Mnfth] AS [Mnfth], 
+    [CopUnCopHstry].[NklKind] AS [NklKind], 
+    [CopUnCopHstry].[CarNum] AS [CarNum]
+    FROM [dbo].[CopUnCopHstry] AS [CopUnCopHstry]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="KznaInYear" EntityType="Self.KznaInYear" store:Type="Views" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [KznaInYear].[عدد الايصالات] AS [عدد الايصالات], 
+    [KznaInYear].[مجموع الاطنان] AS [مجموع الاطنان], 
+    [KznaInYear].[الشهر] AS [الشهر]
+    FROM [dbo].[KznaInYear] AS [KznaInYear]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="KznaKasView" EntityType="Self.KznaKasView" store:Type="Views" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[KznaKasView].[nam] AS [nam], 
-[KznaKasView].[IdKzna] AS [IdKzna], 
-[KznaKasView].[id] AS [id], 
-[KznaKasView].[IdOp] AS [IdOp], 
-[KznaKasView].[dat] AS [dat], 
-[KznaKasView].[tim] AS [tim], 
-[KznaKasView].[UserName] AS [UserName], 
-[KznaKasView].[SrfCase] AS [SrfCase], 
-[KznaKasView].[NkCase] AS [NkCase], 
-[KznaKasView].[CatId] AS [CatId], 
-[KznaKasView].[SecId] AS [SecId], 
-[KznaKasView].[Cat] AS [Cat], 
-[KznaKasView].[MtrPrice] AS [MtrPrice], 
-[KznaKasView].[Qunt] AS [Qunt], 
-[KznaKasView].[water] AS [water], 
-[KznaKasView].[tnzemy] AS [tnzemy], 
-[KznaKasView].[srf] AS [srf], 
-[KznaKasView].[nkl] AS [nkl], 
-[KznaKasView].[MEdaria] AS [MEdaria], 
-[KznaKasView].[tax] AS [tax], 
-[KznaKasView].[frok] AS [frok], 
-[KznaKasView].[total] AS [total], 
-[KznaKasView].[pound] AS [pound], 
-[KznaKasView].[cent] AS [cent], 
-[KznaKasView].[totalstring] AS [totalstring], 
-[KznaKasView].[SecName] AS [SecName], 
-[KznaKasView].[kindpaystring] AS [kindpaystring], 
-[KznaKasView].[kindpaynum] AS [kindpaynum], 
-[KznaKasView].[ordernum] AS [ordernum], 
-[KznaKasView].[datconvert] AS [datconvert], 
-[KznaKasView].[bankname] AS [bankname]
-FROM [dbo].[KznaKasView] AS [KznaKasView]</DefiningQuery>
+    [KznaKasView].[nam] AS [nam], 
+    [KznaKasView].[IdKzna] AS [IdKzna], 
+    [KznaKasView].[id] AS [id], 
+    [KznaKasView].[IdOp] AS [IdOp], 
+    [KznaKasView].[dat] AS [dat], 
+    [KznaKasView].[tim] AS [tim], 
+    [KznaKasView].[UserName] AS [UserName], 
+    [KznaKasView].[SrfCase] AS [SrfCase], 
+    [KznaKasView].[NkCase] AS [NkCase], 
+    [KznaKasView].[CatId] AS [CatId], 
+    [KznaKasView].[SecId] AS [SecId], 
+    [KznaKasView].[Cat] AS [Cat], 
+    [KznaKasView].[MtrPrice] AS [MtrPrice], 
+    [KznaKasView].[Qunt] AS [Qunt], 
+    [KznaKasView].[water] AS [water], 
+    [KznaKasView].[tnzemy] AS [tnzemy], 
+    [KznaKasView].[srf] AS [srf], 
+    [KznaKasView].[nkl] AS [nkl], 
+    [KznaKasView].[MEdaria] AS [MEdaria], 
+    [KznaKasView].[tax] AS [tax], 
+    [KznaKasView].[frok] AS [frok], 
+    [KznaKasView].[total] AS [total], 
+    [KznaKasView].[pound] AS [pound], 
+    [KznaKasView].[cent] AS [cent], 
+    [KznaKasView].[totalstring] AS [totalstring], 
+    [KznaKasView].[SecName] AS [SecName], 
+    [KznaKasView].[kindpaystring] AS [kindpaystring], 
+    [KznaKasView].[kindpaynum] AS [kindpaynum], 
+    [KznaKasView].[ordernum] AS [ordernum], 
+    [KznaKasView].[datconvert] AS [datconvert], 
+    [KznaKasView].[bankname] AS [bankname]
+    FROM [dbo].[KznaKasView] AS [KznaKasView]</DefiningQuery>
     </EntitySet>
     <EntitySet Name="QassView" EntityType="Self.QassView" store:Type="Views" store:Schema="dbo">
       <DefiningQuery>SELECT 
-[QassView].[id] AS [id], 
-[QassView].[nam] AS [nam], 
-[QassView].[adrs] AS [adrs], 
-[QassView].[CatId] AS [CatId], 
-[QassView].[Cat] AS [Cat], 
-[QassView].[SecId] AS [SecId], 
-[QassView].[SecName] AS [SecName], 
-[QassView].[krdon] AS [krdon], 
-[QassView].[dstnc] AS [dstnc], 
-[QassView].[srf] AS [srf], 
-[QassView].[blnc] AS [blnc]
-FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
+    [QassView].[id] AS [id], 
+    [QassView].[nam] AS [nam], 
+    [QassView].[adrs] AS [adrs], 
+    [QassView].[CatId] AS [CatId], 
+    [QassView].[Cat] AS [Cat], 
+    [QassView].[SecId] AS [SecId], 
+    [QassView].[SecName] AS [SecName], 
+    [QassView].[krdon] AS [krdon], 
+    [QassView].[dstnc] AS [dstnc], 
+    [QassView].[srf] AS [srf], 
+    [QassView].[blnc] AS [blnc]
+    FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
     </EntitySet>
     <AssociationSet Name="FK_Copons_KznaKass" Association="Self.FK_Copons_KznaKass">
       <End Role="KznaKass" EntitySet="KznaKass" />
@@ -1417,6 +1391,10 @@ FROM [dbo].[QassView] AS [QassView]</DefiningQuery>
     <AssociationSet Name="FK_CoponsHistory_QassOpp" Association="Self.FK_CoponsHistory_QassOpp">
       <End Role="QassOpp" EntitySet="QassOpp" />
       <End Role="CoponsHistory" EntitySet="CoponsHistory" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KorapMaxNumber_Centers" Association="Self.FK_KorapMaxNumber_Centers">
+      <End Role="Centers" EntitySet="Centers" />
+      <End Role="MaxNumber" EntitySet="MaxNumber" />
     </AssociationSet>
     <AssociationSet Name="FK_qaas_QasCats" Association="Self.FK_qaas_QasCats">
       <End Role="QasCats" EntitySet="QasCats" />

@@ -33,9 +33,11 @@
                  </dx:GridViewDataDateColumn>
                  <dx:GridViewDataTextColumn Caption="السائق" FieldName="drivr" VisibleIndex="10">
                  </dx:GridViewDataTextColumn>
-                 <dx:GridViewDataDateColumn Caption="تاريخ الصرف" FieldName="tim_entw" VisibleIndex="11">
+                 <dx:GridViewDataTextColumn Caption="رقم السياره" FieldName="car_no" VisibleIndex="10">
+                 </dx:GridViewDataTextColumn>
+                 <dx:GridViewDataDateColumn Caption="تاريخ الصرف" FieldName="dat_endtw" VisibleIndex="11">
                  </dx:GridViewDataDateColumn>
-                 <dx:GridViewDataDateColumn Caption="تاريخ تسجيل الصرف" FieldName="dat_endtw" VisibleIndex="12">
+                 <dx:GridViewDataDateColumn Caption="تاريخ تسجيل الصرف" FieldName="tim_entw" VisibleIndex="12">
                  </dx:GridViewDataDateColumn>
                  <dx:GridViewDataTextColumn Caption="نوع الحجز" FieldName="kind" VisibleIndex="13">
                  </dx:GridViewDataTextColumn>
@@ -45,9 +47,10 @@
                  </dx:GridViewDataTextColumn>
                  <dx:GridViewDataTextColumn Caption="رقم المنفذ" FieldName="port" VisibleIndex="16">
                  </dx:GridViewDataTextColumn>
-                 
+                 <dx:GridViewDataTextColumn Caption="مراجعه" FieldName="review" VisibleIndex="17">
+                 </dx:GridViewDataTextColumn>
              </Columns>
          </dx:ASPxGridView>
-         <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" SelectCommand="SELECT [id], [nam], [plac], [adrs], [phon], [phon2], [qunt], [ghrpt], [dat_hgz], [drivr], [dat_tw], [dat_endtw],[tim_entw], [kind], [num], [ghrpmnsrf], [port], [review] FROM [korap] ORDER BY [id], [dat_hgz]"></asp:SqlDataSource>
+         <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" ></asp:SqlDataSource>
 </div>
 </asp:Content>

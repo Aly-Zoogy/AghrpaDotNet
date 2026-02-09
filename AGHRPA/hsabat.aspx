@@ -1,6 +1,6 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Site1.Master" AutoEventWireup="true" CodeBehind="hsabat.aspx.cs" Inherits="AGHRPA.hsabat" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
-<style type="text/css">
+    <style type="text/css">
         .style4
         {
             width: 789px;
@@ -14,6 +14,9 @@
         {
             font-size: medium;
         }
+    .auto-style1 {
+        font-weight: bold;
+    }
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
@@ -27,6 +30,23 @@
                     <asp:Label ID="Label7" runat="server" 
                         style="font-size: x-large" 
                         Text="السجلات"></asp:Label>
+                </td>
+        </tr>
+        <tr>
+            <td align="center" bgcolor="#DFDFDF">
+                    <table class="style6">
+                        <tr>
+                            <td><strong>
+                                <asp:Button ID="Button7" runat="server" BackColor="#3399FF" CssClass="auto-style1" ForeColor="White" Height="50px" OnClick="Button7_Click" Text="حجز كارته" Width="200px" />
+                                </strong></td>
+                            <td><strong>
+                                <asp:Button ID="Button8" runat="server" BackColor="#3399FF" CssClass="auto-style1" ForeColor="White" Height="50px" OnClick="Button8_Click" Text="حجز رقم قومى" Width="200px" />
+                                </strong></td>
+                            <td><strong>
+                                <asp:Button ID="Button9" runat="server" BackColor="#3399FF" CssClass="auto-style1" ForeColor="White" Height="50px" Text="حجز رقم إشتراك" Width="200px" OnClick="Button9_Click" />
+                                </strong></td>
+                        </tr>
+                    </table>
                 </td>
         </tr></table>
         <table align="center"  dir="rtl" width="789px">
@@ -42,7 +62,7 @@
                         <td>
                             أدخل رقم الإشتراك</td>
                         <td>
-                            <asp:TextBox ID="TextBox7" runat="server" Height="30px"></asp:TextBox>
+                            <asp:TextBox ID="TextBox7" runat="server" Height="30px"   Width="212px"></asp:TextBox>
                             <asp:Button ID="Button2" runat="server" Text="عرض" Height="30px" 
                                 onclick="Button2_Click" />
                         </td>
@@ -65,20 +85,16 @@
                                     ReadOnly="True"></asp:TextBox>
                             </td>
                             <td>
-                                المنطقة</td>
+                                &nbsp;</td>
                             <td>
                                 <asp:DropDownList ID="DropDownList2" runat="server" AppendDataBoundItems="True" 
                                     DataSourceID="SqlDataSource1" DataTextField="plc" DataValueField="plc" 
-                                    Height="30px" Width="200px">
+                                    Height="30px" Width="200px" Visible="False">
                                 </asp:DropDownList>
                                 <asp:SqlDataSource ID="SqlDataSource1" runat="server" 
                                     ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" 
                                     SelectCommand="SELECT [id], [plc] FROM [plac] ORDER BY [plc]">
                                 </asp:SqlDataSource>
-                                <asp:CompareValidator ID="CompareValidator1" runat="server" 
-                                    ControlToValidate="DropDownList2" ErrorMessage="ادخل المنطقة" 
-                                    ForeColor="Maroon" Operator="NotEqual" ValidationGroup="g1" 
-                                    ValueToCompare="أدخل المنطقة"></asp:CompareValidator>
                             </td>
                         </tr>
                         <tr>
@@ -99,6 +115,7 @@
                                 <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" 
                                     ControlToValidate="TextBox12" ErrorMessage="أدخل رقم المحمول" 
                                     ForeColor="Maroon" ValidationGroup="g1"></asp:RequiredFieldValidator>
+                                <asp:RegularExpressionValidator ID="RegularExpressionValidator2" runat="server" ControlToValidate="TextBox12" ErrorMessage="رقم الهاتف غير صحيح" ForeColor="Red" ValidationExpression="^[a-zA-Z0-9'@&amp;#.\s]{11}$"></asp:RegularExpressionValidator>
                             </td>
                             <td>
                                 مــنـــزل</td>
@@ -108,18 +125,42 @@
                         </tr>
                         <tr>
                             <td>
-                                صلاحية</td>
-                            <td>
-                                <asp:DropDownList ID="DropDownList1" runat="server" Height="30px" Width="200px">
-                                </asp:DropDownList>
-                                &nbsp;&nbsp;<asp:CompareValidator ID="CompareValidator2" runat="server" 
-                                    ControlToValidate="DropDownList1" ErrorMessage="حدد الصلاحية" 
-                                    ForeColor="Maroon" Operator="NotEqual" ValidationGroup="g1" 
-                                    ValueToCompare="حدد الصلاحية"></asp:CompareValidator>
-                            </td>
-                            <td>
                                 &nbsp;</td>
                             <td>
+                                <asp:DropDownList ID="DropDownList1" runat="server" Height="30px" Width="200px" Visible="False">
+                                    <asp:ListItem>مسموح</asp:ListItem>
+                                </asp:DropDownList>
+                                &nbsp;&nbsp;</td>
+                            <td>
+                                المسافه</td>
+                            <td>
+                                <asp:TextBox ID="TextBox14" runat="server" Height="30px" Width="200px">10</asp:TextBox>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>حالة الصرف</td>
+                            <td>
+                                <asp:RadioButtonList ID="RadioButtonList1" runat="server" RepeatDirection="Horizontal">
+                                    <asp:ListItem>متصل</asp:ListItem>
+                                    <asp:ListItem>غير متصل</asp:ListItem>
+                                </asp:RadioButtonList>
+                            </td>
+                            <td>الحموله</td>
+                            <td>
+                                <asp:TextBox ID="TextBox15" runat="server" Height="30px" TextMode="Number" Width="200px">10</asp:TextBox>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>الغراب</td>
+                            <td>
+                                <asp:DropDownList ID="DropDownList3" runat="server" AppendDataBoundItems="True" CausesValidation="True" 
+                                    DataSourceID="SqlDataSource2" DataTextField="korn" DataValueField="id" Height="30px" Width="200px">
+                                </asp:DropDownList>
+                            </td>
+                            <td>&nbsp;</td>
+                            <td>
+                                <asp:SqlDataSource ID="SqlDataSource2" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" 
+                                    SelectCommand="SELECT [id], [korn] FROM [kor] ORDER BY [id]"></asp:SqlDataSource>
                             </td>
                         </tr>
                         <tr>

@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -26,6 +27,9 @@
     <IISExpressUseClassicPipelineMode />
     <UseGlobalApplicationHostFile />
     <TargetFrameworkProfile />
+    <Use64BitIISExpress />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -52,15 +56,13 @@
     <SignAssembly>false</SignAssembly>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
-    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=AMD64">
-      <SpecificVersion>False</SpecificVersion>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
       <EmbedInteropTypes>True</EmbedInteropTypes>
-      <HintPath>C:\Users\prog-ali\Downloads\CrystalDecisions.ReportAppServer.CommLayer\CrystalDecisions.ReportAppServer.CommLayer.dll</HintPath>
     </Reference>
-    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
-    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
-    <Reference Include="CrystalDecisions.Web, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.Charts.v19.1.Core, Version=19.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.CodeParser.v19.1, Version=19.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
     <Reference Include="DevExpress.Data.v19.1, Version=19.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
@@ -83,8 +85,12 @@
     <Reference Include="DevExpress.XtraReports.v19.1, Version=19.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.XtraReports.v19.1.Web, Version=19.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
     <Reference Include="DevExpress.XtraReports.v19.1.Web.WebForms, Version=19.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
-    <Reference Include="EntityFramework, Version=4.4.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
-      <HintPath>..\packages\EntityFramework.5.0.0\lib\net40\EntityFramework.dll</HintPath>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
       <Private>True</Private>
     </Reference>
     <Reference Include="Microsoft.CSharp" />
@@ -100,6 +106,7 @@
     <Reference Include="System.Core" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Web" />
@@ -109,19 +116,21 @@
     <Reference Include="System.EnterpriseServices" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="aghrpaModel.Context.tt">
+    <Content Include="aghrpamodel.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>aghrpaModel.edmx</DependentUpon>
-      <LastGenOutput>aghrpaModel.Context.cs</LastGenOutput>
+      <DependentUpon>aghrpamodel.edmx</DependentUpon>
+      <LastGenOutput>aghrpamodel.Context.cs</LastGenOutput>
     </Content>
-    <Content Include="aghrpaModel.tt">
+    <Content Include="aghrpamodel.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>aghrpaModel.edmx</DependentUpon>
-      <LastGenOutput>aghrpaModel.cs</LastGenOutput>
+      <DependentUpon>aghrpamodel.edmx</DependentUpon>
+      <LastGenOutput>aghrpamodel.cs</LastGenOutput>
     </Content>
     <Content Include="Allowsubscribers.aspx" />
     <Content Include="custmerslist.aspx" />
     <Content Include="deletesal.aspx" />
+    <Content Include="drivrep.aspx" />
+    <Content Include="drverlist_html.aspx" />
     <Content Include="drvlist.aspx" />
     <Content Include="drvlist2.aspx" />
     <Content Include="drvrep1.aspx" />
@@ -136,7 +145,9 @@
     <Content Include="JsBarcode.all.min.js" />
     <Content Include="kaas.aspx" />
     <Content Include="kazrep.aspx" />
+    <Content Include="kazrep2.aspx" />
     <Content Include="KazynaKasSerch.aspx" />
+    <Content Include="kazynarep3.aspx" />
     <Content Include="KazynKasSerch.aspx" />
     <Content Include="komy.aspx" />
     <Content Include="KznaEsal.aspx" />
@@ -152,6 +163,16 @@
     <Content Include="MnsrfAhaly.aspx" />
     <Content Include="mnsrfbydate.aspx" />
     <Content Include="MnsrfKas.aspx" />
+    <Content Include="Modelinv.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Modelinv.edmx</DependentUpon>
+      <LastGenOutput>Modelinv.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Modelinv.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Modelinv.edmx</DependentUpon>
+      <LastGenOutput>Modelinv.cs</LastGenOutput>
+    </Content>
     <Content Include="moragatahaly.aspx" />
     <Content Include="MoragetMonsrf.aspx" />
     <Content Include="morghorap.aspx" />
@@ -174,7 +195,10 @@
     <Content Include="newsubscribers.aspx" />
     <Content Include="NoConnection.aspx" />
     <Content Include="query.aspx" />
+    <Content Include="reads.aspx" />
+    <Content Include="rep_home_done.aspx" />
     <Content Include="ReservedAhaly.aspx" />
+    <Content Include="ReviewMnsrfAhaly.aspx" />
     <Content Include="rp1.aspx" />
     <Content Include="RservedCopons.aspx" />
     <Content Include="watqnt.aspx" />
@@ -187,24 +211,25 @@
     <Content Include="Web.Release.config">
       <DependentUpon>Web.config</DependentUpon>
     </Content>
+    <Content Include="WebForm1.aspx" />
     <Content Include="WebForm2.aspx" />
     <Content Include="wtrmn.aspx" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="aghrpaModel.Context.cs">
+    <Compile Include="aghrpamodel.Context.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>aghrpaModel.Context.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.Context.tt</DependentUpon>
     </Compile>
-    <Compile Include="aghrpaModel.cs">
+    <Compile Include="aghrpamodel.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
-    <Compile Include="aghrpaModel.Designer.cs">
+    <Compile Include="aghrpamodel.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>aghrpaModel.edmx</DependentUpon>
+      <DependentUpon>aghrpamodel.edmx</DependentUpon>
     </Compile>
     <Compile Include="Allowsubscribers.aspx.cs">
       <DependentUpon>Allowsubscribers.aspx</DependentUpon>
@@ -214,17 +239,23 @@
       <DependentUpon>Allowsubscribers.aspx</DependentUpon>
     </Compile>
     <Compile Include="carlod.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="carts2.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CartsUpdated.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="cart_hist.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Center.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="Class1.cs" />
     <Compile Include="collect.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="copon.cs">
       <SubType>Component</SubType>
@@ -232,23 +263,23 @@
     <Compile Include="copon.Designer.cs">
       <DependentUpon>copon.cs</DependentUpon>
     </Compile>
-    <Compile Include="Copons.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="Copones.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CoponsHistory.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CoponsHistoryView.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CoponsUCopHistory.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CoponsView.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CopUnCopHstry.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="CrystalReport1.cs">
       <DependentUpon>CrystalReport1.rpt</DependentUpon>
@@ -297,11 +328,34 @@
       <SubType>Component</SubType>
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Compile>
-    <Compile Include="drivr.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="driverrep2.cs">
+      <SubType>Component</SubType>
     </Compile>
-    <Compile Include="driv_Result.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="driverrep2.Designer.cs">
+      <DependentUpon>driverrep2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="driverrep.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="driverrep.Designer.cs">
+      <DependentUpon>driverrep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="drivr.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="drivrep.aspx.cs">
+      <DependentUpon>drivrep.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="drivrep.aspx.designer.cs">
+      <DependentUpon>drivrep.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="drverlist_html.aspx.cs">
+      <DependentUpon>drverlist_html.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="drverlist_html.aspx.designer.cs">
+      <DependentUpon>drverlist_html.aspx</DependentUpon>
     </Compile>
     <Compile Include="drvlist.aspx.cs">
       <DependentUpon>drvlist.aspx</DependentUpon>
@@ -338,8 +392,11 @@
     <Compile Include="drvrep2.aspx.designer.cs">
       <DependentUpon>drvrep2.aspx</DependentUpon>
     </Compile>
+    <Compile Include="EditIngInqaa.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
     <Compile Include="emp.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="esal.cs">
       <SubType>Component</SubType>
@@ -359,8 +416,17 @@
     <Compile Include="esalahaly2.Designer.cs">
       <DependentUpon>esalahaly2.cs</DependentUpon>
     </Compile>
+    <Compile Include="esalahaly3.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="esalahaly3.Designer.cs">
+      <DependentUpon>esalahaly3.cs</DependentUpon>
+    </Compile>
     <Compile Include="Esaldeleted.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="eshtrakat.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
@@ -386,12 +452,26 @@
     <Compile Include="kaas.aspx.designer.cs">
       <DependentUpon>kaas.aspx</DependentUpon>
     </Compile>
+    <Compile Include="kazrep2.aspx.cs">
+      <DependentUpon>kazrep2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="kazrep2.aspx.designer.cs">
+      <DependentUpon>kazrep2.aspx</DependentUpon>
+    </Compile>
     <Compile Include="KazynaKasSerch.aspx.cs">
       <DependentUpon>KazynaKasSerch.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="KazynaKasSerch.aspx.designer.cs">
       <DependentUpon>KazynaKasSerch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="kazynarep3.aspx.cs">
+      <DependentUpon>kazynarep3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="kazynarep3.aspx.designer.cs">
+      <DependentUpon>kazynarep3.aspx</DependentUpon>
     </Compile>
     <Compile Include="KazynKasSerch.aspx.cs">
       <DependentUpon>KazynKasSerch.aspx</DependentUpon>
@@ -400,14 +480,21 @@
     <Compile Include="KazynKasSerch.aspx.designer.cs">
       <DependentUpon>KazynKasSerch.aspx</DependentUpon>
     </Compile>
+    <Compile Include="komy.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="komyFrequent.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
     <Compile Include="kor.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="korap.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="koraptmp.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="KznaEsal.aspx.cs">
       <DependentUpon>KznaEsal.aspx</DependentUpon>
@@ -415,6 +502,9 @@
     </Compile>
     <Compile Include="KznaEsal.aspx.designer.cs">
       <DependentUpon>KznaEsal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="KznaInYear.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="KznaKas.aspx.cs">
       <DependentUpon>KznaKas.aspx</DependentUpon>
@@ -458,10 +548,13 @@
       <DependentUpon>kznakasrepp2.cs</DependentUpon>
     </Compile>
     <Compile Include="KznaKass.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="KznaKasView.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="kzy.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="kzyn2.cs">
       <AutoGen>True</AutoGen>
@@ -475,8 +568,9 @@
       <DependentUpon>kzyn.rpt</DependentUpon>
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="LegacyDateHelper.cs" />
     <Compile Include="login.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="mainprint.aspx.cs">
       <DependentUpon>mainprint.aspx</DependentUpon>
@@ -484,6 +578,9 @@
     </Compile>
     <Compile Include="mainprint.aspx.designer.cs">
       <DependentUpon>mainprint.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MaxNumber.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="mhcnt.cs">
       <AutoGen>True</AutoGen>
@@ -527,6 +624,21 @@
     <Compile Include="MnsrfKas.aspx.designer.cs">
       <DependentUpon>MnsrfKas.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Modelinv.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Modelinv.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Modelinv.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Modelinv.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Modelinv.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Modelinv.edmx</DependentUpon>
+    </Compile>
     <Compile Include="moragatahaly.aspx.cs">
       <DependentUpon>moragatahaly.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -558,25 +670,25 @@
     <Compile Include="NumberstoAlpha.cs" />
     <Compile Include="NumberToText.cs" />
     <Compile Include="plac.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="prv.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
-    <Compile Include="qaas.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="qaa.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
-    <Compile Include="QasCats.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="QasCat.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="QassOpp.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
-    <Compile Include="QassOppDtls.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="QassOppDtl.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="QassView.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="query.aspx.cs">
       <DependentUpon>query.aspx</DependentUpon>
@@ -586,7 +698,78 @@
       <DependentUpon>query.aspx</DependentUpon>
     </Compile>
     <Compile Include="QuntRsrvd.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="reads.aspx.cs">
+      <DependentUpon>reads.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="reads.aspx.designer.cs">
+      <DependentUpon>reads.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="read_data.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="reports\kzyreport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\kzyreport.Designer.cs">
+      <DependentUpon>kzyreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\reportkzy.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\reportkzy.Designer.cs">
+      <DependentUpon>reportkzy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport1.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport1.Designer.cs">
+      <DependentUpon>XtraReport1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport2.Designer.cs">
+      <DependentUpon>XtraReport2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport3.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport3.Designer.cs">
+      <DependentUpon>XtraReport3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport4.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport4.Designer.cs">
+      <DependentUpon>XtraReport4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport5.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport5.Designer.cs">
+      <DependentUpon>XtraReport5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport6.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport6.Designer.cs">
+      <DependentUpon>XtraReport6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="reports\XtraReport61.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reports\XtraReport61.Designer.cs">
+      <DependentUpon>XtraReport61.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rep_home_done.aspx.cs">
+      <DependentUpon>rep_home_done.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="rep_home_done.aspx.designer.cs">
+      <DependentUpon>rep_home_done.aspx</DependentUpon>
     </Compile>
     <Compile Include="ReservedAhaly.aspx.cs">
       <DependentUpon>ReservedAhaly.aspx</DependentUpon>
@@ -596,6 +779,13 @@
       <DependentUpon>ReservedAhaly.aspx</DependentUpon>
     </Compile>
     <Compile Include="respons.cs" />
+    <Compile Include="ReviewMnsrfAhaly.aspx.cs">
+      <DependentUpon>ReviewMnsrfAhaly.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReviewMnsrfAhaly.aspx.designer.cs">
+      <DependentUpon>ReviewMnsrfAhaly.aspx</DependentUpon>
+    </Compile>
     <Compile Include="RservedCopons.aspx.cs">
       <DependentUpon>RservedCopons.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -603,26 +793,33 @@
     <Compile Include="RservedCopons.aspx.designer.cs">
       <DependentUpon>RservedCopons.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Sections.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="Section.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="show_gt.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
-    <Compile Include="sp_helpdiagramdefinition_Result.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
-    </Compile>
-    <Compile Include="sp_helpdiagrams_Result.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+    <Compile Include="sysdiagram.cs">
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="TableMaxId.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="tarifa.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
     </Compile>
     <Compile Include="TarifaKass.cs">
-      <DependentUpon>aghrpaModel.tt</DependentUpon>
+      <DependentUpon>aghrpamodel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="unit_mnth_view.cs">
+      <DependentUpon>Modelinv.tt</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm1.aspx.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm1.aspx.designer.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
     </Compile>
     <Compile Include="WebForm2.aspx.cs">
       <DependentUpon>WebForm2.aspx</DependentUpon>
@@ -858,6 +1055,12 @@
     <EmbeddedResource Include="copon.resx">
       <DependentUpon>copon.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="driverrep2.resx">
+      <DependentUpon>driverrep2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="driverrep.resx">
+      <DependentUpon>driverrep.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="esal.resx">
       <DependentUpon>esal.cs</DependentUpon>
     </EmbeddedResource>
@@ -866,6 +1069,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="esalahaly2.resx">
       <DependentUpon>esalahaly2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="esalahaly3.resx">
+      <DependentUpon>esalahaly3.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="kznakasrepp2.resx">
       <DependentUpon>kznakasrepp2.cs</DependentUpon>
@@ -879,25 +1085,44 @@
       <LastGenOutput>kzyn.cs</LastGenOutput>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\licenses.licx" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="packages.config" />
-  </ItemGroup>
-  <ItemGroup>
-    <EntityDeploy Include="aghrpaModel.edmx">
-      <Generator>EntityModelCodeGenerator</Generator>
-      <LastGenOutput>aghrpaModel.Designer.cs</LastGenOutput>
-    </EntityDeploy>
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="aghrpaModel.edmx.diagram">
-      <DependentUpon>aghrpaModel.edmx</DependentUpon>
-      <SubType>Designer</SubType>
-    </Content>
+    <EmbeddedResource Include="reports\kzyreport.resx">
+      <DependentUpon>kzyreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\reportkzy.resx">
+      <DependentUpon>reportkzy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport1.resx">
+      <DependentUpon>XtraReport1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport2.resx">
+      <DependentUpon>XtraReport2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport3.resx">
+      <DependentUpon>XtraReport3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport4.resx">
+      <DependentUpon>XtraReport4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport5.resx">
+      <DependentUpon>XtraReport5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport6.resx">
+      <DependentUpon>XtraReport6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reports\XtraReport61.resx">
+      <DependentUpon>XtraReport61.cs</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
     <Content Include="DataSet1.xsc">
       <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Content>
+    <EntityDeploy Include="aghrpamodel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>aghrpamodel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <Content Include="aghrpamodel.edmx.diagram">
+      <DependentUpon>aghrpamodel.edmx</DependentUpon>
     </Content>
     <None Include="DataSet1.xsd">
       <SubType>Designer</SubType>
@@ -907,7 +1132,20 @@
     <Content Include="DataSet1.xss">
       <DependentUpon>DataSet1.xsd</DependentUpon>
     </Content>
+    <EntityDeploy Include="Modelinv.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Modelinv.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <Content Include="Modelinv.edmx.diagram">
+      <DependentUpon>Modelinv.edmx</DependentUpon>
+    </Content>
+    <Content Include="packages.config" />
+    <None Include="Properties\PublishProfiles\FolderProfile.pubxml" />
+    <None Include="Properties\PublishProfiles\FolderProfile1.pubxml" />
     <None Include="Properties\PublishProfiles\Profile1.pubxml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="WebApplication11\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
@@ -935,6 +1173,14 @@
       </FlavorProperties>
     </VisualStudio>
   </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
   <Target Name="BeforeBuild">

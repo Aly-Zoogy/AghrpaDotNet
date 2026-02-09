@@ -78,6 +78,7 @@ namespace AGHRPA
                         Response.Redirect("~/kzyna.aspx");
                         break;
                     case "crt":
+                    case "crtt":
                         Response.Redirect("~/mnafth3.aspx");
                         break;
                     case "mng":

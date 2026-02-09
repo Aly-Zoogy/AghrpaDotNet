@@ -16,10 +16,12 @@
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
       &nbsp;<table class="style3"  dir="rtl">
           <tr><td colspan="2" bgcolor="#DFDFDF">
-              <table ><tr><td  align="center" class="auto-style1"  width="91%">
+              <table ><tr><td  align="center" class="auto-style1"  width="80%">
               <asp:Label ID="Label8" runat="server" style="font-size: x-large" Text="منفذ توزيع الخاص"></asp:Label>
-              </td><td width="9%" align="left">
-                  <asp:LinkButton ID="LinkButton1" runat="server" OnClick="LinkButton1_Click" Font-Size="Medium">بيان بالمنصرف</asp:LinkButton></td></tr></table></td></tr>
+              </td><td width="10%" align="left">
+                  <asp:LinkButton ID="LinkButton1" runat="server" OnClientClick="window.open('MnsrfKas.aspx','_blank'); return false;" Font-Size="Medium">بيان بالمنصرف</asp:LinkButton></td>
+                  <td width="10%" align="left"><asp:LinkButton ID="LinkButton4" runat="server" PostBackUrl="~/morghorap.aspx" CausesValidation="False">رجوع</asp:LinkButton></td>
+                      </tr></table></td></tr>
       <tr bgcolor="#DFDFDF">
           <td width="15%" valign="top">
 
@@ -129,6 +131,7 @@
                <td width="25%">
                    <asp:TextBox ID="txtdatsrf" runat="server" CssClass="style4" Height="30px"  Width="105px"></asp:TextBox>
                    <asp:RequiredFieldValidator ID="RequiredFieldValidator8" runat="server" ControlToValidate="txtdatsrf" ErrorMessage="ادخل االتاريخ"  ForeColor="Red" ValidationGroup="g1"></asp:RequiredFieldValidator>
+                   <asp:RegularExpressionValidator ID="RegularExpressionValidator1" runat="server" ControlToValidate="txtdatsrf" ErrorMessage="التاريخ غير صحيح" ForeColor="Red" ValidationExpression="^(?:(?:31(\/|-|\.)(?:0?[13578]|1[02]))\1|(?:(?:29|30)(\/|-|\.)(?:0?[13-9]|1[0-2])\2))(?:(?:1[6-9]|[2-9]\d)?\d{2})$|^(?:29(\/|-|\.)0?2\3(?:(?:(?:1[6-9]|[2-9]\d)?(?:0[48]|[2468][048]|[13579][26])|(?:(?:16|[2468][048]|[3579][26])00))))$|^(?:0?[1-9]|1\d|2[0-8])(\/|-|\.)(?:(?:0?[1-9])|(?:1[0-2]))\4(?:(?:1[6-9]|[2-9]\d)?\d{2})$"></asp:RegularExpressionValidator>
                </td>
         </tr>
       
@@ -166,7 +169,10 @@
              <td width="35%">
                 <asp:Button ID="btnrcv" runat="server" 
                     Text="حـــــفــــــــــظ" Width="90px"  
-                    Height="30px" OnClick="btnrcv_Click" Enabled="False" ValidationGroup="g1"   /></td>
+                    Height="30px" OnClick="btnrcv_Click" Enabled="False" ValidationGroup="g1"   />
+                    <p>
+                 <asp:Label ID="lblError" runat="server" Text="Label" Visible="false"></asp:Label>
+             </td>
         </tr>
             
         

@@ -83,7 +83,7 @@
                                 onclick="Button3_Click" CausesValidation="False" /><br />
                         </td>
                         <td>
-                            رقم قومي</td>
+                            رقم قومى</td>
                         <td>
                             <asp:TextBox ID="TextBox9" runat="server" Height="30px"></asp:TextBox>
                             <asp:Button ID="Button4" runat="server" Text="..." Height="30px" 
@@ -136,14 +136,14 @@
                             <td>
                                 مــنـــزل</td>
                             <td>
-                                <asp:TextBox ID="TextBox13" runat="server" Height="30px" Width="200px"></asp:TextBox>
+                                <asp:TextBox ID="TextBox13"  runat="server" Height="30px" Width="200px"></asp:TextBox>
                             </td>
                         </tr>
                         <tr>
                             <td>
                                 حمـولة</td>
                             <td>
-                                <asp:DropDownList ID="DropDownList1" runat="server" Height="30px" Width="200px" CausesValidation="True" >
+                                <asp:DropDownList ID="DropDownList1" runat="server" Height="30px" Width="200px" CausesValidation="True" Visible="False" >
                                    <asp:ListItem>4</asp:ListItem>
                                     <asp:ListItem>8</asp:ListItem>
                                     <asp:ListItem>10</asp:ListItem>
@@ -156,8 +156,8 @@
                                 <asp:CompareValidator ID="CompareValidator2" runat="server" 
                                     ControlToValidate="DropDownList1" ErrorMessage="ادخل الحمولة" 
                                     ForeColor="#CC0000" ValueToCompare="ادخل الحمولة" 
-                                    ValidationGroup="g2" Operator="NotEqual"></asp:CompareValidator>
-                                 <asp:TextBox ID="TextBox1" runat="server" Height="30px" Width="200px"  Visible="false"
+                                    ValidationGroup="g2" Operator="NotEqual" Visible="False"></asp:CompareValidator>
+                                 <asp:TextBox ID="TextBox1" runat="server" Height="30px" Width="200px"
                                     ReadOnly="True">10</asp:TextBox>
                                 &nbsp;<span class="style7">طن</span>&nbsp;
                             </td>
@@ -180,6 +180,16 @@
                             </td>
                         </tr>
                         <tr>
+                            <td>حالة الصرف</td>
+                            <td>
+                                <asp:TextBox ID="TextBox16" runat="server" Height="30px" ReadOnly="True" Width="200px"></asp:TextBox>
+                            </td>
+                            <td>المسافة</td>
+                            <td>
+                                <asp:TextBox ID="TextBox17" runat="server" Height="30px" ReadOnly="True" Width="200px"></asp:TextBox>
+                            </td>
+                        </tr>
+                        <tr>
                             <td>
                                 &nbsp;</td>
                             <td>
@@ -188,7 +198,7 @@
                                 <asp:Label ID="Label13" runat="server" Text="Label" Visible="False"></asp:Label>
                                 
                                 <asp:RegularExpressionValidator ID="RegularExpressionValidator1" runat="server" 
-                                    ControlToValidate="TextBox9" ErrorMessage="رقم قومي غير صحيح" 
+                                    ControlToValidate="TextBox9" ErrorMessage="رقم طلب غير صحيح" 
                                     ForeColor="#CC0000" ValidationExpression="\d{14}" ValidationGroup="g1"></asp:RegularExpressionValidator>
                                 
                             </td>

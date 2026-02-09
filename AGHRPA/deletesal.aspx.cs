@@ -15,7 +15,7 @@ namespace AGHRPA
     {
         SqlConnection cn = new SqlConnection();
         SqlCommand cmd = new SqlCommand();
-        aghrpaEntities1 db = new aghrpaEntities1();
+        aghrpaEntities2 db = new aghrpaEntities2();
         protected void Page_Load(object sender, EventArgs e)
         {
             if (Page.Request.UrlReferrer == null)
@@ -70,20 +70,20 @@ namespace AGHRPA
             int x = int.Parse(txtidop.Text);
             Boolean yn = false;
             // var q = db.QassOpp.Find(x);
-            var k = db.KznaKass.FirstOrDefault(d => d.IdKzna == x);
+            var k = db.KznaKasses.FirstOrDefault(d => d.IdKzna == x);
             if (k != null)
             {
                 txtidop0.Text =
                 txtidop0.Text = k.IdOp.ToString();
                 int y = int.Parse(k.IdOp.ToString());
-                var q = db.QassOpp.FirstOrDefault(d => d.IdOp == y);
-                txtid.Text = q.qaas.id.ToString();
-                txtrname.Text = q.qaas.nam;
-                txtradrs.Text = q.qaas.adrs;
-                txtrcat.Text = q.qaas.QasCats.Cat;
-                txtrsrf.Text = q.qaas.srf;
-                txtkrdon.Text = q.qaas.krdon;
-                txtdstnc.Text = q.qaas.dstnc.ToString();
+                var q = db.QassOpps.FirstOrDefault(d => d.IdOp == y);
+                txtid.Text = q.qaa.id.ToString();
+                txtrname.Text = q.qaa.nam;
+                txtradrs.Text = q.qaa.adrs;
+                txtrcat.Text = q.qaa.QasCat.Cat;
+                txtrsrf.Text = q.qaa.srf;
+                txtkrdon.Text = q.qaa.krdon;
+                txtdstnc.Text = q.qaa.dstnc.ToString();
                 txtnkl.Text = q.TransportType.ToString();
                 txtrdat.Text = q.dat;
                 txtblncrcvd.Text = q.QntRsrvd.ToString();
@@ -134,10 +134,10 @@ namespace AGHRPA
         {
             int x = int.Parse(txtidop.Text);
 
-            var d = db.KznaKass.FirstOrDefault(c => c.IdKzna == x);
+            var d =  db.KznaKasses.FirstOrDefault(c => c.IdKzna == x);
             if (d != null)
             {
-                var cop = db.CoponsHistory.FirstOrDefault(y => y.IdKzna == x);
+                var cop = db.CoponsHistories.FirstOrDefault(y => y.IdKzna == x);
                 if (cop == null)
                 {
                     Class1 add = new Class1();

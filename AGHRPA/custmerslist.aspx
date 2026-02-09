@@ -218,7 +218,7 @@
                                                 style="text-align: center" TabIndex="1"></asp:TextBox>
                                         </td>
                                         <td>
-                                            إلي
+                                            عدد الايصالات
                                         </td>
                                         <td align="right" class="style4">
                                             <asp:TextBox ID="TextBox9" runat="server" Height="30px" Width="80px" 
@@ -308,9 +308,10 @@
                                     Width="130px"></asp:ListBox>
                                 <asp:SqlDataSource ID="SqlDataSource5" runat="server" 
                                     ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" 
-                                    SelectCommand="SELECT [id] FROM [koraptmp] WHERE (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)&lt;(select num from show_gt where id=1)) AND (([flg] = @flg) AND ([ghrp] = @ghrp) AND ([qunt] = @qunt) AND ([nots] !='')) ORDER BY [id]">
+                                    SelectCommand="SELECT [id] FROM [koraptmp] WHERE (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)&lt;(select num from show_gt where id=1)) AND (([flg] = @flg) AND ([ghrp] = @ghrp) AND ([qunt] = @qunt) 
+AND dat_tw is null) ORDER BY [id]">
                                     <SelectParameters>
-                                        <asp:Parameter DefaultValue="0" Name="flg" Type="Int32" />
+                                        <asp:Parameter DefaultValue="2" Name="flg" Type="Int32" />
                                         <asp:ControlParameter ControlID="DropDownList2" Name="ghrp" 
                                             PropertyName="SelectedValue" Type="String" />
                                         <asp:ControlParameter ControlID="DropDownList3" Name="qunt" 

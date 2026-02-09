@@ -1,357 +1,72 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Schema Namespace="aghrpaModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
-  <EntityContainer Name="aghrpaEntities1" annotation:LazyLoadingEnabled="true">
-    <FunctionImport Name="Add_cart">
-      <Parameter Name="newid" Mode="In" Type="Int32" />
-      <Parameter Name="krt_id" Mode="In" Type="Int32" />
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="k_id" Mode="In" Type="String" />
-      <Parameter Name="plac" Mode="In" Type="String" />
-      <Parameter Name="adrs" Mode="In" Type="String" />
-      <Parameter Name="phon1" Mode="In" Type="String" />
-      <Parameter Name="phon2" Mode="In" Type="String" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-      <Parameter Name="num" Mode="In" Type="Int32" />
-      <Parameter Name="dat_esh" Mode="In" Type="String" />
-      <Parameter Name="n_esal" Mode="In" Type="String" />
-      <Parameter Name="nmc_elec" Mode="In" Type="String" />
-      <Parameter Name="stat" Mode="In" Type="String" />
-    </FunctionImport>
-    <FunctionImport Name="Add_Cust">
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="plac" Mode="In" Type="String" />
-      <Parameter Name="adrs" Mode="In" Type="String" />
-      <Parameter Name="phon" Mode="In" Type="String" />
-      <Parameter Name="phon2" Mode="In" Type="String" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-      <Parameter Name="ghrp" Mode="In" Type="String" />
-      <Parameter Name="ghrpt" Mode="In" Type="String" />
-      <Parameter Name="dat_hgz" Mode="In" Type="DateTime" />
-      <Parameter Name="tim_hgz" Mode="In" Type="DateTime" />
-      <Parameter Name="kind" Mode="In" Type="Int32" />
-      <Parameter Name="num" Mode="In" Type="String" />
-    </FunctionImport>
-    <FunctionImport Name="Add_driver_car">
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="car_num" Mode="In" Type="String" />
-    </FunctionImport>
-    <FunctionImport Name="Add_ksyma">
-      <Parameter Name="id" Mode="In" Type="Int32" />
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="num_tw" Mode="In" Type="String" />
-      <Parameter Name="knd_tw" Mode="In" Type="Int32" />
-      <Parameter Name="watrk" Mode="In" Type="Double" />
-      <Parameter Name="watrg" Mode="In" Type="Int32" />
-      <Parameter Name="shpk" Mode="In" Type="Double" />
-      <Parameter Name="shpg" Mode="In" Type="Int32" />
-      <Parameter Name="drypak" Mode="In" Type="Double" />
-      <Parameter Name="drypag" Mode="In" Type="Int32" />
-      <Parameter Name="nklk" Mode="In" Type="Double" />
-      <Parameter Name="nklg" Mode="In" Type="Int32" />
-      <Parameter Name="frokk" Mode="In" Type="Double" />
-      <Parameter Name="frokg" Mode="In" Type="Int32" />
-      <Parameter Name="othrk" Mode="In" Type="Double" />
-      <Parameter Name="othrg" Mode="In" Type="Int32" />
-      <Parameter Name="sm" Mode="In" Type="Double" />
-      <Parameter Name="dat" Mode="In" Type="DateTime" />
-      <Parameter Name="prv" Mode="In" Type="String" />
-      <Parameter Name="totalstring" Mode="In" Type="String" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="Add_ksyma2">
-      <Parameter Name="id" Mode="In" Type="Int32" />
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="num_tw" Mode="In" Type="String" />
-      <Parameter Name="knd_tw" Mode="In" Type="Int32" />
-      <Parameter Name="watrk" Mode="In" Type="Double" />
-      <Parameter Name="watrg" Mode="In" Type="Int32" />
-      <Parameter Name="shpk" Mode="In" Type="Double" />
-      <Parameter Name="shpg" Mode="In" Type="Int32" />
-      <Parameter Name="drypak" Mode="In" Type="Double" />
-      <Parameter Name="drypag" Mode="In" Type="Int32" />
-      <Parameter Name="nklk" Mode="In" Type="Double" />
-      <Parameter Name="nklg" Mode="In" Type="Int32" />
-      <Parameter Name="frokk" Mode="In" Type="Double" />
-      <Parameter Name="frokg" Mode="In" Type="Int32" />
-      <Parameter Name="sm" Mode="In" Type="Double" />
-      <Parameter Name="dat" Mode="In" Type="DateTime" />
-      <Parameter Name="prv" Mode="In" Type="String" />
-    </FunctionImport>
-    <FunctionImport Name="driv" ReturnType="Collection(aghrpaModel.driv_Result)">
-      <Parameter Name="dat_endtw" Mode="In" Type="DateTime" />
-      <Parameter Name="drivr" Mode="In" Type="String" />
-    </FunctionImport>
-    <FunctionImport Name="edtcrt">
-      <Parameter Name="k_id" Mode="In" Type="String" />
-      <Parameter Name="plac" Mode="In" Type="String" />
-      <Parameter Name="adrs" Mode="In" Type="String" />
-      <Parameter Name="phon1" Mode="In" Type="String" />
-      <Parameter Name="phon2" Mode="In" Type="String" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-      <Parameter Name="num" Mode="In" Type="Int32" />
-      <Parameter Name="n_esal" Mode="In" Type="String" />
-      <Parameter Name="nmc_elec" Mode="In" Type="String" />
-      <Parameter Name="stat" Mode="In" Type="String" />
-      <Parameter Name="newid" Mode="In" Type="Int32" />
-      <Parameter Name="allow" Mode="In" Type="Boolean" />
-    </FunctionImport>
-    <FunctionImport Name="qnt" ReturnType="Collection(Int32)" />
-    <FunctionImport Name="Add_cart2">
-      <Parameter Name="newid" Mode="In" Type="Int32" />
-      <Parameter Name="krt_id" Mode="In" Type="Int32" />
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="k_id" Mode="In" Type="String" />
-      <Parameter Name="plac" Mode="In" Type="String" />
-      <Parameter Name="adrs" Mode="In" Type="String" />
-      <Parameter Name="phon1" Mode="In" Type="String" />
-      <Parameter Name="phon2" Mode="In" Type="String" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-      <Parameter Name="num" Mode="In" Type="Int32" />
-      <Parameter Name="dat_esh" Mode="In" Type="String" />
-      <Parameter Name="n_esal" Mode="In" Type="String" />
-      <Parameter Name="nmc_elec" Mode="In" Type="String" />
-      <Parameter Name="stat" Mode="In" Type="String" />
-      <Parameter Name="user_nam" Mode="In" Type="String" />
-      <Parameter Name="CenterId" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="Add_ksyma3">
-      <Parameter Name="id" Mode="In" Type="Int32" />
-      <Parameter Name="nam" Mode="In" Type="String" />
-      <Parameter Name="num_tw" Mode="In" Type="String" />
-      <Parameter Name="knd_tw" Mode="In" Type="Int32" />
-      <Parameter Name="watrk" Mode="In" Type="Double" />
-      <Parameter Name="watrg" Mode="In" Type="Int32" />
-      <Parameter Name="shpk" Mode="In" Type="Double" />
-      <Parameter Name="shpg" Mode="In" Type="Int32" />
-      <Parameter Name="drypak" Mode="In" Type="Double" />
-      <Parameter Name="drypag" Mode="In" Type="Int32" />
-      <Parameter Name="nklk" Mode="In" Type="Double" />
-      <Parameter Name="nklg" Mode="In" Type="Int32" />
-      <Parameter Name="frokk" Mode="In" Type="Double" />
-      <Parameter Name="frokg" Mode="In" Type="Int32" />
-      <Parameter Name="othrk" Mode="In" Type="Double" />
-      <Parameter Name="othrg" Mode="In" Type="Int32" />
-      <Parameter Name="sm" Mode="In" Type="Double" />
-      <Parameter Name="dat" Mode="In" Type="DateTime" />
-      <Parameter Name="prv" Mode="In" Type="String" />
-      <Parameter Name="totalstring" Mode="In" Type="String" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="DeletCopons">
-      <Parameter Name="IdKzna" Mode="In" Type="Int32" />
-      <Parameter Name="IdOp" Mode="In" Type="Int32" />
-      <Parameter Name="id" Mode="In" Type="Int32" />
-      <Parameter Name="qunt" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="Esaldeletedst">
-      <Parameter Name="IdKzna" Mode="In" Type="Int32" />
-      <Parameter Name="id" Mode="In" Type="Int32" />
-      <Parameter Name="IdOp" Mode="In" Type="Int32" />
-      <Parameter Name="dat" Mode="In" Type="String" />
-      <Parameter Name="tim" Mode="In" Type="String" />
-      <Parameter Name="UserName" Mode="In" Type="String" />
-      <Parameter Name="SrfCase" Mode="In" Type="String" />
-      <Parameter Name="NkCase" Mode="In" Type="String" />
-      <Parameter Name="CatId" Mode="In" Type="Int32" />
-      <Parameter Name="SecId" Mode="In" Type="Int32" />
-      <Parameter Name="Cat" Mode="In" Type="String" />
-      <Parameter Name="MtrPrice" Mode="In" Type="Decimal" />
-      <Parameter Name="Qunt" Mode="In" Type="Decimal" />
-      <Parameter Name="total" Mode="In" Type="Decimal" />
-      <Parameter Name="kindpaystring" Mode="In" Type="String" />
-      <Parameter Name="kindpaynum" Mode="In" Type="Int32" />
-      <Parameter Name="ordernum" Mode="In" Type="String" />
-      <Parameter Name="datconvert" Mode="In" Type="String" />
-      <Parameter Name="bankname" Mode="In" Type="String" />
-      <Parameter Name="MorgaUser" Mode="In" Type="String" />
-      <Parameter Name="DeletingDate" Mode="In" Type="DateTime" />
-      <Parameter Name="DeletingTime" Mode="In" Type="Time" />
-    </FunctionImport>
-    <FunctionImport Name="sp_alterdiagram">
-      <Parameter Name="diagramname" Mode="In" Type="String" />
-      <Parameter Name="owner_id" Mode="In" Type="Int32" />
-      <Parameter Name="version" Mode="In" Type="Int32" />
-      <Parameter Name="definition" Mode="In" Type="Binary" />
-    </FunctionImport>
-    <FunctionImport Name="sp_creatediagram">
-      <Parameter Name="diagramname" Mode="In" Type="String" />
-      <Parameter Name="owner_id" Mode="In" Type="Int32" />
-      <Parameter Name="version" Mode="In" Type="Int32" />
-      <Parameter Name="definition" Mode="In" Type="Binary" />
-    </FunctionImport>
-    <FunctionImport Name="sp_dropdiagram">
-      <Parameter Name="diagramname" Mode="In" Type="String" />
-      <Parameter Name="owner_id" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="sp_helpdiagramdefinition" ReturnType="Collection(aghrpaModel.sp_helpdiagramdefinition_Result)">
-      <Parameter Name="diagramname" Mode="In" Type="String" />
-      <Parameter Name="owner_id" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="sp_helpdiagrams" ReturnType="Collection(aghrpaModel.sp_helpdiagrams_Result)">
-      <Parameter Name="diagramname" Mode="In" Type="String" />
-      <Parameter Name="owner_id" Mode="In" Type="Int32" />
-    </FunctionImport>
-    <FunctionImport Name="sp_renamediagram">
-      <Parameter Name="diagramname" Mode="In" Type="String" />
-      <Parameter Name="owner_id" Mode="In" Type="Int32" />
-      <Parameter Name="new_diagramname" Mode="In" Type="String" />
-    </FunctionImport>
-    <FunctionImport Name="sp_upgraddiagrams" />
-    <EntitySet Name="Copons" EntityType="aghrpaModel.Copons" />
-    <EntitySet Name="CoponsHistory" EntityType="aghrpaModel.CoponsHistory" />
-    <EntitySet Name="drivr" EntityType="aghrpaModel.drivr" />
-    <EntitySet Name="Esaldeleted" EntityType="aghrpaModel.Esaldeleted" />
-    <EntitySet Name="koraptmp" EntityType="aghrpaModel.koraptmp" />
-    <EntitySet Name="KznaKass" EntityType="aghrpaModel.KznaKass" />
-    <EntitySet Name="qaas" EntityType="aghrpaModel.qaas" />
-    <EntitySet Name="QasCats" EntityType="aghrpaModel.QasCats" />
-    <EntitySet Name="QassOpp" EntityType="aghrpaModel.QassOpp" />
-    <EntitySet Name="QassOppDtls" EntityType="aghrpaModel.QassOppDtls" />
-    <EntitySet Name="QuntRsrvd" EntityType="aghrpaModel.QuntRsrvd" />
-    <EntitySet Name="Sections" EntityType="aghrpaModel.Sections" />
-    <EntitySet Name="TableMaxId" EntityType="aghrpaModel.TableMaxId" />
-    <EntitySet Name="TarifaKass" EntityType="aghrpaModel.TarifaKass" />
-    <EntitySet Name="carlod" EntityType="aghrpaModel.carlod" />
-    <EntitySet Name="collect" EntityType="aghrpaModel.collect" />
-    <EntitySet Name="emp" EntityType="aghrpaModel.emp" />
-    <EntitySet Name="kor" EntityType="aghrpaModel.kor" />
-    <EntitySet Name="korap" EntityType="aghrpaModel.korap" />
-    <EntitySet Name="login" EntityType="aghrpaModel.login" />
-    <EntitySet Name="plac" EntityType="aghrpaModel.plac" />
-    <EntitySet Name="prv" EntityType="aghrpaModel.prv" />
-    <EntitySet Name="show_gt" EntityType="aghrpaModel.show_gt" />
-    <EntitySet Name="tarifa" EntityType="aghrpaModel.tarifa" />
-    <EntitySet Name="CoponsHistoryView" EntityType="aghrpaModel.CoponsHistoryView" />
-    <EntitySet Name="CoponsUCopHistory" EntityType="aghrpaModel.CoponsUCopHistory" />
-    <EntitySet Name="CoponsView" EntityType="aghrpaModel.CoponsView" />
-    <EntitySet Name="CopUnCopHstry" EntityType="aghrpaModel.CopUnCopHstry" />
-    <EntitySet Name="KznaKasView" EntityType="aghrpaModel.KznaKasView" />
-    <EntitySet Name="QassView" EntityType="aghrpaModel.QassView" />
-    <AssociationSet Name="FK_Copons_KznaKass" Association="aghrpaModel.FK_Copons_KznaKass">
-      <End Role="KznaKass" EntitySet="KznaKass" />
-      <End Role="Copons" EntitySet="Copons" />
-    </AssociationSet>
-    <AssociationSet Name="FK_Copons_qaas" Association="aghrpaModel.FK_Copons_qaas">
-      <End Role="qaas" EntitySet="qaas" />
-      <End Role="Copons" EntitySet="Copons" />
-    </AssociationSet>
-    <AssociationSet Name="FK_Copons_QassOpp" Association="aghrpaModel.FK_Copons_QassOpp">
-      <End Role="QassOpp" EntitySet="QassOpp" />
-      <End Role="Copons" EntitySet="Copons" />
-    </AssociationSet>
-    <AssociationSet Name="FK_CoponsHistory_KznaKass" Association="aghrpaModel.FK_CoponsHistory_KznaKass">
-      <End Role="KznaKass" EntitySet="KznaKass" />
-      <End Role="CoponsHistory" EntitySet="CoponsHistory" />
-    </AssociationSet>
-    <AssociationSet Name="FK_CoponsHistory_qaas" Association="aghrpaModel.FK_CoponsHistory_qaas">
-      <End Role="qaas" EntitySet="qaas" />
-      <End Role="CoponsHistory" EntitySet="CoponsHistory" />
-    </AssociationSet>
-    <AssociationSet Name="FK_CoponsHistory_QassOpp" Association="aghrpaModel.FK_CoponsHistory_QassOpp">
-      <End Role="QassOpp" EntitySet="QassOpp" />
-      <End Role="CoponsHistory" EntitySet="CoponsHistory" />
-    </AssociationSet>
-    <AssociationSet Name="FK_qaas_QasCats" Association="aghrpaModel.FK_qaas_QasCats">
-      <End Role="QasCats" EntitySet="QasCats" />
-      <End Role="qaas" EntitySet="qaas" />
-    </AssociationSet>
-    <AssociationSet Name="FK_QassOpp_qaas" Association="aghrpaModel.FK_QassOpp_qaas">
-      <End Role="qaas" EntitySet="qaas" />
-      <End Role="QassOpp" EntitySet="QassOpp" />
-    </AssociationSet>
-    <AssociationSet Name="FK_Sections_QasCats" Association="aghrpaModel.FK_Sections_QasCats">
-      <End Role="QasCats" EntitySet="QasCats" />
-      <End Role="Sections" EntitySet="Sections" />
-    </AssociationSet>
-    <AssociationSet Name="FK_QassOppDtls_QassOpp" Association="aghrpaModel.FK_QassOppDtls_QassOpp">
-      <End Role="QassOpp" EntitySet="QassOpp" />
-      <End Role="QassOppDtls" EntitySet="QassOppDtls" />
-    </AssociationSet>
-    <AssociationSet Name="FK_QuntRsrvd_QassOpp" Association="aghrpaModel.FK_QuntRsrvd_QassOpp">
-      <End Role="QassOpp" EntitySet="QassOpp" />
-      <End Role="QuntRsrvd" EntitySet="QuntRsrvd" />
-    </AssociationSet>
-    <EntitySet Name="carts2" EntityType="aghrpaModel.carts2" />
-    <EntitySet Name="CartsUpdated" EntityType="aghrpaModel.CartsUpdated" />
-  </EntityContainer>
-  <ComplexType Name="driv_Result">
-    <Property Type="Int32" Name="id" Nullable="false" />
-    <Property Type="String" Name="nam" Nullable="true" MaxLength="50" />
-    <Property Type="String" Name="plac" Nullable="true" MaxLength="50" />
-    <Property Type="String" Name="adrs" Nullable="true" MaxLength="200" />
-    <Property Type="Int32" Name="qunt" Nullable="true" />
-    <Property Type="String" Name="ghrpt" Nullable="true" MaxLength="50" />
-    <Property Type="String" Name="drivr" Nullable="true" MaxLength="50" />
-    <Property Type="DateTime" Name="dat_tw" Nullable="true" Precision="23" />
-    <Property Type="DateTime" Name="dat_endtw" Nullable="true" Precision="23" />
-    <Property Type="String" Name="dif" Nullable="true" MaxLength="17" />
-  </ComplexType>
-  <ComplexType Name="sp_helpdiagramdefinition_Result">
-    <Property Type="Int32" Name="version" Nullable="true" />
-    <Property Type="Binary" Name="definition" Nullable="true" />
-  </ComplexType>
-  <ComplexType Name="sp_helpdiagrams_Result">
-    <Property Type="String" Name="Database" Nullable="true" MaxLength="128" />
-    <Property Type="String" Name="Name" Nullable="false" MaxLength="128" />
-    <Property Type="Int32" Name="ID" Nullable="false" />
-    <Property Type="String" Name="Owner" Nullable="true" MaxLength="128" />
-    <Property Type="Int32" Name="OwnerID" Nullable="false" />
-  </ComplexType>
-  <EntityType Name="Copons">
+<Schema Namespace="Aghreba_GharbModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="cart_hist">
     <Key>
-      <PropertyRef Name="IdCopon" />
+      <PropertyRef Name="id" />
     </Key>
-    <Property Name="IdCounter" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="IdKzna" Type="Int32" />
-    <Property Name="IdOp" Type="Int32" />
-    <Property Name="IdCopon" Type="Int32" Nullable="false" />
-    <Property Name="id" Type="Int32" />
-    <Property Name="CatId" Type="Int32" />
-    <Property Name="SecId" Type="Int32" />
-    <Property Name="prvblnc" Type="Int32" />
-    <Property Name="qunt" Type="Int32" />
-    <Property Name="crntblnc" Type="Int32" />
-    <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="DateHgz" Type="DateTime" Precision="0" />
-    <Property Name="srf" Type="Boolean" />
-    <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="DateSrf" Type="DateTime" Precision="0" />
-    <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="NklKind" Type="Int32" />
-    <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="tim_srf" Type="Time" Precision="7" />
-    <Property Name="review" Type="Int32" />
-    <NavigationProperty Name="KznaKass" Relationship="aghrpaModel.FK_Copons_KznaKass" FromRole="Copons" ToRole="KznaKass" />
-    <NavigationProperty Name="qaas" Relationship="aghrpaModel.FK_Copons_qaas" FromRole="Copons" ToRole="qaas" />
-    <NavigationProperty Name="QassOpp" Relationship="aghrpaModel.FK_Copons_QassOpp" FromRole="Copons" ToRole="QassOpp" />
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="new_id" Type="Int32" />
+    <Property Name="cart_no" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="date" Type="DateTime" Precision="0" />
+    <Property Name="username" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
   </EntityType>
-  <EntityType Name="CoponsHistory">
+  <EntityType Name="carts2">
     <Key>
-      <PropertyRef Name="IdCopon" />
+      <PropertyRef Name="newid" />
     </Key>
-    <Property Name="IdCounter" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="IdKzna" Type="Int32" />
-    <Property Name="IdOp" Type="Int32" />
-    <Property Name="IdCopon" Type="Int32" Nullable="false" />
-    <Property Name="id" Type="Int32" />
-    <Property Name="CatId" Type="Int32" />
-    <Property Name="SecId" Type="Int32" />
-    <Property Name="prvblnc" Type="Int32" />
-    <Property Name="qunt" Type="Int32" />
-    <Property Name="crntblnc" Type="Int32" />
-    <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="DateHgz" Type="DateTime" Precision="0" />
-    <Property Name="srf" Type="Boolean" />
-    <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="DateSrf" Type="DateTime" Precision="0" />
-    <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="NklKind" Type="Int32" />
-    <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="tim_srf" Type="Time" Precision="7" />
-    <Property Name="review" Type="Int32" />
-    <NavigationProperty Name="KznaKass" Relationship="aghrpaModel.FK_CoponsHistory_KznaKass" FromRole="CoponsHistory" ToRole="KznaKass" />
-    <NavigationProperty Name="qaas" Relationship="aghrpaModel.FK_CoponsHistory_qaas" FromRole="CoponsHistory" ToRole="qaas" />
-    <NavigationProperty Name="QassOpp" Relationship="aghrpaModel.FK_CoponsHistory_QassOpp" FromRole="CoponsHistory" ToRole="QassOpp" />
+    <Property Name="newid" Type="Int32" Nullable="false" />
+    <Property Name="krt_id" Type="Int32" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int16" />
+    <Property Name="num" Type="Int16" />
+    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="allow" Type="Boolean" />
+    <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="file_no" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="distn" Type="Int32" />
+  </EntityType>
+  <EntityType Name="CartsUpdated">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="newid" Type="Int32" Nullable="false" />
+    <Property Name="krt_id" Type="Int32" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int16" />
+    <Property Name="num" Type="Int16" />
+    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="allow" Type="Boolean" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="Time" Precision="7" />
+  </EntityType>
+  <EntityType Name="Center">
+    <Key>
+      <PropertyRef Name="CenterId" />
+    </Key>
+    <Property Name="CenterId" Type="Int32" Nullable="false" />
+    <Property Name="CenterName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="MaxNumbers" Relationship="Self.FK_KorapMaxNumber_Centers" FromRole="Centers" ToRole="MaxNumber" />
   </EntityType>
   <EntityType Name="drivr">
     <Key>
@@ -360,6 +75,25 @@
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
     <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="car_num" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="EditIngInqaa">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="IdQaas" Type="Int32" Nullable="false" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CatId" Type="Int32" />
+    <Property Name="SecId" Type="Int32" />
+    <Property Name="krdon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="dstnc" Type="Decimal" Precision="8" Scale="2" />
+    <Property Name="srf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="blnc" Type="Double" />
+    <Property Name="phon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CreatedBy" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateOfCreate" Type="DateTime" Precision="3" />
+    <Property Name="nots" Type="String" MaxLength="300" FixedLength="false" Unicode="true" />
   </EntityType>
   <EntityType Name="Esaldeleted">
     <Key>
@@ -391,6 +125,100 @@
     <Property Name="MgrKznaUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="GMgrUser" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
   </EntityType>
+  <EntityType Name="eshtrakat">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="esh_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nam" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="sarf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="distnace" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="quan" Type="Int32" />
+    <Property Name="mnfz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+  </EntityType>
+  <EntityType Name="komy">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="kid" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="Int32" />
+    <Property Name="sarf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="distnace" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="quan" Type="Int32" />
+    <Property Name="mnfz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="Time" Precision="7" />
+  </EntityType>
+  <EntityType Name="komyFrequent">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="kid" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="stat" Type="Int32" />
+    <Property Name="sarf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="distnace" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="quan" Type="Int32" />
+    <Property Name="mnfz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="Time" Precision="7" />
+  </EntityType>
+  <EntityType Name="korap">
+    <Key>
+      <PropertyRef Name="pid" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" />
+    <Property Name="nam" Type="String" MaxLength="50" FixedLength="true" Unicode="true" />
+    <Property Name="plac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="adrs" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="phon" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="phon2" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int32" />
+    <Property Name="ghrp" Type="String" MaxLength="30" FixedLength="false" Unicode="true" />
+    <Property Name="ghrpt" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="dat_hgz" Type="DateTime" Precision="3" />
+    <Property Name="tim_hgz" Type="DateTime" Precision="3" />
+    <Property Name="drivr" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="dat_tw" Type="DateTime" Precision="3" />
+    <Property Name="tim_tw" Type="DateTime" Precision="3" />
+    <Property Name="dat_endtw" Type="DateTime" Precision="3" />
+    <Property Name="tim_entw" Type="DateTime" Precision="3" />
+    <Property Name="flg" Type="Int32" />
+    <Property Name="kind" Type="Int32" />
+    <Property Name="num" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="nots" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="ghrpmnsrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ghrpmnsrfn" Type="Int32" />
+    <Property Name="port" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="review" Type="Int32" />
+    <Property Name="car_no" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="Time" Precision="7" />
+    <Property Name="pid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+  </EntityType>
   <EntityType Name="koraptmp">
     <Key>
       <PropertyRef Name="id" />
@@ -419,6 +247,12 @@
     <Property Name="ghrpmnsrfn" Type="Int32" />
     <Property Name="port" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="review" Type="Int32" />
+    <Property Name="car_no" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
+    <Property Name="TimeUpdate" Type="Time" Precision="7" />
+    <Property Name="pid" Type="Int32" />
   </EntityType>
   <EntityType Name="KznaKass">
     <Key>
@@ -453,10 +287,50 @@
     <Property Name="ordernum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="datconvert" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="bankname" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <NavigationProperty Name="Copons" Relationship="aghrpaModel.FK_Copons_KznaKass" FromRole="KznaKass" ToRole="Copons" />
-    <NavigationProperty Name="CoponsHistory" Relationship="aghrpaModel.FK_CoponsHistory_KznaKass" FromRole="KznaKass" ToRole="CoponsHistory" />
+    <NavigationProperty Name="Copons" Relationship="Aghreba_GharbModel.FK_Copons_KznaKass" FromRole="KznaKass" ToRole="Copon" />
+    <NavigationProperty Name="CoponsHistories" Relationship="Aghreba_GharbModel.FK_CoponsHistory_KznaKass" FromRole="KznaKass" ToRole="CoponsHistory" />
   </EntityType>
-  <EntityType Name="qaas">
+  <EntityType Name="kzy">
+    <Key>
+      <PropertyRef Name="id_pk" />
+    </Key>
+    <Property Name="id" Type="Int64" />
+    <Property Name="nam" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="num_tw" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="knd_tw" Type="Int32" />
+    <Property Name="watrk" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="watrg" Type="Int32" />
+    <Property Name="shpk" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="shpg" Type="Int32" />
+    <Property Name="drypak" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="drypag" Type="Int32" />
+    <Property Name="nklk" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="nklg" Type="Int32" />
+    <Property Name="frokk" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="frokg" Type="Int32" />
+    <Property Name="othrk" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="othrg" Type="Int32" />
+    <Property Name="sm" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="dat" Type="DateTime" Precision="0" />
+    <Property Name="prv" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="totalstring" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="qunt" Type="Int32" />
+    <Property Name="id_pk" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="sarf" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="address" Type="String" MaxLength="350" FixedLength="false" Unicode="true" />
+    <Property Name="phone" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
+  </EntityType>
+  <EntityType Name="MaxNumber">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CenterId" Type="Int32" Nullable="false" />
+    <Property Name="KorapMaxNumber" Type="Int64" />
+    <NavigationProperty Name="Center" Relationship="Self.FK_KorapMaxNumber_Centers" FromRole="MaxNumber" ToRole="Centers" />
+  </EntityType>
+  <EntityType Name="qaa">
     <Key>
       <PropertyRef Name="id" />
     </Key>
@@ -470,19 +344,22 @@
     <Property Name="srf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="blnc" Type="Double" />
     <Property Name="phon" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <NavigationProperty Name="Copons" Relationship="aghrpaModel.FK_Copons_qaas" FromRole="qaas" ToRole="Copons" />
-    <NavigationProperty Name="CoponsHistory" Relationship="aghrpaModel.FK_CoponsHistory_qaas" FromRole="qaas" ToRole="CoponsHistory" />
-    <NavigationProperty Name="QasCats" Relationship="aghrpaModel.FK_qaas_QasCats" FromRole="qaas" ToRole="QasCats" />
-    <NavigationProperty Name="QassOpp" Relationship="aghrpaModel.FK_QassOpp_qaas" FromRole="qaas" ToRole="QassOpp" />
+    <Property Name="CreatedBy" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateOfCreate" Type="DateTime" Precision="3" />
+    <Property Name="nots" Type="String" MaxLength="300" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="QasCat" Relationship="Self.FK_qaas_QasCats" FromRole="qaas" ToRole="QasCats" />
+    <NavigationProperty Name="QassOpps" Relationship="Self.FK_QassOpp_qaas" FromRole="qaas" ToRole="QassOpp" />
+    <NavigationProperty Name="Copons" Relationship="Aghreba_GharbModel.FK_Copons_qaas" FromRole="qaa" ToRole="Copon" />
+    <NavigationProperty Name="CoponsHistories" Relationship="Aghreba_GharbModel.FK_CoponsHistory_qaas" FromRole="qaa" ToRole="CoponsHistory" />
   </EntityType>
-  <EntityType Name="QasCats">
+  <EntityType Name="QasCat">
     <Key>
       <PropertyRef Name="CatId" />
     </Key>
     <Property Name="CatId" Type="Int32" Nullable="false" />
     <Property Name="Cat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <NavigationProperty Name="qaas" Relationship="aghrpaModel.FK_qaas_QasCats" FromRole="QasCats" ToRole="qaas" />
-    <NavigationProperty Name="Sections" Relationship="aghrpaModel.FK_Sections_QasCats" FromRole="QasCats" ToRole="Sections" />
+    <NavigationProperty Name="qaas" Relationship="Self.FK_qaas_QasCats" FromRole="QasCats" ToRole="qaas" />
+    <NavigationProperty Name="Sections" Relationship="Self.FK_Sections_QasCats" FromRole="QasCats" ToRole="Sections" />
   </EntityType>
   <EntityType Name="QassOpp">
     <Key>
@@ -511,13 +388,13 @@
     <Property Name="ordernum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="datconvert" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="bankname" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <NavigationProperty Name="Copons" Relationship="aghrpaModel.FK_Copons_QassOpp" FromRole="QassOpp" ToRole="Copons" />
-    <NavigationProperty Name="CoponsHistory" Relationship="aghrpaModel.FK_CoponsHistory_QassOpp" FromRole="QassOpp" ToRole="CoponsHistory" />
-    <NavigationProperty Name="qaas" Relationship="aghrpaModel.FK_QassOpp_qaas" FromRole="QassOpp" ToRole="qaas" />
-    <NavigationProperty Name="QassOppDtls" Relationship="aghrpaModel.FK_QassOppDtls_QassOpp" FromRole="QassOpp" ToRole="QassOppDtls" />
-    <NavigationProperty Name="QuntRsrvd" Relationship="aghrpaModel.FK_QuntRsrvd_QassOpp" FromRole="QassOpp" ToRole="QuntRsrvd" />
+    <NavigationProperty Name="qaa" Relationship="Self.FK_QassOpp_qaas" FromRole="QassOpp" ToRole="qaas" />
+    <NavigationProperty Name="QassOppDtls" Relationship="Self.FK_QassOppDtls_QassOpp" FromRole="QassOpp" ToRole="QassOppDtls" />
+    <NavigationProperty Name="QuntRsrvds" Relationship="Self.FK_QuntRsrvd_QassOpp" FromRole="QassOpp" ToRole="QuntRsrvd" />
+    <NavigationProperty Name="Copons" Relationship="Aghreba_GharbModel.FK_Copons_QassOpp" FromRole="QassOpp" ToRole="Copon" />
+    <NavigationProperty Name="CoponsHistories" Relationship="Aghreba_GharbModel.FK_CoponsHistory_QassOpp" FromRole="QassOpp" ToRole="CoponsHistory" />
   </EntityType>
-  <EntityType Name="QassOppDtls">
+  <EntityType Name="QassOppDtl">
     <Key>
       <PropertyRef Name="id" />
     </Key>
@@ -525,7 +402,7 @@
     <Property Name="IdOp" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
     <Property Name="CarLoad" Type="Int32" />
     <Property Name="num" Type="Int32" />
-    <NavigationProperty Name="QassOpp" Relationship="aghrpaModel.FK_QassOppDtls_QassOpp" FromRole="QassOppDtls" ToRole="QassOpp" />
+    <NavigationProperty Name="QassOpp" Relationship="Self.FK_QassOppDtls_QassOpp" FromRole="QassOppDtls" ToRole="QassOpp" />
   </EntityType>
   <EntityType Name="QuntRsrvd">
     <Key>
@@ -533,21 +410,42 @@
     </Key>
     <Property Name="idnt" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
     <Property Name="id" Type="Int32" Nullable="false" />
-    <Property Name="dat" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="dat" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
     <Property Name="qunt" Type="Int32" Nullable="false" />
     <Property Name="num" Type="Int32" Nullable="false" />
     <Property Name="IdOp" Type="Int32" />
     <Property Name="done" Type="Boolean" />
-    <NavigationProperty Name="QassOpp" Relationship="aghrpaModel.FK_QuntRsrvd_QassOpp" FromRole="QuntRsrvd" ToRole="QassOpp" />
+    <NavigationProperty Name="QassOpp" Relationship="Self.FK_QuntRsrvd_QassOpp" FromRole="QuntRsrvd" ToRole="QassOpp" />
   </EntityType>
-  <EntityType Name="Sections">
+  <EntityType Name="read_data">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="mnfaz_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="date" Type="DateTime" Precision="0" />
+    <Property Name="start" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="read_end" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="int_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Section">
     <Key>
       <PropertyRef Name="SecId" />
     </Key>
     <Property Name="SecId" Type="Int32" Nullable="false" />
     <Property Name="SecName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="CatId" Type="Int32" />
-    <NavigationProperty Name="QasCats" Relationship="aghrpaModel.FK_Sections_QasCats" FromRole="Sections" ToRole="QasCats" />
+    <NavigationProperty Name="QasCat" Relationship="Self.FK_Sections_QasCats" FromRole="Sections" ToRole="QasCats" />
+  </EntityType>
+  <EntityType Name="sysdiagram">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
   </EntityType>
   <EntityType Name="TableMaxId">
     <Key>
@@ -561,18 +459,18 @@
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" />
-    <Property Name="water" Type="Decimal" Precision="9" Scale="3" />
+    <Property Name="water" Type="Decimal" Precision="8" Scale="3" />
     <Property Name="WsfWater" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="tnzemy" Type="Decimal" Precision="8" Scale="2" />
     <Property Name="WsfTnzemy" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="srf" Type="Decimal" Precision="9" Scale="3" />
+    <Property Name="srf" Type="Decimal" Precision="8" Scale="3" />
     <Property Name="WsfSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nkl" Type="Decimal" Precision="9" Scale="3" />
+    <Property Name="nkl" Type="Decimal" Precision="8" Scale="3" />
     <Property Name="WsfNkl" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="MsarifEdaria" Type="Decimal" Precision="9" Scale="4" />
+    <Property Name="MsarifEdaria" Type="Decimal" Precision="8" Scale="4" />
     <Property Name="WsfMEdaria" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="tax" Type="Decimal" Precision="9" Scale="3" />
-    <Property Name="frok" Type="Decimal" Precision="9" Scale="4" />
+    <Property Name="tax" Type="Decimal" Precision="8" Scale="3" />
+    <Property Name="frok" Type="Decimal" Precision="8" Scale="4" />
     <Property Name="WsfFrok" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
   </EntityType>
   <EntityType Name="carlod">
@@ -689,8 +587,9 @@
       <PropertyRef Name="id" />
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="dep" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
-    <Property Name="name" Type="String" MaxLength="50" FixedLength="true" Unicode="true" />
+    <Property Name="dep" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CenterId" Type="Int32" />
   </EntityType>
   <EntityType Name="kor">
     <Key>
@@ -698,35 +597,6 @@
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
     <Property Name="korn" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-  </EntityType>
-  <EntityType Name="korap">
-    <Key>
-      <PropertyRef Name="id" />
-    </Key>
-    <Property Name="id" Type="Int32" Nullable="false" />
-    <Property Name="nam" Type="String" MaxLength="50" FixedLength="true" Unicode="true" />
-    <Property Name="plac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="adrs" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
-    <Property Name="phon" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
-    <Property Name="phon2" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
-    <Property Name="qunt" Type="Int32" />
-    <Property Name="ghrp" Type="String" MaxLength="30" FixedLength="false" Unicode="true" />
-    <Property Name="ghrpt" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="dat_hgz" Type="DateTime" Precision="3" />
-    <Property Name="tim_hgz" Type="DateTime" Precision="3" />
-    <Property Name="drivr" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="dat_tw" Type="DateTime" Precision="3" />
-    <Property Name="tim_tw" Type="DateTime" Precision="3" />
-    <Property Name="dat_endtw" Type="DateTime" Precision="3" />
-    <Property Name="tim_entw" Type="DateTime" Precision="3" />
-    <Property Name="flg" Type="Int32" />
-    <Property Name="kind" Type="Int32" />
-    <Property Name="num" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nots" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
-    <Property Name="ghrpmnsrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="ghrpmnsrfn" Type="Int32" />
-    <Property Name="port" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="review" Type="Int32" />
   </EntityType>
   <EntityType Name="login">
     <Key>
@@ -736,9 +606,9 @@
       <PropertyRef Name="pass" />
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="dep" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="u_name" Type="String" Nullable="false" MaxLength="30" FixedLength="false" Unicode="true" />
-    <Property Name="pass" Type="String" Nullable="false" MaxLength="30" FixedLength="false" Unicode="true" />
+    <Property Name="dep" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="u_name" Type="String" MaxLength="30" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="pass" Type="String" MaxLength="30" FixedLength="false" Unicode="true" Nullable="false" />
     <Property Name="prev" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
     <Property Name="name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="CenterId" Type="Int32" />
@@ -749,15 +619,15 @@
       <PropertyRef Name="plc" />
     </Key>
     <Property Name="id" Type="Int32" Nullable="false" />
-    <Property Name="plc" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="plc" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
   </EntityType>
   <EntityType Name="prv">
     <Key>
       <PropertyRef Name="idprv" />
       <PropertyRef Name="depprv" />
     </Key>
-    <Property Name="idprv" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="depprv" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="idprv" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="depprv" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
     <Property Name="idkor" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
   </EntityType>
   <EntityType Name="show_gt">
@@ -786,7 +656,174 @@
     <Property Name="othrk" Type="Decimal" Precision="2" Scale="2" />
     <Property Name="othrg" Type="Int32" />
     <Property Name="sm" Type="Decimal" Precision="9" Scale="2" />
+    <Property Name="sarf" Type="Boolean" />
+    <Property Name="sarf_val" Type="Decimal" Precision="18" Scale="2" />
   </EntityType>
+  <Association Name="FK_KorapMaxNumber_Centers">
+    <End Role="Centers" Type="Self.Center" Multiplicity="1" />
+    <End Role="MaxNumber" Type="Self.MaxNumber" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Centers">
+        <PropertyRef Name="CenterId" />
+      </Principal>
+      <Dependent Role="MaxNumber">
+        <PropertyRef Name="CenterId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_qaas_QasCats">
+    <End Role="QasCats" Type="Self.QasCat" Multiplicity="0..1" />
+    <End Role="qaas" Type="Self.qaa" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QasCats">
+        <PropertyRef Name="CatId" />
+      </Principal>
+      <Dependent Role="qaas">
+        <PropertyRef Name="CatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_QassOpp_qaas">
+    <End Role="qaas" Type="Self.qaa" Multiplicity="0..1" />
+    <End Role="QassOpp" Type="Self.QassOpp" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="qaas">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="QassOpp">
+        <PropertyRef Name="id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sections_QasCats">
+    <End Role="QasCats" Type="Self.QasCat" Multiplicity="0..1" />
+    <End Role="Sections" Type="Self.Section" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QasCats">
+        <PropertyRef Name="CatId" />
+      </Principal>
+      <Dependent Role="Sections">
+        <PropertyRef Name="CatId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_QassOppDtls_QassOpp">
+    <End Role="QassOpp" Type="Self.QassOpp" Multiplicity="1" />
+    <End Role="QassOppDtls" Type="Self.QassOppDtl" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QassOpp">
+        <PropertyRef Name="IdOp" />
+      </Principal>
+      <Dependent Role="QassOppDtls">
+        <PropertyRef Name="IdOp" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_QuntRsrvd_QassOpp">
+    <End Role="QassOpp" Type="Self.QassOpp" Multiplicity="0..1" />
+    <End Role="QuntRsrvd" Type="Self.QuntRsrvd" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QassOpp">
+        <PropertyRef Name="IdOp" />
+      </Principal>
+      <Dependent Role="QuntRsrvd">
+        <PropertyRef Name="IdOp" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="aghrpaEntities2" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="cart_hist" EntityType="Self.cart_hist" />
+    <EntitySet Name="carts2" EntityType="Self.carts2" />
+    <EntitySet Name="CartsUpdateds" EntityType="Self.CartsUpdated" />
+    <EntitySet Name="Centers" EntityType="Self.Center" />
+    <EntitySet Name="drivrs" EntityType="Self.drivr" />
+    <EntitySet Name="EditIngInqaas" EntityType="Self.EditIngInqaa" />
+    <EntitySet Name="Esaldeleteds" EntityType="Self.Esaldeleted" />
+    <EntitySet Name="eshtrakats" EntityType="Self.eshtrakat" />
+    <EntitySet Name="komies" EntityType="Self.komy" />
+    <EntitySet Name="komyFrequents" EntityType="Self.komyFrequent" />
+    <EntitySet Name="koraps" EntityType="Self.korap" />
+    <EntitySet Name="koraptmps" EntityType="Self.koraptmp" />
+    <EntitySet Name="KznaKasses" EntityType="Self.KznaKass" />
+    <EntitySet Name="kzies" EntityType="Self.kzy" />
+    <EntitySet Name="MaxNumbers" EntityType="Self.MaxNumber" />
+    <EntitySet Name="qaas" EntityType="Self.qaa" />
+    <EntitySet Name="QasCats" EntityType="Self.QasCat" />
+    <EntitySet Name="QassOpps" EntityType="Self.QassOpp" />
+    <EntitySet Name="QassOppDtls" EntityType="Self.QassOppDtl" />
+    <EntitySet Name="QuntRsrvds" EntityType="Self.QuntRsrvd" />
+    <EntitySet Name="read_data" EntityType="Self.read_data" />
+    <EntitySet Name="Sections" EntityType="Self.Section" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagram" />
+    <EntitySet Name="TableMaxIds" EntityType="Self.TableMaxId" />
+    <EntitySet Name="TarifaKasses" EntityType="Self.TarifaKass" />
+    <EntitySet Name="carlods" EntityType="Self.carlod" />
+    <EntitySet Name="collects" EntityType="Self.collect" />
+    <EntitySet Name="emps" EntityType="Self.emp" />
+    <EntitySet Name="kors" EntityType="Self.kor" />
+    <EntitySet Name="logins" EntityType="Self.login" />
+    <EntitySet Name="placs" EntityType="Self.plac" />
+    <EntitySet Name="prvs" EntityType="Self.prv" />
+    <EntitySet Name="show_gt" EntityType="Self.show_gt" />
+    <EntitySet Name="tarifas" EntityType="Self.tarifa" />
+    <AssociationSet Name="FK_KorapMaxNumber_Centers" Association="Self.FK_KorapMaxNumber_Centers">
+      <End Role="Centers" EntitySet="Centers" />
+      <End Role="MaxNumber" EntitySet="MaxNumbers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_qaas_QasCats" Association="Self.FK_qaas_QasCats">
+      <End Role="QasCats" EntitySet="QasCats" />
+      <End Role="qaas" EntitySet="qaas" />
+    </AssociationSet>
+    <AssociationSet Name="FK_QassOpp_qaas" Association="Self.FK_QassOpp_qaas">
+      <End Role="qaas" EntitySet="qaas" />
+      <End Role="QassOpp" EntitySet="QassOpps" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sections_QasCats" Association="Self.FK_Sections_QasCats">
+      <End Role="QasCats" EntitySet="QasCats" />
+      <End Role="Sections" EntitySet="Sections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_QassOppDtls_QassOpp" Association="Self.FK_QassOppDtls_QassOpp">
+      <End Role="QassOpp" EntitySet="QassOpps" />
+      <End Role="QassOppDtls" EntitySet="QassOppDtls" />
+    </AssociationSet>
+    <AssociationSet Name="FK_QuntRsrvd_QassOpp" Association="Self.FK_QuntRsrvd_QassOpp">
+      <End Role="QassOpp" EntitySet="QassOpps" />
+      <End Role="QuntRsrvd" EntitySet="QuntRsrvds" />
+    </AssociationSet>
+    <EntitySet Name="CoponsHistoryViews" EntityType="Aghreba_GharbModel.CoponsHistoryView" />
+    <EntitySet Name="CoponsUCopHistories" EntityType="Aghreba_GharbModel.CoponsUCopHistory" />
+    <EntitySet Name="CoponsViews" EntityType="Aghreba_GharbModel.CoponsView" />
+    <EntitySet Name="CopUnCopHstries" EntityType="Aghreba_GharbModel.CopUnCopHstry" />
+    <EntitySet Name="KznaInYears" EntityType="Aghreba_GharbModel.KznaInYear" />
+    <EntitySet Name="KznaKasViews" EntityType="Aghreba_GharbModel.KznaKasView" />
+    <EntitySet Name="QassViews" EntityType="Aghreba_GharbModel.QassView" />
+    <EntitySet Name="Copones" EntityType="Aghreba_GharbModel.Copones" />
+    <AssociationSet Name="FK_Copons_KznaKass" Association="Aghreba_GharbModel.FK_Copons_KznaKass">
+      <End Role="KznaKass" EntitySet="KznaKasses" />
+      <End Role="Copon" EntitySet="Copones" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Copons_qaas" Association="Aghreba_GharbModel.FK_Copons_qaas">
+      <End Role="qaa" EntitySet="qaas" />
+      <End Role="Copon" EntitySet="Copones" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Copons_QassOpp" Association="Aghreba_GharbModel.FK_Copons_QassOpp">
+      <End Role="QassOpp" EntitySet="QassOpps" />
+      <End Role="Copon" EntitySet="Copones" />
+    </AssociationSet>
+    <EntitySet Name="CoponsHistories" EntityType="Aghreba_GharbModel.CoponsHistory" />
+    <AssociationSet Name="FK_CoponsHistory_KznaKass" Association="Aghreba_GharbModel.FK_CoponsHistory_KznaKass">
+      <End Role="KznaKass" EntitySet="KznaKasses" />
+      <End Role="CoponsHistory" EntitySet="CoponsHistories" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CoponsHistory_qaas" Association="Aghreba_GharbModel.FK_CoponsHistory_qaas">
+      <End Role="qaa" EntitySet="qaas" />
+      <End Role="CoponsHistory" EntitySet="CoponsHistories" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CoponsHistory_QassOpp" Association="Aghreba_GharbModel.FK_CoponsHistory_QassOpp">
+      <End Role="QassOpp" EntitySet="QassOpps" />
+      <End Role="CoponsHistory" EntitySet="CoponsHistories" />
+    </AssociationSet>
+  </EntityContainer>
   <EntityType Name="CoponsHistoryView">
     <Key>
       <PropertyRef Name="IdCopon" />
@@ -813,33 +850,22 @@
     <Property Name="IdCounter" Type="Int32" Nullable="false" />
     <Property Name="NklKind" Type="Int32" />
     <Property Name="tim_srf" Type="Time" Precision="7" />
-    <Property Name="review" Type="Int32" />
+    <Property Name="review" Type="Boolean" />
   </EntityType>
   <EntityType Name="CoponsUCopHistory">
     <Key>
-      <PropertyRef Name="IdCounter" />
       <PropertyRef Name="IdCopon" />
     </Key>
-    <Property Name="IdCounter" Type="Int32" Nullable="false" />
     <Property Name="IdKzna" Type="Int32" />
     <Property Name="IdOp" Type="Int32" />
     <Property Name="IdCopon" Type="Int32" Nullable="false" />
     <Property Name="id" Type="Int32" />
     <Property Name="CatId" Type="Int32" />
     <Property Name="SecId" Type="Int32" />
-    <Property Name="prvblnc" Type="Int32" />
     <Property Name="qunt" Type="Int32" />
-    <Property Name="crntblnc" Type="Int32" />
     <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="DateHgz" Type="DateTime" Precision="0" />
     <Property Name="srf" Type="Boolean" />
     <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="DateSrf" Type="DateTime" Precision="0" />
-    <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="NklKind" Type="Int32" />
-    <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="tim_srf" Type="Time" Precision="7" />
-    <Property Name="review" Type="Int32" />
   </EntityType>
   <EntityType Name="CoponsView">
     <Key>
@@ -867,6 +893,7 @@
     <Property Name="NklKind" Type="Int32" />
     <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="DateHgz" Type="DateTime" Precision="0" />
+    <Property Name="Sanitation" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
   </EntityType>
   <EntityType Name="CopUnCopHstry">
     <Key>
@@ -891,8 +918,14 @@
     <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="NklKind" Type="Int32" />
     <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="tim_srf" Type="Time" Precision="7" />
-    <Property Name="review" Type="Int32" />
+  </EntityType>
+  <EntityType Name="KznaInYear">
+    <Key>
+      <PropertyRef Name="الشهر" />
+    </Key>
+    <Property Name="عدد_الايصالات" Type="Int32" />
+    <Property Name="مجموع_الاطنان" Type="Int32" />
+    <Property Name="الشهر" Type="String" Nullable="false" MaxLength="25" FixedLength="false" Unicode="false" />
   </EntityType>
   <EntityType Name="KznaKasView">
     <Key>
@@ -947,45 +980,101 @@
     <Property Name="srf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
     <Property Name="blnc" Type="Double" />
   </EntityType>
+  <EntityType Name="Copones">
+    <Key>
+      <PropertyRef Name="IdCopon" />
+    </Key>
+    <Property Name="IdCounter" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="IdKzna" Type="Int32" />
+    <Property Name="IdOp" Type="Int32" />
+    <Property Name="IdCopon" Type="Int32" Nullable="false" />
+    <Property Name="id" Type="Int32" />
+    <Property Name="CatId" Type="Int32" />
+    <Property Name="SecId" Type="Int32" />
+    <Property Name="prvblnc" Type="Int32" />
+    <Property Name="qunt" Type="Int32" />
+    <Property Name="crntblnc" Type="Int32" />
+    <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateHgz" Type="DateTime" Precision="0" />
+    <Property Name="srf" Type="Boolean" />
+    <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateSrf" Type="DateTime" Precision="0" />
+    <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="NklKind" Type="Int32" />
+    <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="tim_srf" Type="Time" Precision="7" />
+    <Property Name="review" Type="Int32" />
+    <NavigationProperty Name="KznaKass" Relationship="Aghreba_GharbModel.FK_Copons_KznaKass" FromRole="Copon" ToRole="KznaKass" />
+    <NavigationProperty Name="qaa" Relationship="Aghreba_GharbModel.FK_Copons_qaas" FromRole="Copon" ToRole="qaa" />
+    <NavigationProperty Name="QassOpp" Relationship="Aghreba_GharbModel.FK_Copons_QassOpp" FromRole="Copon" ToRole="QassOpp" />
+  </EntityType>
   <Association Name="FK_Copons_KznaKass">
-    <End Type="aghrpaModel.KznaKass" Role="KznaKass" Multiplicity="0..1" />
-    <End Type="aghrpaModel.Copons" Role="Copons" Multiplicity="*" />
+    <End Type="Aghreba_GharbModel.KznaKass" Role="KznaKass" Multiplicity="0..1" />
+    <End Type="Aghreba_GharbModel.Copones" Role="Copon" Multiplicity="*" />
     <ReferentialConstraint>
       <Principal Role="KznaKass">
         <PropertyRef Name="IdKzna" />
       </Principal>
-      <Dependent Role="Copons">
+      <Dependent Role="Copon">
         <PropertyRef Name="IdKzna" />
       </Dependent>
     </ReferentialConstraint>
   </Association>
   <Association Name="FK_Copons_qaas">
-    <End Type="aghrpaModel.qaas" Role="qaas" Multiplicity="0..1" />
-    <End Type="aghrpaModel.Copons" Role="Copons" Multiplicity="*" />
+    <End Type="Aghreba_GharbModel.qaa" Role="qaa" Multiplicity="0..1" />
+    <End Type="Aghreba_GharbModel.Copones" Role="Copon" Multiplicity="*" />
     <ReferentialConstraint>
-      <Principal Role="qaas">
+      <Principal Role="qaa">
         <PropertyRef Name="id" />
       </Principal>
-      <Dependent Role="Copons">
+      <Dependent Role="Copon">
         <PropertyRef Name="id" />
       </Dependent>
     </ReferentialConstraint>
   </Association>
   <Association Name="FK_Copons_QassOpp">
-    <End Type="aghrpaModel.QassOpp" Role="QassOpp" Multiplicity="0..1" />
-    <End Type="aghrpaModel.Copons" Role="Copons" Multiplicity="*" />
+    <End Type="Aghreba_GharbModel.QassOpp" Role="QassOpp" Multiplicity="0..1" />
+    <End Type="Aghreba_GharbModel.Copones" Role="Copon" Multiplicity="*" />
     <ReferentialConstraint>
       <Principal Role="QassOpp">
         <PropertyRef Name="IdOp" />
       </Principal>
-      <Dependent Role="Copons">
+      <Dependent Role="Copon">
         <PropertyRef Name="IdOp" />
       </Dependent>
     </ReferentialConstraint>
   </Association>
+  <EntityType Name="CoponsHistory">
+    <Key>
+      <PropertyRef Name="IdCopon" />
+    </Key>
+    <Property Name="IdCounter" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="IdKzna" Type="Int32" />
+    <Property Name="IdOp" Type="Int32" />
+    <Property Name="IdCopon" Type="Int32" Nullable="false" />
+    <Property Name="id" Type="Int32" />
+    <Property Name="CatId" Type="Int32" />
+    <Property Name="SecId" Type="Int32" />
+    <Property Name="prvblnc" Type="Int32" />
+    <Property Name="qunt" Type="Int32" />
+    <Property Name="crntblnc" Type="Int32" />
+    <Property Name="DatHgz" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateHgz" Type="DateTime" Precision="0" />
+    <Property Name="srf" Type="Boolean" />
+    <Property Name="DatSrf" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="DateSrf" Type="DateTime" Precision="0" />
+    <Property Name="Mnfth" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="NklKind" Type="Int32" />
+    <Property Name="CarNum" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="tim_srf" Type="Time" Precision="7" />
+    <Property Name="review" Type="Int32" />
+    <NavigationProperty Name="KznaKass" Relationship="Aghreba_GharbModel.FK_CoponsHistory_KznaKass" FromRole="CoponsHistory" ToRole="KznaKass" />
+    <NavigationProperty Name="qaa" Relationship="Aghreba_GharbModel.FK_CoponsHistory_qaas" FromRole="CoponsHistory" ToRole="qaa" />
+    <NavigationProperty Name="QassOpp" Relationship="Aghreba_GharbModel.FK_CoponsHistory_QassOpp" FromRole="CoponsHistory" ToRole="QassOpp" />
+  </EntityType>
   <Association Name="FK_CoponsHistory_KznaKass">
-    <End Type="aghrpaModel.KznaKass" Role="KznaKass" Multiplicity="0..1" />
-    <End Type="aghrpaModel.CoponsHistory" Role="CoponsHistory" Multiplicity="*" />
+    <End Type="Aghreba_GharbModel.KznaKass" Role="KznaKass" Multiplicity="0..1" />
+    <End Type="Aghreba_GharbModel.CoponsHistory" Role="CoponsHistory" Multiplicity="*" />
     <ReferentialConstraint>
       <Principal Role="KznaKass">
         <PropertyRef Name="IdKzna" />
@@ -996,10 +1085,10 @@
     </ReferentialConstraint>
   </Association>
   <Association Name="FK_CoponsHistory_qaas">
-    <End Type="aghrpaModel.qaas" Role="qaas" Multiplicity="0..1" />
-    <End Type="aghrpaModel.CoponsHistory" Role="CoponsHistory" Multiplicity="*" />
+    <End Type="Aghreba_GharbModel.qaa" Role="qaa" Multiplicity="0..1" />
+    <End Type="Aghreba_GharbModel.CoponsHistory" Role="CoponsHistory" Multiplicity="*" />
     <ReferentialConstraint>
-      <Principal Role="qaas">
+      <Principal Role="qaa">
         <PropertyRef Name="id" />
       </Principal>
       <Dependent Role="CoponsHistory">
@@ -1008,8 +1097,8 @@
     </ReferentialConstraint>
   </Association>
   <Association Name="FK_CoponsHistory_QassOpp">
-    <End Type="aghrpaModel.QassOpp" Role="QassOpp" Multiplicity="0..1" />
-    <End Type="aghrpaModel.CoponsHistory" Role="CoponsHistory" Multiplicity="*" />
+    <End Type="Aghreba_GharbModel.QassOpp" Role="QassOpp" Multiplicity="0..1" />
+    <End Type="Aghreba_GharbModel.CoponsHistory" Role="CoponsHistory" Multiplicity="*" />
     <ReferentialConstraint>
       <Principal Role="QassOpp">
         <PropertyRef Name="IdOp" />
@@ -1019,112 +1108,4 @@
       </Dependent>
     </ReferentialConstraint>
   </Association>
-  <Association Name="FK_qaas_QasCats">
-    <End Type="aghrpaModel.QasCats" Role="QasCats" Multiplicity="0..1" />
-    <End Type="aghrpaModel.qaas" Role="qaas" Multiplicity="*" />
-    <ReferentialConstraint>
-      <Principal Role="QasCats">
-        <PropertyRef Name="CatId" />
-      </Principal>
-      <Dependent Role="qaas">
-        <PropertyRef Name="CatId" />
-      </Dependent>
-    </ReferentialConstraint>
-  </Association>
-  <Association Name="FK_QassOpp_qaas">
-    <End Type="aghrpaModel.qaas" Role="qaas" Multiplicity="0..1" />
-    <End Type="aghrpaModel.QassOpp" Role="QassOpp" Multiplicity="*" />
-    <ReferentialConstraint>
-      <Principal Role="qaas">
-        <PropertyRef Name="id" />
-      </Principal>
-      <Dependent Role="QassOpp">
-        <PropertyRef Name="id" />
-      </Dependent>
-    </ReferentialConstraint>
-  </Association>
-  <Association Name="FK_Sections_QasCats">
-    <End Type="aghrpaModel.QasCats" Role="QasCats" Multiplicity="0..1" />
-    <End Type="aghrpaModel.Sections" Role="Sections" Multiplicity="*" />
-    <ReferentialConstraint>
-      <Principal Role="QasCats">
-        <PropertyRef Name="CatId" />
-      </Principal>
-      <Dependent Role="Sections">
-        <PropertyRef Name="CatId" />
-      </Dependent>
-    </ReferentialConstraint>
-  </Association>
-  <Association Name="FK_QassOppDtls_QassOpp">
-    <End Type="aghrpaModel.QassOpp" Role="QassOpp" Multiplicity="1" />
-    <End Type="aghrpaModel.QassOppDtls" Role="QassOppDtls" Multiplicity="*" />
-    <ReferentialConstraint>
-      <Principal Role="QassOpp">
-        <PropertyRef Name="IdOp" />
-      </Principal>
-      <Dependent Role="QassOppDtls">
-        <PropertyRef Name="IdOp" />
-      </Dependent>
-    </ReferentialConstraint>
-  </Association>
-  <Association Name="FK_QuntRsrvd_QassOpp">
-    <End Type="aghrpaModel.QassOpp" Role="QassOpp" Multiplicity="0..1" />
-    <End Type="aghrpaModel.QuntRsrvd" Role="QuntRsrvd" Multiplicity="*" />
-    <ReferentialConstraint>
-      <Principal Role="QassOpp">
-        <PropertyRef Name="IdOp" />
-      </Principal>
-      <Dependent Role="QuntRsrvd">
-        <PropertyRef Name="IdOp" />
-      </Dependent>
-    </ReferentialConstraint>
-  </Association>
-  <EntityType Name="carts2">
-    <Key>
-      <PropertyRef Name="newid" />
-    </Key>
-    <Property Name="newid" Type="Int32" Nullable="false" />
-    <Property Name="krt_id" Type="Int32" />
-    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
-    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="qunt" Type="Int16" />
-    <Property Name="num" Type="Int16" />
-    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="allow" Type="Boolean" />
-    <Property Name="user_nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="CenterId" Type="Int32" />
-  </EntityType>
-  <EntityType Name="CartsUpdated">
-    <Key>
-      <PropertyRef Name="Id" />
-      <PropertyRef Name="newid" />
-    </Key>
-    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
-    <Property Name="newid" Type="Int32" Nullable="false" />
-    <Property Name="krt_id" Type="Int32" />
-    <Property Name="nam" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="k_id" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="plac" Type="String" MaxLength="250" FixedLength="false" Unicode="true" />
-    <Property Name="adrs" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon1" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="phon2" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="qunt" Type="Int16" />
-    <Property Name="num" Type="Int16" />
-    <Property Name="dat_esh" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="n_esal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="nmc_elec" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="stat" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="allow" Type="Boolean" />
-    <Property Name="UserUpdate" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
-    <Property Name="CenterId" Type="Int32" />
-    <Property Name="DateUpdate" Type="DateTime" Precision="0" />
-    <Property Name="TimeUpdate" Type="DateTime" Precision="3" />
-  </EntityType>
 </Schema>

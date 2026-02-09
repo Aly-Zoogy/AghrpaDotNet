@@ -27,7 +27,7 @@ namespace AGHRPA
             rd.Load(Server.MapPath("kzyn.rpt"));
             string sq;
            
-                sq = "set language british SELECT  [IdKzna],[IdOp],[IdCopon],[id],[nam],[CatId],[Cat],[SecId],[SecName],[qunt],FORMAT(DatHgz, 'yyyy/MM/dd') as dathgzz,[srf],FORMAT(DatSrf, 'yyyy/MM/dd') as datsrff FROM [aghrpa].[dbo].[CoponsView] where CONVERT(Date,DatSrf,111) between '" + Request.QueryString["datfrom"].ToString() + "' and '" + Request.QueryString["datto"].ToString() + "' order by id";
+                sq = "set language british SELECT  [IdKzna],[IdOp],[IdCopon],[id],[nam],[CatId],[Cat],[SecId],[SecName],[qunt],FORMAT(DatHgz, 'yyyy/MM/dd') as dathgzz,[srf],FORMAT(DatSrf, 'yyyy/MM/dd') as datsrff FROM [CoponsView] where CONVERT(Date,DatSrf,111) between '" + Request.QueryString["datfrom"].ToString() + "' and '" + Request.QueryString["datto"].ToString() + "' order by id";
 
             SqlDataAdapter ad = new SqlDataAdapter(sq, cn);
             DataSet ds = new DataSet();

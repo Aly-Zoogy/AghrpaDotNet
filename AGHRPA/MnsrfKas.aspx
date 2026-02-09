@@ -65,7 +65,7 @@
                                                     </TotalSummary>
                                                 </dx:ASPxGridView>
                                                
-                                                <asp:SqlDataSource ID="SqlDataSource3" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" SelectCommand="SELECT [IdKzna], [IdOp], [IdCopon], [id], [nam], [CatId], [SecId], [SecName], [prvblnc], [qunt], [crntblnc], format([DateHgz],'dd/MM/yyyy') as DateHgz, [DatSrf], format([DateSrf],'dd/MM/yyyy') as DateSrf, [DatSrf], [Mnfth], [NklKind], [CarNum],right(CONVERT(varchar,tim_srf ,100),7) as tim_srf, [review] FROM [CoponsHistoryView] order by [IdCounter],[IdKzna]"></asp:SqlDataSource>
+                                                <asp:SqlDataSource ID="SqlDataSource3" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>"></asp:SqlDataSource>
        <dx:ASPxGridViewExporter ID="ASPxGridViewExporter1" runat="server" Landscape="True" ReportHeader="{\rtf1\fbidis\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil\fcharset178 Times New Roman;}{\f1\fnil\fcharset0 Times New Roman;}}
 \viewkind4\uc1\pard\ltrpar\qr\lang3073\f0\rtlch\fs20\'c7\'e1\'d4\'d1\'df\'c9 \'c7\'e1\'de\'c7\'c8\'d6\'c9 \'e1\'e3\'ed\'c7\'e5 \'c7\'e1\'d4\'d1\'c8 \'e6 \'c7\'e1\'d5\'d1\'dd \'c7\'e1\'d5\'cd\'ed\lang1033\f1\ltrch\par
 \lang3073\f0\rtlch\'d4\'d1\'df\'c9 \'e3\'ed\'c7\'e5 \'c7\'e1\'d4\'d1\'c8 \'e6 \'c7\'e1\'d5\'d1\'dd \'c7\'e1\'d5\'cd\'ed \'c8\'e3\'d8\'d1\'e6\'cd\par

@@ -9,7 +9,7 @@ namespace AGHRPA
 {
     public partial class MoragetMonsrf : System.Web.UI.Page
     {
-        aghrpaEntities1 db = new aghrpaEntities1();
+        aghrpaEntities2 db = new aghrpaEntities2();
         protected void Page_Load(object sender, EventArgs e)
         {
             this.Page.SetFocus(txtidop);
@@ -22,16 +22,16 @@ namespace AGHRPA
             // var q = db.QassOpp.Find(x);
             //        var q = db.CoponsView.FirstOrDefault(p=>p.parcode==x);
 
-            var qa = db.CoponsHistory.ToList();
+            var qa = db.CoponsHistoryViews.ToList();
             foreach (var q in qa)
             {
-                if (Convert.ToString(q.IdKzna) + Convert.ToString(q.IdCopon) == x && q.review == 0)
+                if (Convert.ToString(q.IdKzna) + Convert.ToString(q.IdCopon) == x && q.review == false)
 
                 //   txtid.Text =( p.IdKzna + p.IdCopon);
                 {
                     if (q != null)
                     {
-                        q.review = 1;
+                        q.review = true;
                         db.SaveChanges();
                         txtidop.Text = "";
                         Response.Write("<script>alert('تم المراجعة')</script>");

@@ -11,7 +11,7 @@ namespace AGHRPA
 {
     public partial class KznaKas : System.Web.UI.Page
     {
-        aghrpaEntities1 db = new aghrpaEntities1();
+        aghrpaEntities2 db = new aghrpaEntities2();
       protected  string lblkzyna2;
         protected string lblname2;
         protected string lbllod2;
@@ -60,19 +60,42 @@ namespace AGHRPA
         {
             ViewState["update"] = Session["update"];
         }
+        bool ChekIdOpIsExistInKznaKass()
+        {
+            int id = int.Parse(txtidop0.Text);
+            var p = db.KznaKasses.FirstOrDefault(x => x.IdOp == id);
+            return p != null ? true : false;
+
+        }
+        private string GetDateAfter12PM()
+        {
+            TimeSpan TimeCompaer = new TimeSpan(12, 59, 59);
+            string CurentDate;
+
+            if (DateTime.Now.TimeOfDay > TimeCompaer)
+            {  
+                CurentDate = DateTime.Now.AddDays(1).ToString("d/M/yyyy");
+            }
+            else
+            {
+                CurentDate = DateTime.Now.ToString("d/M/yyyy");  
+            }
+            return CurentDate;
+        }
         protected void btnrcv_Click(object sender, EventArgs e)
         {
+            if (ChekIdOpIsExistInKznaKass()) return;
             if (Session["update"].ToString() == ViewState["update"].ToString())
             {
                 if (txtidop.Text == txtidop0.Text)
                 {
                     //------------------------edit kzna in QassOpp---------------------
                     int idop = int.Parse(txtidop0.Text);
-                    var p = db.QassOpp.Find(idop);
+                    var p = db.QassOpps.Find(idop);
                     p.kzna = true;
                     db.SaveChanges();
                     //------------------------add in KznaKass--------------------------------
-                    var mxid = db.KznaKass.Max(x => x.IdKzna);
+                    var mxid = db.KznaKasses.Max(x => x.IdKzna);
                     int maxid = int.Parse(mxid.ToString()) + 1;
                    // if (p.qaas.SecId != 1)
              //       {
@@ -84,12 +107,13 @@ namespace AGHRPA
                         id = int.Parse(txtid.Text),
                         // dat = txtrdat.Text,
                             dat = DateTime.Now.ToString("d/M/yyyy"),
+                     //   dat = GetDateAfter12PM(),
                             tim = DateTime.Now.ToShortTimeString(),
                             UserName = Convert.ToString(Session["y"]),
                             SrfCase = txtrsrf.Text,
                             NkCase = txtnkl.Text,
-                            CatId=p.qaas.CatId,
-                            SecId=p.qaas.SecId,
+                            CatId= p.qaa.CatId,
+                            SecId=p.qaa.SecId,
                             Cat = txtrcat.Text,
                             MtrPrice = p.MtrPrice,
                             Qunt = decimal.Parse(txtblncrcvd.Text),
@@ -114,7 +138,7 @@ namespace AGHRPA
                         };
 
 
-                        db.KznaKass.Add(k);
+                        db.KznaKasses.Add(k);
                         db.SaveChanges();
 
                         lblkzyna2 = maxid.ToString();
@@ -162,12 +186,12 @@ namespace AGHRPA
                     }*/
                     //------------------------------add in Copons---------------------------------------------------------------------
                     int id = int.Parse(txtidop0.Text);
-                    var qr = db.QuntRsrvd.Where(s => s.IdOp == id && s.dat == txtrdat.Text).ToList();
+                    var qr = db.QuntRsrvds.Where(s => s.IdOp == id && s.dat == txtrdat.Text).ToList();
                     DataTable dt=new DataTable();
                     dt.Columns.AddRange(new DataColumn[] { new DataColumn("lblnum"), new DataColumn("lblname"), new DataColumn("lbllod"), new DataColumn("lblkzyna"), new DataColumn("lbldat"), new DataColumn("lbladrs"), new DataColumn("lblbarcode") });
                     if (qr != null)
                     {
-                        var mxcpon = db.TableMaxId.Find(1);
+                        var mxcpon = db.TableMaxIds.Find(1);
                                 // var mxcpon = db.Copons.Max(x => x.IdCopon);
                                 int maxcpon = int.Parse(mxcpon.IdKzna.ToString());
 
@@ -176,16 +200,18 @@ namespace AGHRPA
                             for (int n = 0; n < i.num; n++)
                             {
                                 maxcpon = maxcpon + 1;
-                                
-                                Copons cop = new Copons()
+
+                             
+
+                              Copones cop = new Copones()
                                 {
 
                                     IdKzna = maxid,
                                     IdOp = i.IdOp,
                                     IdCopon = maxcpon,
                                     id = i.id,
-                                    CatId=p.qaas.CatId,
-                                    SecId=p.qaas.SecId,
+                                    CatId=p.qaa.CatId,
+                                    SecId=p.qaa.SecId,
                                     qunt = i.qunt,
                                     DatHgz = txtrdat.Text,
                                     //  DateHgz=DateTime.Parse(txtrdat.Text),
@@ -194,7 +220,7 @@ namespace AGHRPA
                                     NklKind= int.Parse(txtnkl.Text)
 
                                 };
-                                db.Copons.Add(cop);
+                                db.Copones.Add(cop);
                                 db.SaveChanges();
                                 //lblnum.Text = maxcpon.ToString();
                                 //lblname.Text = txtrname.Text;
@@ -299,18 +325,18 @@ namespace AGHRPA
             int x = int.Parse(txtidop.Text);
             Boolean yn=false;
             // var q = db.QassOpp.Find(x);
-            var q = db.QassOpp.FirstOrDefault(d=>d.IdOp==x && d.kzna == yn);
+            var q = db.QassOpps.FirstOrDefault(d=>d.IdOp==x && d.kzna == yn);
             if (q != null)
             {
                 txtidop0.Text=
                 txtidop0.Text = q.IdOp.ToString();
-                txtid.Text = q.qaas.id.ToString();
-                txtrname.Text = q.qaas.nam;
-                txtradrs.Text = q.qaas.adrs;
-                txtrcat.Text = q.qaas.QasCats.Cat;
-                txtrsrf.Text = q.qaas.srf;
-                txtkrdon.Text = q.qaas.krdon;
-                txtdstnc.Text = q.qaas.dstnc.ToString();
+                txtid.Text = q.qaa.id.ToString();
+                txtrname.Text = q.qaa.nam;
+                txtradrs.Text = q.qaa.adrs;
+                txtrcat.Text = q.qaa.QasCat.Cat;
+                txtrsrf.Text = q.qaa.srf;
+                txtkrdon.Text = q.qaa.krdon;
+                txtdstnc.Text = q.qaa.dstnc.ToString();
                 txtnkl.Text = q.TransportType.ToString();
                 txtrdat.Text = q.dat;
                 txtblncrcvd.Text = q.QntRsrvd.ToString();

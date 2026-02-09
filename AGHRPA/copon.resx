@@ -126,7 +126,19 @@
   <metadata name="sqlDataSource2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 95</value>
   </metadata>
+  <data name="customSqlQuery1.Sql" xml:space="preserve">
+    <value>select "CoponsView"."IdKzna", "CoponsView"."IdCopon",
+       "CoponsView"."nam", "CoponsView"."SecName",
+       "CoponsView"."qunt", "CoponsView"."DatHgz",
+       
+(case when 
+"CoponsView"."NklKind" = '1' then 'شركة' else 'خاص' end ) as "NklKind"
+
+, "CoponsView"."adrs",
+       "CoponsView"."DateHgz", "CoponsView"."id", "CoponsView"."Sanitation"
+  from "dbo"."CoponsView" "CoponsView"</value>
+  </data>
   <data name="sqlDataSource2.ResultSchemaSerializable" xml:space="preserve">
-    <value>PERhdGFTZXQgTmFtZT0ic3FsRGF0YVNvdXJjZTIiPjxWaWV3IE5hbWU9IkNvcG9uc1ZpZXciPjxGaWVsZCBOYW1lPSJJZEt6bmEiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJJZENvcG9uIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0ibmFtIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlNlY05hbWUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0icXVudCIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkRhdEhneiIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJOa2xLaW5kIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iYWRycyIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJEYXRlSGd6IiBUeXBlPSJEYXRlVGltZSIgLz48RmllbGQgTmFtZT0iaWQiIFR5cGU9IkludDMyIiAvPjwvVmlldz48L0RhdGFTZXQ+</value>
+    <value>PERhdGFTZXQgTmFtZT0ic3FsRGF0YVNvdXJjZTIiPjxWaWV3IE5hbWU9IkNvcG9uc1ZpZXciPjxGaWVsZCBOYW1lPSJJZEt6bmEiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJJZENvcG9uIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0ibmFtIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlNlY05hbWUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0icXVudCIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkRhdEhneiIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJOa2xLaW5kIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9ImFkcnMiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iRGF0ZUhneiIgVHlwZT0iRGF0ZVRpbWUiIC8+PEZpZWxkIE5hbWU9ImlkIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iU2FuaXRhdGlvbiIgVHlwZT0iU3RyaW5nIiAvPjwvVmlldz48L0RhdGFTZXQ+</value>
   </data>
 </root>

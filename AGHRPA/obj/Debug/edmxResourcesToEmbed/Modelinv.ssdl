@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="invModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'inv.dbo.unit_mnth_view' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="unit_mnth_view">
+    <Key>
+      <PropertyRef Name="CENTER_CODE" />
+      <PropertyRef Name="DISTRICT_CODE" />
+      <PropertyRef Name="SECTION_CODE" />
+      <PropertyRef Name="BLOCK_CODE" />
+      <PropertyRef Name="BLOCK_M_CODE" />
+      <PropertyRef Name="BUILD_CODE" />
+      <PropertyRef Name="BUILD_M_CODE" />
+      <PropertyRef Name="UNIT_SERIAL" />
+      <PropertyRef Name="inv_serial" />
+      <PropertyRef Name="tableName" />
+    </Key>
+    <Property Name="CENTER_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="DISTRICT_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="SECTION_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="BLOCK_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="BLOCK_M_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="BUILD_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="BUILD_M_CODE" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="UNIT_SERIAL" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="inv_serial" Type="int" Nullable="false" />
+    <Property Name="old_read" Type="decimal" Precision="10" Scale="0" />
+    <Property Name="cur_read" Type="decimal" Precision="10" Scale="0" />
+    <Property Name="estehlak" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="estehlak_cost" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="sarf_value" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="counter_dim_mint" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="combuter_tax" Type="int" />
+    <Property Name="tot_tax" Type="decimal" Precision="10" Scale="3" />
+    <Property Name="v_cr_par" Type="int" />
+    <Property Name="kaser" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="cer_id" Type="int" />
+    <Property Name="tag_date" Type="datetime" />
+    <Property Name="tag_mnyr" Type="nvarchar" MaxLength="50" />
+    <Property Name="t_date" Type="datetime" />
+    <Property Name="payment_type_code" Type="int" />
+    <Property Name="type" Type="int" />
+    <Property Name="all_time" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="state_admin_deve" Type="decimal" Precision="10" Scale="3" />
+    <Property Name="taq" Type="decimal" Precision="10" Scale="3" />
+    <Property Name="esdarmall" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="bills" Type="int" />
+    <Property Name="CATEGORY_TYPE_CODE" Type="int" />
+    <Property Name="file_name" Type="nvarchar(max)" />
+    <Property Name="CATEGORY_M" Type="int" />
+    <Property Name="tableName" Type="varchar" MaxLength="38" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="invModelStoreContainer">
+    <EntitySet Name="unit_mnth_view" EntityType="Self.unit_mnth_view" store:Type="Views" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+[unit_mnth_view].[CENTER_CODE] AS [CENTER_CODE], 
+[unit_mnth_view].[DISTRICT_CODE] AS [DISTRICT_CODE], 
+[unit_mnth_view].[SECTION_CODE] AS [SECTION_CODE], 
+[unit_mnth_view].[BLOCK_CODE] AS [BLOCK_CODE], 
+[unit_mnth_view].[BLOCK_M_CODE] AS [BLOCK_M_CODE], 
+[unit_mnth_view].[BUILD_CODE] AS [BUILD_CODE], 
+[unit_mnth_view].[BUILD_M_CODE] AS [BUILD_M_CODE], 
+[unit_mnth_view].[UNIT_SERIAL] AS [UNIT_SERIAL], 
+[unit_mnth_view].[inv_serial] AS [inv_serial], 
+[unit_mnth_view].[old_read] AS [old_read], 
+[unit_mnth_view].[cur_read] AS [cur_read], 
+[unit_mnth_view].[estehlak] AS [estehlak], 
+[unit_mnth_view].[estehlak_cost] AS [estehlak_cost], 
+[unit_mnth_view].[sarf_value] AS [sarf_value], 
+[unit_mnth_view].[counter_dim_mint] AS [counter_dim_mint], 
+[unit_mnth_view].[combuter_tax] AS [combuter_tax], 
+[unit_mnth_view].[tot_tax] AS [tot_tax], 
+[unit_mnth_view].[v_cr_par] AS [v_cr_par], 
+[unit_mnth_view].[kaser] AS [kaser], 
+[unit_mnth_view].[cer_id] AS [cer_id], 
+[unit_mnth_view].[tag_date] AS [tag_date], 
+[unit_mnth_view].[tag_mnyr] AS [tag_mnyr], 
+[unit_mnth_view].[t_date] AS [t_date], 
+[unit_mnth_view].[payment_type_code] AS [payment_type_code], 
+[unit_mnth_view].[type] AS [type], 
+[unit_mnth_view].[all_time] AS [all_time], 
+[unit_mnth_view].[state_admin_deve] AS [state_admin_deve], 
+[unit_mnth_view].[taq] AS [taq], 
+[unit_mnth_view].[esdarmall] AS [esdarmall], 
+[unit_mnth_view].[bills] AS [bills], 
+[unit_mnth_view].[CATEGORY_TYPE_CODE] AS [CATEGORY_TYPE_CODE], 
+[unit_mnth_view].[file_name] AS [file_name], 
+[unit_mnth_view].[CATEGORY_M] AS [CATEGORY_M], 
+[unit_mnth_view].[tableName] AS [tableName]
+FROM [dbo].[unit_mnth_view] AS [unit_mnth_view]</DefiningQuery>
+    </EntitySet>
+  </EntityContainer>
+</Schema>

@@ -1,4 +1,4 @@
-﻿// T4 code generation is enabled for model 'E:\f partetion\work2\غراب\AGHRPA -entity the last 3-11-2021\AGHRPA\aghrpaModel.edmx'. 
+﻿// T4 code generation is enabled for model 'F:\Compny Applications 2023\Aghrpa\AGHRPA 8-5-2025\AGHRPA\aghrpamodel.edmx'. 
 // To enable legacy code generation, change the value of the 'Code Generation Strategy' designer
 // property to 'Legacy ObjectContext'. This property is available in the Properties Window when the model
 // is open in the designer.

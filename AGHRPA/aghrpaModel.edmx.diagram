@@ -1,53 +1,65 @@
 <?xml version="1.0" encoding="utf-8"?>
-<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
-  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="a43991a3dfa64413b572c8f336c5d3a1" Name="Diagram1">
-        <EntityTypeShape EntityType="aghrpaModel.Copons" Width="1.5" PointX="10.5" PointY="15.375" />
-        <EntityTypeShape EntityType="aghrpaModel.CoponsHistory" Width="1.5" PointX="7.5" PointY="14.375" />
-        <EntityTypeShape EntityType="aghrpaModel.drivr" Width="1.5" PointX="0.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.Esaldeleted" Width="1.5" PointX="2.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.koraptmp" Width="1.5" PointX="4.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.KznaKass" Width="1.5" PointX="5.25" PointY="12.625" />
-        <EntityTypeShape EntityType="aghrpaModel.qaas" Width="1.5" PointX="3" PointY="9.375" />
-        <EntityTypeShape EntityType="aghrpaModel.QasCats" Width="1.5" PointX="0.75" PointY="11.625" />
-        <EntityTypeShape EntityType="aghrpaModel.QassOpp" Width="1.5" PointX="5.25" PointY="20.5" />
-        <EntityTypeShape EntityType="aghrpaModel.QassOppDtls" Width="1.5" PointX="7.5" PointY="21" />
-        <EntityTypeShape EntityType="aghrpaModel.QuntRsrvd" Width="1.5" PointX="7.5" PointY="23.75" />
-        <EntityTypeShape EntityType="aghrpaModel.Sections" Width="1.5" PointX="3" PointY="15.25" />
-        <EntityTypeShape EntityType="aghrpaModel.TableMaxId" Width="1.5" PointX="6.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.TarifaKass" Width="1.5" PointX="6.75" PointY="3.75" />
-        <EntityTypeShape EntityType="aghrpaModel.carlod" Width="1.5" PointX="8.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.collect" Width="1.5" PointX="12.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.emp" Width="1.5" PointX="5.75" PointY="8.75" />
-        <EntityTypeShape EntityType="aghrpaModel.kor" Width="1.5" PointX="7.75" PointY="9.75" />
-        <EntityTypeShape EntityType="aghrpaModel.korap" Width="1.5" PointX="14.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.login" Width="1.5" PointX="9.75" PointY="9.75" />
-        <EntityTypeShape EntityType="aghrpaModel.plac" Width="1.5" PointX="14.75" PointY="7.75" />
-        <EntityTypeShape EntityType="aghrpaModel.prv" Width="1.5" PointX="14.75" PointY="10.75" />
-        <EntityTypeShape EntityType="aghrpaModel.show_gt" Width="1.5" PointX="14.75" PointY="13.75" />
-        <EntityTypeShape EntityType="aghrpaModel.tarifa" Width="1.5" PointX="16.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.CoponsHistoryView" Width="1.5" PointX="16.75" PointY="5.75" />
-        <EntityTypeShape EntityType="aghrpaModel.CoponsUCopHistory" Width="1.5" PointX="16.75" PointY="11.75" />
-        <EntityTypeShape EntityType="aghrpaModel.CoponsView" Width="1.5" PointX="14.75" PointY="17.75" />
-        <EntityTypeShape EntityType="aghrpaModel.CopUnCopHstry" Width="1.5" PointX="16.75" PointY="17.75" />
-        <EntityTypeShape EntityType="aghrpaModel.KznaKasView" Width="1.5" PointX="18.75" PointY="0.75" />
-        <EntityTypeShape EntityType="aghrpaModel.QassView" Width="1.5" PointX="0.75" PointY="18.75" />
-        <AssociationConnector Association="aghrpaModel.FK_Copons_KznaKass" />
-        <AssociationConnector Association="aghrpaModel.FK_Copons_qaas" />
-        <AssociationConnector Association="aghrpaModel.FK_Copons_QassOpp" />
-        <AssociationConnector Association="aghrpaModel.FK_CoponsHistory_KznaKass" />
-        <AssociationConnector Association="aghrpaModel.FK_CoponsHistory_qaas" />
-        <AssociationConnector Association="aghrpaModel.FK_CoponsHistory_QassOpp" />
-        <AssociationConnector Association="aghrpaModel.FK_qaas_QasCats" />
-        <AssociationConnector Association="aghrpaModel.FK_QassOpp_qaas" />
-        <AssociationConnector Association="aghrpaModel.FK_Sections_QasCats" />
-        <AssociationConnector Association="aghrpaModel.FK_QassOppDtls_QassOpp" />
-        <AssociationConnector Association="aghrpaModel.FK_QuntRsrvd_QassOpp" />
-        <EntityTypeShape EntityType="aghrpaModel.carts2" Width="1.5" PointX="19.375" PointY="8.75" />
-        <EntityTypeShape EntityType="aghrpaModel.CartsUpdated" Width="1.5" PointX="9.375" PointY="3.75" />
+      <Diagram DiagramId="5dd79d37eda748c59609798578f33cac" Name="Diagram1" ZoomLevel="111">
+        <EntityTypeShape EntityType="Aghreba_GharbModel.cart_hist" Width="1.5" PointX="0.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.carts2" Width="1.5" PointX="5.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.CartsUpdated" Width="1.5" PointX="5.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.Center" Width="1.5" PointX="0.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.drivr" Width="1.5" PointX="2.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.EditIngInqaa" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.Esaldeleted" Width="1.5" PointX="7.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.eshtrakat" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.komy" Width="1.5" PointX="9.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.komyFrequent" Width="1.5" PointX="11.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.korap" Width="1.5" PointX="11.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.koraptmp" Width="1.5" PointX="13.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.KznaKass" Width="1.5" PointX="5.25" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.kzy" Width="1.5" PointX="13.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.MaxNumber" Width="1.5" PointX="3" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.qaa" Width="1.5" PointX="3" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.QasCat" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.QassOpp" Width="1.5" PointX="5.25" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.QassOppDtl" Width="1.5" PointX="7.5" PointY="21" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.QuntRsrvd" Width="1.5" PointX="7.5" PointY="23.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.read_data" Width="1.5" PointX="15.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.Section" Width="1.5" PointX="3" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.sysdiagram" Width="1.5" PointX="15.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.TableMaxId" Width="1.5" PointX="0.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.TarifaKass" Width="1.5" PointX="15.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.carlod" Width="1.5" PointX="2.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.collect" Width="1.5" PointX="15.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.emp" Width="1.5" PointX="12.75" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.kor" Width="1.5" PointX="17.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.login" Width="1.5" PointX="17.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.plac" Width="1.5" PointX="17.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.prv" Width="1.5" PointX="17.75" PointY="10.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.show_gt" Width="1.5" PointX="17.75" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.tarifa" Width="1.5" PointX="17.75" PointY="16.75" IsExpanded="true" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_KorapMaxNumber_Centers" ManuallyRouted="false" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_qaas_QasCats" ManuallyRouted="false" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_QassOpp_qaas" ManuallyRouted="false" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_Sections_QasCats" ManuallyRouted="false" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_QassOppDtls_QassOpp" ManuallyRouted="false" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_QuntRsrvd_QassOpp" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.CoponsHistoryView" Width="1.5" PointX="0.75" PointY="18.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.CoponsUCopHistory" Width="1.5" PointX="2.75" PointY="18.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.CoponsView" Width="1.5" PointX="20.75" PointY="0.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.CopUnCopHstry" Width="1.5" PointX="20.75" PointY="6.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.KznaInYear" Width="1.5" PointX="20.75" PointY="12.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.KznaKasView" Width="1.5" PointX="20.75" PointY="15.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.QassView" Width="1.5" PointX="10.75" PointY="21.75" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.Copones" Width="1.5" PointX="7.5" PointY="14.25" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_Copons_KznaKass" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_Copons_qaas" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_Copons_QassOpp" />
+        <EntityTypeShape EntityType="Aghreba_GharbModel.CoponsHistory" Width="1.5" PointX="10.5" PointY="15.25" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_CoponsHistory_KznaKass" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_CoponsHistory_qaas" />
+        <AssociationConnector Association="Aghreba_GharbModel.FK_CoponsHistory_QassOpp" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>

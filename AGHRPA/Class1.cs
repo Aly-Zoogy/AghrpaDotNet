@@ -14,8 +14,10 @@ namespace AGHRPA
     public class Class1
     {
        // public SqlConnection cn = new SqlConnection("Data Source=41.39.56.50;Initial Catalog=aghrpa32;Integrated Security=True");
-        public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=aghrpa;Persist Security Info=True;User ID=net;Password=NETwork2000");
-       
+ //    public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=Aghreba_Gharb;Persist Security Info=True;User ID=net;Password=NETwork2000");
+   //   public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=Aghreba_Shark;Persist Security Info=True;User ID=net;Password=NETwork2000");
+            public SqlConnection cn = new SqlConnection("Data Source=dc;Initial Catalog=aghrpa;Persist Security Info=True;User ID=net;Password=NETwork2000");
+
         public Class1()
         {
 
@@ -91,7 +93,7 @@ namespace AGHRPA
             cn.Close();
         }
 
-        public void Add_cart(int newid,int crt_id, string nam,string k_id, string plac, string adrs, string phon1, string phon2, int qunt,int num,string dat_esh, string n_esal,string nmc_elec,string stat,string user_nam,int CenyerId)
+        public void Add_cart(int newid,int crt_id, string nam,string k_id, string plac, string adrs, string phon1, string phon2, int qunt,int num,string dat_esh, string n_esal,string nmc_elec,string stat,string user_nam,int CenyerId,string file_no,int distn)
         {
           
             if (cn.State == ConnectionState.Closed)
@@ -117,6 +119,10 @@ namespace AGHRPA
             cmd.Parameters.AddWithValue("@stat",stat );
             cmd.Parameters.AddWithValue("@user_nam", user_nam);
             cmd.Parameters.AddWithValue("@CenterId", CenyerId);
+            cmd.Parameters.AddWithValue("@file_no", file_no);
+            cmd.Parameters.AddWithValue("@distn", distn);
+
+
             cmd.ExecuteNonQuery();
             cn.Close();
         }
@@ -151,7 +157,7 @@ namespace AGHRPA
             cmd.ExecuteNonQuery();
             cn.Close();
         }
-        public void Add_ksyma(int id, string nam, string num_tw, int knd_tw, Single watrk, int watrg, Single shpk, int shpg, Single drypak, int drypag, Single nklk, int nklg, Single frokk, int frokg, Single othrk, int othrg, decimal sm, DateTime dat, string prv,string totalstring,int qunt)
+        public void Add_ksyma(int id, string nam, string num_tw, int knd_tw, Single watrk, int watrg, Single shpk, int shpg, Single drypak, int drypag, decimal nklk, int nklg, Single frokk, int frokg, Single othrk, int othrg, decimal sm, DateTime dat, string prv,string totalstring,int qunt)
         {
 
             if (cn.State == ConnectionState.Closed)

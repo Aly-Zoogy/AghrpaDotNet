@@ -9,6 +9,8 @@ using System.Data.SqlClient;
 using System.Configuration;
 using CrystalDecisions.Shared;
 using CrystalDecisions.CrystalReports.Engine;
+using System.Windows.Forms;
+
 namespace AGHRPA
 {
     public partial class morghorap : PClass
@@ -63,7 +65,7 @@ namespace AGHRPA
             TextBox11.Text = "";
             TextBox8.Text = "";
             TextBox9.Text = "";
-            TextBox4.Text = "";
+     //       TextBox4.Text = "";
             TextBox10.Text = "";
             TextBox6.Text = "";
             DropDownList1.Text = "اختر سائق";
@@ -133,6 +135,7 @@ namespace AGHRPA
             }
             if (Page.IsPostBack == false)
             {
+               // TextBox4.Text = DateTime.Now.Date.ToString("dd/MM/yyyy");
                 SqlDataSource4.DataBind();
                 DropDownList2.DataBind();
 
@@ -207,12 +210,23 @@ namespace AGHRPA
                 {
                     if (TextBox5.Text != "")
                     {
-                        cmd.CommandText = "update koraptmp set flg=1,drivr=@driver,dat_tw=@dat_tw,tim_tw=@tim_tw,nots=@nots,ghrpmnsrf=@ghrpmnsrf,ghrpmnsrfn=@ghrpmnsrfn,port=@port  where id=" + TextBox5.Text + "";
+                        if (TextBox4.Text == "")
+                            TextBox4.Text= DateTime.Now.ToString("dd/MM/yyyy"); 
+                        cmd.CommandText = "update koraptmp set flg=1,drivr=@driver,car_no=@car_no,dat_tw=@dat_tw,tim_tw=@tim_tw,nots=@nots,ghrpmnsrf=@ghrpmnsrf,ghrpmnsrfn=@ghrpmnsrfn,port=@port  where id=" + TextBox5.Text + "";
                         cmd.Parameters.AddWithValue("@driver", DropDownList1.Text);
-                        cmd.Parameters.AddWithValue("@dat_tw", DateTime.Now);
-                        cmd.Parameters.AddWithValue("@tim_tw", DateTime.Now);
-                        cmd.Parameters.AddWithValue("@nots", TextBox13.Text);
+                        if(TextBox4.Text=="")
+                        cmd.Parameters.AddWithValue("@dat_tw", DateTime.Now.ToString("dd/MM/yyyy"));
+                        else
+                            cmd.Parameters.AddWithValue("@dat_tw", DateTime.Parse(TextBox4.Text));
 
+                        if (TextBox4.Text == "")
+                            cmd.Parameters.AddWithValue("@tim_tw", DateTime.Now);
+                        else
+                            cmd.Parameters.AddWithValue("@tim_tw",DateTime.Parse( TextBox4.Text));
+
+
+                        cmd.Parameters.AddWithValue("@nots", TextBox13.Text);
+                        cmd.Parameters.AddWithValue("@car_no", TextBox17.Text);
                         cmd.Parameters.AddWithValue("@ghrpmnsrf", DropDownList2.SelectedItem.ToString());
                         cmd.Parameters.AddWithValue("@ghrpmnsrfn", DropDownList2.Text);
                         cmd.Parameters.AddWithValue("@port", txtport.Text);
@@ -274,6 +288,8 @@ namespace AGHRPA
 
         protected void ListBox2_SelectedIndexChanged(object sender, EventArgs e)
         {
+            if (TextBox4.Text == "")
+                TextBox4.Text = DateTime.Now.ToString("dd/MM/yyyy");
      //       try
     //        {
                 cmd.CommandText = "select * from koraptmp where id='" + ListBox2.SelectedValue + "'";
@@ -289,9 +305,10 @@ namespace AGHRPA
                         TextBox3.Text = dread["phon"].ToString();
                         TextBox11.Text = dread["phon2"].ToString();
                         TextBox8.Text = dread["qunt"].ToString();
-                        TextBox9.Text = DateTime.Parse(dread["dat_hgz"].ToString()).ToShortDateString();
+                    
+                    TextBox9.Text = DateTime.Parse(dread["dat_hgz"].ToString()).ToString("dd/MM/yyyy");
                         TextBox6.Text = DateTime.Parse(dread["tim_hgz"].ToString()).ToShortTimeString();
-                        TextBox4.Text = DateTime.Parse(dread["dat_tw"].ToString()).ToShortDateString();
+                        TextBox4.Text = DateTime.Parse(dread["dat_tw"].ToString()).ToString("dd/MM/yyyy");
                         TextBox10.Text = DateTime.Parse(dread["tim_tw"].ToString()).ToShortTimeString();
                         TextBox14.Visible = true;
                         TextBox14.Text = dread["drivr"].ToString();
@@ -330,22 +347,26 @@ namespace AGHRPA
             {
                 if (DropDownList2.SelectedValue != "2011")
                 {
-                    cmd.CommandText = "update koraptmp set dat_endtw=@dat_endtw,tim_entw=@tim_entw,ghrpmnsrf=@ghrpmnsrf,ghrpmnsrfn=@ghrpmnsrfn,port=@port  where id=" + TextBox5.Text + " insert into korap select * from koraptmp where id=" + TextBox5.Text + " delete from koraptmp where id=" + TextBox5.Text + " ";
+                    cmd.CommandText = "update koraptmp set dat_endtw=@dat_endtw,tim_entw=@tim_entw,car_no=@c,drivr = @d,ghrpmnsrf=@ghrpmnsrf,ghrpmnsrfn=@ghrpmnsrfn,port=@port  where id=" + TextBox5.Text + " insert into korap select * from koraptmp where id=" + TextBox5.Text + " delete from koraptmp where id=" + TextBox5.Text + " ";
                     // cmd.CommandText = "update koraptmp set dat_endtw=@dat_endtw,tim_entw=@tim_entw  where id=" + TextBox5.Text + " insert into korap select * from koraptmp where id=" + TextBox5.Text + " delete from koraptmp where id=" + TextBox5.Text + " ";
-                    cmd.Parameters.AddWithValue("@dat_endtw", DateTime.Now);
-                    cmd.Parameters.AddWithValue("@tim_entw",DateTime.Parse(TextBox4.Text));
+                    // cmd.Parameters.AddWithValue("@dat_endtw", DateTime.Parse(TextBox4.Text));
+                    //  cmd.Parameters.AddWithValue("@tim_entw",DateTime.Parse(TextBox4.Text));
+                    cmd.Parameters.AddWithValue("@dat_endtw", DateTime.ParseExact(TextBox4.Text, "dd/MM/yyyy", null));
+                    cmd.Parameters.AddWithValue("@tim_entw", DateTime.ParseExact(DateTime.Now.ToString("dd/MM/yyyy"), "dd/MM/yyyy", null));
                     // cmd.Parameters.AddWithValue("@ghrpmnsrf", DropDownList2.SelectedItem.ToString());
                     cmd.Parameters.AddWithValue("@ghrpmnsrf", DropDownList2.SelectedValue);
                     cmd.Parameters.AddWithValue("@ghrpmnsrfn", DropDownList2.Text);
                     cmd.Parameters.AddWithValue("@port", txtport.Text);
+                    cmd.Parameters.AddWithValue("@c", TextBox17.Text);
+                    cmd.Parameters.AddWithValue("@d", DropDownList1.SelectedItem.Text);
                     cmd.ExecuteNonQuery();
                     clear();
                     list();
                     // num();
                     Button1.Enabled = false;
                     Button2.Enabled = false;
-
-                    Response.Write("<script>alert('تم الحفظ')</script>");
+                    TextBox5.Focus();
+               //     Response.Write("<script>alert('تم الحفظ')</script>");
                     Session["update"] = Server.UrlEncode(System.DateTime.Now.ToString());
                 }
                 else
@@ -393,14 +414,18 @@ namespace AGHRPA
 
         protected void btndriv_Click(object sender, EventArgs e)
         {
-            string dat, drv;
+            //string dat, drv;
 
-            if (TextBox12.Text == "")
-            {
-                TextBox12.Text = DateTime.Now.ToShortDateString();
-            }
+            //if (TextBox12.Text == "")
+            //{
+            //    TextBox12.Text = DateTime.Now.ToShortDateString();
+            //}
 
-            Response.Redirect("~/drvrep2.aspx?dat=" + TextBox12.Text + "&drv=" + DropDownList3.SelectedValue + "");
+            //Response.Redirect("~/drvrep2.aspx?dat=" + TextBox12.Text + "&drv=" + DropDownList3.SelectedValue + "");
+
+            Response.Redirect("~/drivrep.aspx?n=" + TextBox18.Text + "&d=" + TextBox12.Text + "");
+
+
         }
 
         protected void ListBox1_SelectedIndexChanged(object sender, EventArgs e)
@@ -435,8 +460,11 @@ namespace AGHRPA
                     TextBox15.Text = "";
                     TextBox16.Text = "";
                     TextBox14.Visible =false;
-                    DropDownList1.Visible = true;
+                    DropDownList1.Visible = false;
                    DropDownList1.Text = "اختر سائق";
+                    TextBox4.Text = DateTime.Now.Date.ToString("dd/MM/yyyy");
+
+                    TextBox10.Text = DateTime.Now.ToString("hh:mm tt");
                 }
                 else
                 {
@@ -446,7 +474,7 @@ namespace AGHRPA
             list();
            
             Button1.Enabled = true;
-            Button2.Enabled = false;
+            Button2.Enabled = true;
             Button3.Enabled = true;
             if (Convert.ToString(Session["z"]) == "folow")
             {
@@ -497,7 +525,7 @@ namespace AGHRPA
                     TextBox3.Text = dread["phon"].ToString();
                     TextBox11.Text = dread["phon2"].ToString();
                     TextBox8.Text = dread["qunt"].ToString();
-                    TextBox9.Text = DateTime.Parse(dread["dathgz"].ToString()).ToShortDateString();
+                    TextBox9.Text = DateTime.Parse(dread["dathgz"].ToString()).ToString();
                     TextBox6.Text = dread["timhgz"].ToString();
                     //(cmd.ExecuteScalar()==null)?30:int.Parse(cmd.ExecuteScalar().ToString());
                     //string nots = dread["nots"].ToString();
@@ -508,7 +536,7 @@ namespace AGHRPA
                     TextBox15.Text = "";
                     TextBox16.Text = "";
                     TextBox14.Visible = false;
-                    DropDownList1.Visible = true;
+                    DropDownList1.Visible = false;
                     DropDownList1.Text = "اختر سائق";
                 }
                 else
@@ -527,104 +555,135 @@ namespace AGHRPA
             }
             cn.Close();
         }
-
+        
         protected void Button4_Click(object sender, EventArgs e)
         {
             if (cn.State == ConnectionState.Closed)
             {
-                cn.ConnectionString = ConfigurationManager.ConnectionStrings["aghrpaConnectionString"].ConnectionString;
+                cn.ConnectionString = ConfigurationManager
+                    .ConnectionStrings["aghrpaConnectionString"].ConnectionString;
                 cn.Open();
-
             }
-           DataTable    dt = new DataTable();
-           SqlDataAdapter ad = new SqlDataAdapter();
-          /*  if (Session["x"].ToString() != "all")
+
+            DataTable dt = new DataTable();
+
+            SqlCommand cmd = new SqlCommand();
+            cmd.Connection = cn;
+            cmd.CommandText = @"
+SELECT 
+    id, nam, plac, adrs, phon, phon2, qunt, ghrp, ghrpt,
+    CONVERT(date, dat_hgz, 103) AS dathgz,
+    RIGHT(CONVERT(varchar, tim_hgz, 100), 8) AS timhgz,
+    drivr, dat_tw, tim_tw, dat_endtw, tim_entw,
+    flg, kind, num, nots, ghrpmnsrf,
+
+    -- عدد الأيام منذ تاريخ الحجز
+    ISNULL(DATEDIFF(DAY, dat_hgz, GETDATE()), 0) AS DaysPassed,
+
+    -- المدة المسموح بها
+    (SELECT num FROM show_gt WHERE id = 1) AS AllowedDays,
+
+    -- هل تجاوز المدة؟
+    CASE 
+        WHEN ISNULL(DATEDIFF(DAY, dat_hgz, GETDATE()), 0)
+             > (SELECT num FROM show_gt WHERE id = 1)
+        THEN 1
+        ELSE 0
+    END AS IsExpired
+
+FROM koraptmp
+WHERE id = @id";
+
+            cmd.Parameters.AddWithValue("@id", TextBox5.Text.Trim());
+
+            SqlDataAdapter ad = new SqlDataAdapter(cmd);
+            ad.Fill(dt);
+
+            #region Validation & Messages
+
+            // الحالة 1: الرقم غير موجود
+            if (dt.Rows.Count == 0)
             {
-                cmd.CommandText = "SELECT id,nam,plac,adrs,phon,phon2,qunt,ghrp,ghrpt,convert(date,dat_hgz,103) dathgz,right(convert(varchar,tim_hgz,100),8) timhgz,drivr,dat_tw,tim_tw,dat_endtw,tim_entw,flg,kind,num,nots,ghrpmnsrf FROM koraptmp where id='" + TextBox5.Text + "' and ghrp='" + int.Parse(Session["x"].ToString()) + "'";
+                ClearData();
+              
+               Response.Write("<script>alert('رقم الحجز غير مسجل بالنظام')</script>");
+                return;
+            }
+
+            DataRow dread = dt.Rows[0];
+
+            int daysPassed = Convert.ToInt32(dread["DaysPassed"]);
+            int allowedDays = Convert.ToInt32(dread["AllowedDays"]);
+            bool isExpired = Convert.ToInt32(dread["IsExpired"]) == 1;
+
+            // الحالة 2: تجاوز المدة المسموح بها
+            if (isExpired)
+            {
+                ClearData();
+                Response.Write("<script>alert('لا يمكن الصرف لتجاوز الفترة المسموح بها')</script>");
+                
+                return;
+            }
+
+            #endregion
+
+            #region Fill Form (Valid Case)
+
+            TextBox5.Text = dread["id"].ToString();
+            TextBox1.Text = dread["nam"].ToString();
+            TextBox7.Text = dread["plac"].ToString();
+            TextBox2.Text = dread["adrs"].ToString();
+            TextBox3.Text = dread["phon"].ToString();
+            TextBox11.Text = dread["phon2"].ToString();
+            TextBox8.Text = dread["qunt"].ToString();
+
+            TextBox9.Text = Convert.ToDateTime(dread["dathgz"])
+                .ToString("dd/MM/yyyy");
+
+            TextBox6.Text = dread["timhgz"].ToString();
+            TextBox13.Text = dread["nots"].ToString();
+            TextBox16.Text = dread["ghrpt"].ToString();
+
+            #endregion
+            #region 
+            if (int.Parse(dread["flg"].ToString()) == 1)
+            {
+                //    TextBox4.Text = DateTime.Parse(dread["dat_tw"].ToString()).ToShortDateString();
+                //   TextBox10.Text = DateTime.Parse(dread["tim_tw"].ToString()).ToShortTimeString();
+                TextBox14.Visible = true;
+                TextBox14.Text = dread["drivr"].ToString();
+                txtport.Text = dread["ghrpmnsrf"].ToString();
+                DropDownList1.Visible = false;
+                TextBox13.Text = "";
+                TextBox15.Text = "جاري التوصيل";
             }
             else
-            {*/
-                cmd.CommandText = "SELECT id,nam,plac,adrs,phon,phon2,qunt,ghrp,ghrpt,convert(date,dat_hgz,103) dathgz,right(convert(varchar,tim_hgz,100),8) timhgz,drivr,dat_tw,tim_tw,dat_endtw,tim_entw,flg,kind,num,nots,ghrpmnsrf FROM koraptmp where id='" + TextBox5.Text + "'";
-          //  }
-           ad.SelectCommand = cmd;
-           ad.Fill(dt);
-           if(dt.Rows.Count>0)
-           {
-             DataRow dread  = dt.Rows[0];
-                    TextBox5.Text = dread["id"].ToString();
-                    TextBox1.Text = dread["nam"].ToString();
-                    TextBox7.Text = dread["plac"].ToString();
-                    TextBox2.Text = dread["adrs"].ToString();
-                    TextBox3.Text = dread["phon"].ToString();
-                    TextBox11.Text = dread["phon2"].ToString();
-                    TextBox8.Text = dread["qunt"].ToString();
-                    TextBox9.Text = DateTime.Parse(dread["dathgz"].ToString()).ToShortDateString();
-                    TextBox6.Text = dread["timhgz"].ToString();
-                    TextBox13.Text = dread["nots"].ToString();
-                    TextBox16.Text = dread["ghrpt"].ToString();
-                    TextBox4.Text = DateTime.Now.ToShortDateString();
-                    TextBox10.Text = DateTime.Now.ToShortTimeString();
-                
-                if (int.Parse(dread["flg"].ToString()) == 1)
                     {
-                    //    TextBox4.Text = DateTime.Parse(dread["dat_tw"].ToString()).ToShortDateString();
-                     //   TextBox10.Text = DateTime.Parse(dread["tim_tw"].ToString()).ToShortTimeString();
-                        TextBox14.Visible = true;
-                        TextBox14.Text = dread["drivr"].ToString();
-                        txtport.Text = dread["ghrpmnsrf"].ToString();
-                        DropDownList1.Visible = false;
-                        TextBox13.Text = "";
-                        TextBox15.Text = "جاري التوصيل";
-                    }
-                    else
-                    {
-                     //   TextBox4.Text = "";
-                     //   TextBox10.Text = "";
-                        TextBox14.Visible = false;
-                        DropDownList1.Visible = true;
-                        DropDownList1.Text = "اختر سائق";
-                        txtport.Text = "";
-                        //dread.Close();
-                        cmd.Clone();
-                        if (DropDownList2.Text == "اختر الغراب")
-                        {
-                            cmd.CommandText = "SELECT count(id) FROM [koraptmp] WHERE (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)<(select num from show_gt where id=1)) AND (([flg] = 0) AND ([nots] is null)) and id< '" + TextBox5.Text + "'";
-                        }
-                        else
-                        {
-                            cmd.CommandText = "SELECT count(id) FROM [koraptmp] WHERE (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)<(select num from show_gt where id=1)) AND (([flg] = 0) AND ([ghrp] = @grp) AND ([nots] is null)) and id< '" + TextBox5.Text + "'";
-                            cmd.Parameters.AddWithValue("@grp", DropDownList2.Text);
-                        }
-                        
-                        TextBox15.Text = cmd.ExecuteScalar().ToString();
-                    }
-        //    }
-           }
+                //   TextBox4.Text = "";
+                //   TextBox10.Text = "";
+                TextBox14.Visible = false;
+                DropDownList1.Visible = false;
+                DropDownList1.Text = "اختر سائق";
+                txtport.Text = "";
+                //dread.Close();
+                cmd.Clone();
+                if (DropDownList2.Text == "اختر الغراب")
+                {
+                    cmd.CommandText = "SELECT count(id) FROM [koraptmp] WHERE (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)<(select num from show_gt where id=1)) AND (([flg] = 0) AND ([nots] is null)) and id< '" + TextBox5.Text + "'";
+                }
                 else
                 {
-                    Response.Write("<script>alert('سجل غير موجود')</script>");
-                    TextBox1.Text = "";
-                    TextBox7.Text = "";
-                    TextBox2.Text = "";
-                    TextBox3.Text = "";
-                    TextBox11.Text = "";
-                    TextBox8.Text = "";
-                    TextBox9.Text = "";
-                    TextBox4.Text = "";
-                    TextBox10.Text = "";
-                    TextBox6.Text = "";
-                    TextBox13.Text = "";
-                    TextBox15.Text = "";
-                    TextBox16.Text = "";
-                    DropDownList1.Text = "اختر سائق";
-                    txtport.Text = "";
-
+                    cmd.CommandText = "SELECT count(id) FROM [koraptmp] WHERE (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)<(select num from show_gt where id=1)) AND (([flg] = 0) AND ([ghrp] = @grp) AND ([nots] is null)) and id< '" + TextBox5.Text + "'";
+                    cmd.Parameters.AddWithValue("@grp", DropDownList2.Text);
                 }
-           
-            list();
-           
-           Button1.Enabled = true;
-           Button2.Enabled =true;
+
+                TextBox15.Text = cmd.ExecuteScalar().ToString();
+            }
+            #endregion
+            #region  list();
+
+            Button1.Enabled = true;
+            Button2.Enabled = true;
             Button3.Enabled = true;
             if (Convert.ToString(Session["z"]) == "folow")
             {
@@ -632,8 +691,27 @@ namespace AGHRPA
             }
             Button5.Enabled = true;
             cn.Close();
-        }
 
+            #endregion
+        }
+        void ClearData()
+        {
+            TextBox1.Text = "";
+            TextBox7.Text = "";
+            TextBox2.Text = "";
+            TextBox3.Text = "";
+            TextBox11.Text = "";
+            TextBox8.Text = "";
+            TextBox9.Text = "";
+            //   TextBox4.Text = "";
+            TextBox10.Text = "";
+            TextBox6.Text = "";
+            TextBox13.Text = "";
+            TextBox15.Text = "";
+            TextBox16.Text = "";
+            DropDownList1.Text = "اختر سائق";
+            txtport.Text = "";
+        }
         protected void Button5_Click(object sender, EventArgs e)
         {
             if (TextBox5.Text != "" && TextBox3.Text != "")
@@ -720,6 +798,16 @@ namespace AGHRPA
         }
 
         protected void TextBox13_TextChanged(object sender, EventArgs e)
+        {
+        }
+
+        protected void LinkButton7_Click(object sender, EventArgs e)
+        {
+
+            Response.Redirect("MnsrfAhaly.aspx");
+        }
+
+        protected void TextBox17_TextChanged(object sender, EventArgs e)
         {
 
         }

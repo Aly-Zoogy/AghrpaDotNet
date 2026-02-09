@@ -26,15 +26,26 @@ namespace AGHRPA
             DropDownList1.Items.Add("مسموح");
             DropDownList1.Items.Add("غير مسموح");
         }
+
+       
         void update_stat(int st)
        
         {
-            
-            cmd.CommandText = "update eshtrakat set phon1=@phon1,plac=@plac,phon2=@phon2,stat=@st,adrs=@adrs where esh_id='" + TextBox7.Text + "'";
+
+            //   cmd.CommandText = "update eshtrakat set phon1=@phon1,plac=@plac,phon2=@phon2,stat=@st,adrs=@adrs where esh_id='" + TextBox7.Text + "'";
+
+            cmd.CommandText = "update eshtrakat set phon1=@phon1,plac=@plac,phon2=@phon2,stat=@st,adrs=@adrs,sarf=@s,distnace=@d,quan=@q,mnfz=@m where esh_id='" + TextBox7.Text + "'";
             cmd.Parameters.AddWithValue("@plac", DropDownList2.Text);
             cmd.Parameters.AddWithValue("@adrs", TextBox11.Text);
             cmd.Parameters.AddWithValue("@phon1", TextBox12.Text);
             cmd.Parameters.AddWithValue("@phon2", TextBox13.Text);
+
+            cmd.Parameters.AddWithValue("@m", DropDownList3.SelectedValue);
+            cmd.Parameters.AddWithValue("@s", RadioButtonList1.SelectedValue);
+            cmd.Parameters.AddWithValue("@d", TextBox14.Text);
+            cmd.Parameters.AddWithValue("@q", TextBox15.Text);
+
+
             cmd.Parameters.AddWithValue("@st",st);
             cmd.ExecuteNonQuery();
             Button1.Enabled = false;
@@ -43,11 +54,15 @@ namespace AGHRPA
             TextBox12.Text = "";
             TextBox13.Text = "";
             TextBox11.Text = "";
+
+            TextBox14.Text = "";
+            TextBox15.Text = "";
+
             TextBox7.Text = "";
             GridView1.Visible = false;
             GridView2.Visible = false;
 
-            DropDownList1.Text = "حدد الصلاحية";
+         //   DropDownList1.Text = "حدد الصلاحية";
         }
         void veiwdata(string sq, string id)
         {
@@ -150,7 +165,9 @@ namespace AGHRPA
             {
                 Response.Redirect("index.aspx");
             }
-            if (Convert.ToString(Session["z"]) != "hs")
+            if (!Page.IsPostBack)
+                TextBox7.Focus();
+            if (Session["z"] == null)
             {
                 Session.Abandon();
                 Response.Redirect("index.aspx");
@@ -158,6 +175,16 @@ namespace AGHRPA
             if (Page.IsPostBack == false)
             {
                 drop1();
+                if (Convert.ToString(Session["x"]) == "krtaa")
+                {
+                    TextBox15.Enabled = true;
+                    
+                }
+                else
+                {
+                    TextBox15.Enabled = false;
+                  
+                }
 
             }
 
@@ -165,39 +192,45 @@ namespace AGHRPA
 
         protected void Button1_Click(object sender, EventArgs e)
         {
-            if (TextBox10.Text != "" && DropDownList1.Text == "مسموح")
+            if (TextBox15.Text != "0")
             {
-                // cl.cn.Open();
-                cmd.Connection = cl.cn;
-                string sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from koraptmp where id=(select max(id) from koraptmp where  num='" + TextBox7.Text + "' and kind=2)";
-                cmd.CommandText = sq;
-                int df;
-                df = (cmd.ExecuteScalar() == null) ? 30 : int.Parse(cmd.ExecuteScalar().ToString());
-                cmd.Clone();
-                sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from korap where id=(select max(id) from korap where  num='" + TextBox7.Text + "' and kind=2)";
-                cmd.CommandText = sq;
-                int df2;
-                df2 = (cmd.ExecuteScalar() == null) ? 30 : int.Parse(cmd.ExecuteScalar().ToString());
-                cmd.Clone();
-                sq = "select num from show_gt where id =4";
-                cmd.CommandText = sq;
-                int priod = int.Parse(cmd.ExecuteScalar().ToString());
-                if (df < priod || df2 < priod)
+                if (TextBox10.Text != "" && DropDownList1.Text == "مسموح")
                 {
-                    Button1.Enabled = false;
-                    Response.Write("<script>alert(' لا يمكن الصرف لعدم تجاوز الفترة المحددة للسماح بالقطع')</script>");
+                    // cl.cn.Open();
+                    cmd.Connection = cl.cn;
+                    string sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from koraptmp where id=(select max(id) from koraptmp where  num='" + TextBox7.Text + "' and kind=2)";
+                    cmd.CommandText = sq;
+                    int df;
+                    df = (cmd.ExecuteScalar() == null) ? 30 : int.Parse(cmd.ExecuteScalar().ToString());
+                    cmd.Clone();
+                    sq = "select isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0) as df from korap where id=(select max(id) from korap where  num='" + TextBox7.Text + "' and kind=2)";
+                    cmd.CommandText = sq;
+                    int df2;
+                    df2 = (cmd.ExecuteScalar() == null) ? 30 : int.Parse(cmd.ExecuteScalar().ToString());
+                    cmd.Clone();
+                    sq = "select num from show_gt where id =4";
+                    cmd.CommandText = sq;
+                    int priod = int.Parse(cmd.ExecuteScalar().ToString());
+                    if (df < priod || df2 < priod)
+                    {
+                        Button1.Enabled = false;
+                        Response.Write("<script>alert(' لا يمكن الصرف لعدم تجاوز الفترة المحددة للسماح بالقطع')</script>");
 
+                    }
+                    else
+                    {
+                        update_stat(1);
+                    }
                 }
                 else
                 {
-                    update_stat(1);
+                    cmd.Connection = cl.cn;
+                    Response.Write("<script>alert('لم يتم السماح')</script>");
+                    // update_stat(0);
+
                 }
-            }
-            else
-            {
-                cmd.Connection = cl.cn;
-                update_stat(0);
-                
+                TextBox14.Text = TextBox15.Text = "10";
+                TextBox7.Focus();
             }
         }
 
@@ -217,6 +250,46 @@ namespace AGHRPA
             {
                 cl.cn.Close();
             }
+        }
+
+        invEntities a = new invEntities();
+        protected void TextBox7_TextChanged(object sender, EventArgs e)
+        {
+            try
+            {
+                if (TextBox7.Text.Length <= 15)
+                {
+                    int x = TextBox7.Text.Length;
+                    string y = TextBox7.Text.Substring(1, x - 1);
+
+                    int b = int.Parse(y);
+
+                    var c = a.unit_mnth_view.FirstOrDefault(i => i.inv_serial == b);
+
+                    TextBox7.Text = c.CENTER_CODE + c.DISTRICT_CODE + c.SECTION_CODE + c.BLOCK_CODE + c.BLOCK_M_CODE + c.BUILD_CODE + c.BUILD_M_CODE + c.UNIT_SERIAL;
+
+                    TextBox12.Focus();
+                }
+            }
+            catch
+            {
+
+            }
+        }
+
+        protected void Button7_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("~/mnafth3.aspx");
+        }
+
+        protected void Button8_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("~/komy.aspx");
+        }
+
+        protected void Button9_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

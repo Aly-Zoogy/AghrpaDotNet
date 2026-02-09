@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="invModelStoreContainer" CdmEntityContainer="invEntities">
+    <EntitySetMapping Name="unit_mnth_view">
+      <EntityTypeMapping TypeName="invModel.unit_mnth_view">
+        <MappingFragment StoreEntitySet="unit_mnth_view">
+          <ScalarProperty Name="CENTER_CODE" ColumnName="CENTER_CODE" />
+          <ScalarProperty Name="DISTRICT_CODE" ColumnName="DISTRICT_CODE" />
+          <ScalarProperty Name="SECTION_CODE" ColumnName="SECTION_CODE" />
+          <ScalarProperty Name="BLOCK_CODE" ColumnName="BLOCK_CODE" />
+          <ScalarProperty Name="BLOCK_M_CODE" ColumnName="BLOCK_M_CODE" />
+          <ScalarProperty Name="BUILD_CODE" ColumnName="BUILD_CODE" />
+          <ScalarProperty Name="BUILD_M_CODE" ColumnName="BUILD_M_CODE" />
+          <ScalarProperty Name="UNIT_SERIAL" ColumnName="UNIT_SERIAL" />
+          <ScalarProperty Name="inv_serial" ColumnName="inv_serial" />
+          <ScalarProperty Name="old_read" ColumnName="old_read" />
+          <ScalarProperty Name="cur_read" ColumnName="cur_read" />
+          <ScalarProperty Name="estehlak" ColumnName="estehlak" />
+          <ScalarProperty Name="estehlak_cost" ColumnName="estehlak_cost" />
+          <ScalarProperty Name="sarf_value" ColumnName="sarf_value" />
+          <ScalarProperty Name="counter_dim_mint" ColumnName="counter_dim_mint" />
+          <ScalarProperty Name="combuter_tax" ColumnName="combuter_tax" />
+          <ScalarProperty Name="tot_tax" ColumnName="tot_tax" />
+          <ScalarProperty Name="v_cr_par" ColumnName="v_cr_par" />
+          <ScalarProperty Name="kaser" ColumnName="kaser" />
+          <ScalarProperty Name="cer_id" ColumnName="cer_id" />
+          <ScalarProperty Name="tag_date" ColumnName="tag_date" />
+          <ScalarProperty Name="tag_mnyr" ColumnName="tag_mnyr" />
+          <ScalarProperty Name="t_date" ColumnName="t_date" />
+          <ScalarProperty Name="payment_type_code" ColumnName="payment_type_code" />
+          <ScalarProperty Name="type" ColumnName="type" />
+          <ScalarProperty Name="all_time" ColumnName="all_time" />
+          <ScalarProperty Name="state_admin_deve" ColumnName="state_admin_deve" />
+          <ScalarProperty Name="taq" ColumnName="taq" />
+          <ScalarProperty Name="esdarmall" ColumnName="esdarmall" />
+          <ScalarProperty Name="bills" ColumnName="bills" />
+          <ScalarProperty Name="CATEGORY_TYPE_CODE" ColumnName="CATEGORY_TYPE_CODE" />
+          <ScalarProperty Name="file_name" ColumnName="file_name" />
+          <ScalarProperty Name="CATEGORY_M" ColumnName="CATEGORY_M" />
+          <ScalarProperty Name="tableName" ColumnName="tableName" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

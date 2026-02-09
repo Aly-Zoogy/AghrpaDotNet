@@ -12,7 +12,8 @@ namespace AGHRPA
 {
     public partial class mnafth3 : System.Web.UI.Page
     {
-        aghrpaEntities1 db = new aghrpaEntities1();
+        
+        aghrpaEntities2 db = new aghrpaEntities2();
         static Class1 add = new Class1();
         SqlConnection cnn = add.cn;
         SqlDataReader dr;
@@ -54,6 +55,7 @@ namespace AGHRPA
                     TextBox2.Text = dr["nam"].ToString();
                     TextBox3.Text = dr["k_id"].ToString();
                     TextBox12.Visible = true;
+                    TextBox15.Text = dr["file_no"].ToString();
                     TextBox12.Text = dr["plac"].ToString();
                     TextBox4.Text = dr["adrs"].ToString();
                     TextBox5.Text = dr["phon1"].ToString();
@@ -63,6 +65,8 @@ namespace AGHRPA
                     TextBox7.Text = dr["dat_esh"].ToString();
                     TextBox8.Text = dr["n_esal"].ToString();
                     TextBox9.Text = dr["nmc_elec"].ToString();
+                    TextBox16.Text = dr["file_no"].ToString();
+                    TextBox15.Text = dr["distn"].ToString();
                    /* if (dr["stat"].ToString() == "1")
                     { DropDownList4.Text = "ساري"; }
                     else
@@ -89,11 +93,20 @@ namespace AGHRPA
         }
         void nm()
         {
-            SqlCommand cmd = new SqlCommand("SELECT max(newid)FROM [aghrpa].[dbo].[carts2]", cnn);
-            int n = int.Parse(cmd.ExecuteScalar().ToString());
-            TextBox11.Text = (n + 1).ToString();
-            SqlCommand cmd2 = new SqlCommand("SELECT count(newid)FROM [aghrpa].[dbo].[carts2]", cnn);
+            int s =int.Parse(Convert.ToString(Session["v"]));
+          
+            SqlCommand cmd2 = new SqlCommand("SELECT count(newid)FROM [carts2] where [CenterId]='" + s + "'", cnn);
             Label1.Text = cmd2.ExecuteScalar().ToString();
+            if(Label1.Text != 0.ToString())
+            {
+                SqlCommand cmd = new SqlCommand("SELECT max(newid)FROM [carts2] where [CenterId]='" + s + "'", cnn);
+                 int n = int.Parse(cmd.ExecuteScalar().ToString());
+                TextBox11.Text = (n + 1).ToString();
+            }
+            else
+            {
+                TextBox11.Text = 1.ToString();
+            }
             TextBox11.Enabled = false;
         }
         protected void Page_Load(object sender, EventArgs e)
@@ -102,13 +115,14 @@ namespace AGHRPA
             {
                 Response.Redirect("index.aspx");
             }
-            if (Convert.ToString(Session["z"]) != "crt")
+            if (Session["z"] == null)
             {
                 Session.Abandon();
                 Response.Redirect("index.aspx");
             }
             if (Page.IsPostBack == false)
             {
+                TextBox7.Text = DateTime.Now.Date.ToString("dd/MM/yyyy");
                 // MultiView1.ActiveViewIndex = 0;
             }
             if (cnn.State == ConnectionState.Closed)
@@ -124,11 +138,15 @@ namespace AGHRPA
             {
                 TextBox2.Enabled = true;
                 TextBox4.Enabled = true;
+                DropDownList2.Enabled = true;
+                DropDownList3.Enabled = true;
             }
             else
             {
                 TextBox2.Enabled =false;
                 TextBox4.Enabled =false;
+                DropDownList2.Enabled = false;
+                DropDownList3.Enabled = false;
             }
 
         }
@@ -150,9 +168,10 @@ namespace AGHRPA
 
         protected void LinkButton1_Click1(object sender, EventArgs e)
         {
-            if (Convert.ToString(Session["x"]) == "krtaa" || Convert.ToString(Session["x"]) == "krtaa2")
+           
+        //    if (Convert.ToString(Session["x"]) == "krtaa" || Convert.ToString(Session["x"]) == "krtaa2")
 
-            {
+         //   {
                 MultiView1.ActiveViewIndex = 1;
             TextBox12.Visible = false;
             cler();
@@ -164,13 +183,13 @@ namespace AGHRPA
             Label5.Visible = true;
             Button1.Enabled = true;
             Button5.Enabled = false;
-        }
+      //  }
         }
 
         protected void Button1_Click1(object sender, EventArgs e)
         {
             
-           /* SqlCommand cmd = new SqlCommand("SELECT count(nmc_elec)FROM [aghrpa].[dbo].[carts2] where nmc_elec='" + TextBox9.Text + "'", cnn);
+           /* SqlCommand cmd = new SqlCommand("SELECT count(nmc_elec)FROM [carts2] where nmc_elec='" + TextBox9.Text + "'", cnn);
             int c = int.Parse(cmd.ExecuteScalar().ToString());
             if (c > 0)
             {
@@ -178,8 +197,16 @@ namespace AGHRPA
             }
             else
             {*/
-                add.Add_cart(int.Parse(TextBox11.Text),int.Parse(TextBox1.Text), TextBox2.Text, TextBox3.Text, DropDownList1.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox7.Text, TextBox8.Text, TextBox9.Text, DropDownList4.SelectedValue.ToString(), Session["y"].ToString(),int.Parse(Session["v"].ToString()));
-                cler();
+                add.Add_cart(int.Parse(TextBox11.Text),int.Parse(TextBox1.Text), TextBox2.Text, TextBox3.Text, DropDownList1.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox7.Text, TextBox8.Text, TextBox9.Text, DropDownList4.SelectedValue.ToString(), Session["y"].ToString(),int.Parse(Session["v"].ToString()),TextBox16.Text,int.Parse(TextBox15.Text));
+            cart_hist c = new cart_hist();
+            c.new_id = int.Parse(TextBox11.Text);
+            c.cart_no = TextBox8.Text;
+            c.date = DateTime.Now.Date;
+            c.username = Session["y"].ToString();
+            db.cart_hist.Add(c);
+            db.SaveChanges();
+
+            cler();
               //  Button1.Enabled = false;
                 Response.Write("<script>alert('تم الحفظ')</script>");
                 cnn.Open();
@@ -190,27 +217,27 @@ namespace AGHRPA
 
         protected void Button2_Click(object sender, EventArgs e)
         {
-            
+            Boolean IsNumberOfCarta = false;
             string sql="";
             switch (DropDownList5.SelectedValue)
             {
                 case "اسم العميل":
-                    sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where nam=@param";
+                    sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where nam=@param";
                     n = 0;
                    
                     break;
                 case "متشابهات الاسم":
                     if (DropDownList6.SelectedItem.Text == "يبدأ بـ")
                     {
-                        sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where nam like '" + TextBox10.Text + "%\' ";
+                        sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where nam like '" + TextBox10.Text + "%\' ";
                     }
                     else if (DropDownList6.SelectedItem.Text == "ينتهي بـ")
                     {
-                        sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where nam like \'%" + TextBox10.Text + "'";
+                        sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where nam like \'%" + TextBox10.Text + "'";
                     }
                     else if (DropDownList6.SelectedItem.Text == "يحتوي علي")
                     {
-                        sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where nam like \'%" + TextBox10.Text + "%\'";
+                        sql = "SELECT newid as 'الرقم الالي',krt_id as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where nam like \'%" + TextBox10.Text + "%\'";
                     }
                     else
                     {
@@ -223,7 +250,7 @@ namespace AGHRPA
                     break;
                 case "رقم الكارتة":
 
-                    sql = "SELECT newid as 'الرقم الالي',krt_id  as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where krt_id=@param";
+                    sql = "SELECT newid as 'الرقم الالي',krt_id  as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where krt_id=@param";
                     n = 0;
                  
                     break;
@@ -231,15 +258,17 @@ namespace AGHRPA
 
                     sql = "SELECT * FROM carts2 where newid=@id";
                     n = 1;
-                 
+                    IsNumberOfCarta = true;
+
+
                     break;
-                case "الرقم القومي":
-                    sql = "SELECT newid as 'الرقم الالي',krt_id  as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where k_id=@param";
+                case "الرقم الطلب":
+                    sql = "SELECT newid as 'الرقم الالي',krt_id  as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where k_id=@param";
                     n = 0;
                  
                     break;
                 case "رقم شاسيه عداد الكهرباء":
-                    sql = "SELECT newid as 'الرقم الالي',krt_id  as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم القومي',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [aghrpa].[dbo].[carts2] where nmc_elec=@param";
+                    sql = "SELECT newid as 'الرقم الالي',krt_id  as 'رقم الكرتة',nam as 'الاسم',k_id as 'الرقم الطلب',adrs as 'العنوان',qunt as 'الحصة المقررة شهريا',num as 'عدد مرات صرف الحصة',nmc_elec as 'رقم شاسيه عداد الكهرباء',stat as 'حالة العميل' FROM [carts2] where nmc_elec=@param";
                     n = 0;
                  
                     break;
@@ -284,9 +313,67 @@ namespace AGHRPA
                 Label3.Visible = true;
                 Label3.Text = "حدد طريقة العرض";
             }
+            if (IsNumberOfCarta)
+            { ShowHistory(); }
+            cnn.Close();
+           
+        }
+void ShowHistory()
+        {
+          int  k = 1;
+            
+            
+            
+            graptmp(k, TextBox10.Text);
+            grap(k, TextBox10.Text);
+           
+        }
+        void graptmp(int kind, string num)
+        {
+            cnn.Open();
+            // SqlCommand cmd = new SqlCommand("select nam,qunt,ghrpt,dat_hgz from koraptmp where (MONTH (CONVERT(DATE,dat_hgz,103))= MONTH(getdate()) or MONTH(CONVERT(DATE,dat_hgz,103))= MONTH(getdate())-1) and kind=@kind and num=@num", cnn);
+            SqlCommand cmd = new SqlCommand("select adrs,qunt,ghrpt,dat_hgz, CASE WHEN kind = 1 THEN 'كرته' WHEN kind = 2 THEN 'اشتراك' WHEN kind = 3 THEN 'رقم قومى' ELSE 'hh' END as kind, num,phon from koraptmp where (YEAR(dat_hgz)=year(getdate())and month(dat_hgz)>=month(getdate())-2) and kind=@kind and num=@num", cnn);
+            cmd.Parameters.AddWithValue("@kind", kind);
+            cmd.Parameters.AddWithValue("@num", num);
+            DataTable dt = new DataTable();
+            dt.Load(cmd.ExecuteReader());
+            int x = dt.Rows.Count;
+            if (x > 0)
+            {
+                GridView3.Visible = true;
+                GridView3.DataSource = dt;
+                GridView3.DataBind();
+            }
+            else
+            {
+                GridView3.Visible = false;
+            }
             cnn.Close();
         }
 
+        void grap(int kind, string num)
+        {
+            cnn.Open();
+                       //   SqlCommand cmd = new SqlCommand("select nam,qunt,ghrpt,dat_hgz,dat_endtw from korap where (MONTH (CONVERT(DATE,dat_hgz,103))= MONTH(getdate()) or MONTH(CONVERT(DATE,dat_hgz,103))= MONTH(getdate())-1) and kind=@kind and num=@num", cnn);
+            SqlCommand cmd = new SqlCommand("select adrs,qunt,ghrpt,dat_hgz, CASE WHEN kind = 1 THEN 'كرته' WHEN kind = 2 THEN 'اشتراك' WHEN kind = 3 THEN 'رقم قومى' ELSE 'hh' END as kind, num,dat_endtw,phon from korap where (YEAR(dat_hgz)=year(getdate())and month(dat_hgz)>=month(getdate())-2) and kind=@kind and num=@num order by dat_hgz desc", cnn);
+            cmd.Parameters.AddWithValue("@kind", kind);
+            cmd.Parameters.AddWithValue("@num", num);
+            DataTable dt = new DataTable();
+            dt.Load(cmd.ExecuteReader());
+            int x = dt.Rows.Count;
+            if (x > 0)
+            {
+                GridView4.Visible = true;
+                GridView4.DataSource = dt;
+                GridView4.DataBind();
+            }
+            else
+            {
+                GridView4.Visible = false;
+            }
+            cnn.Close();
+
+        }
         protected void Button3_Click(object sender, EventArgs e)
         {
             string sql = "UPDATE [aghrpa].[dbo].[carts2]SET [stat]=@stat where [stat]!='2013'";
@@ -298,20 +385,124 @@ namespace AGHRPA
 
         protected void Button5_Click(object sender, EventArgs e)
         {
-            CrtUpdated();
+           // CrtUpdated();
+
+
            Boolean b = CheckBox1.Checked;
             if (DropDownList1.SelectedItem.Text == "اختر منطقة")
             {
-                add.edtcart(TextBox3.Text, TextBox12.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox8.Text, TextBox9.Text, DropDownList4.Text,btn,CheckBox1.Checked);
+                int x = int.Parse(TextBox10.Text);
+                var ch1 = db.carts2.FirstOrDefault(i => i.newid == x);
+                if(ch1!=null)
+                {
+                    
+                    CartsUpdated c = new CartsUpdated();
+                    c.nam = ch1.nam;
+                    c.k_id =  ch1.k_id; 
+                    c.plac  =ch1.plac ;
+                    c.adrs= ch1.adrs ;
+                    c.phon1 =ch1.phon1 ;
+                    c.phon2 =ch1.phon2 ;
+                    c.qunt =ch1.qunt ;
+                    c.num =ch1.num;
+                    c.n_esal =ch1.n_esal ;
+                    c.nmc_elec= ch1.nmc_elec ;
+                    c.stat =ch1.stat ;
+                    c.allow =ch1.allow ;
+                    c.newid = ch1.newid;
+                    c.krt_id = ch1.krt_id;
+                    c.UserUpdate =Session["y"].ToString();
+                   c.TimeUpdate =DateTime.Now.TimeOfDay;
+                    c.DateUpdate = DateTime.Now.Date;
+                    
+                    db.CartsUpdateds.Add(c);
+                    db.SaveChanges();
+                    try
+                    {
+                        ch1.distn = int.Parse(TextBox15.Text);
+                    }
+                    catch
+                    {
+
+                    }
+
+                    if(Session["w"]!=null)
+                    {
+                        if (Session["w"].ToString() == "4079")
+                            ch1.nam =TextBox2.Text;
+                    }
+                    ch1.file_no = TextBox16.Text;
+                    ch1.k_id = TextBox3.Text;
+                    ch1.plac= TextBox12.Text;
+                    ch1.adrs= TextBox4.Text;
+                    ch1.phon1 = TextBox5.Text;
+                    ch1.phon2= TextBox6.Text;
+                    ch1.qunt= short.Parse(DropDownList2.SelectedValue);
+                    ch1.num= short.Parse(DropDownList3.SelectedItem.Text);
+                    ch1.n_esal = TextBox8.Text;
+                    ch1.nmc_elec= TextBox9.Text;
+                    ch1.stat= DropDownList4.Text;
+                    ch1.allow= CheckBox1.Checked;
+
+                   
+                    db.SaveChanges();
+                }
+
+              
             }
             else
             {
-                add.edtcart(TextBox3.Text, DropDownList1.SelectedItem.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox8.Text, TextBox9.Text, DropDownList4.Text, btn, CheckBox1.Checked);
+                int x = int.Parse(TextBox10.Text);
+                var ch1 = db.carts2.FirstOrDefault(i => i.newid == x);
+                if (ch1 != null)
+                {
+                    CartsUpdated c = new CartsUpdated();
+                    c.nam = ch1.nam;
+                    c.k_id = ch1.k_id;
+                    c.plac = ch1.plac;
+                    c.adrs = ch1.adrs;
+                    c.phon1 = ch1.phon1;
+                    c.phon2 = ch1.phon2;
+                    c.qunt = ch1.qunt;
+                    c.num = ch1.num;
+                    c.n_esal = ch1.n_esal;
+                    c.nmc_elec = ch1.nmc_elec;
+                    c.stat = ch1.stat;
+                    c.allow = ch1.allow;
+                    c.newid = ch1.newid;
+                    c.krt_id = ch1.krt_id;
+                    c.UserUpdate = Session["y"].ToString();
+                    c.TimeUpdate = DateTime.Now.TimeOfDay;
+                    c.DateUpdate = DateTime.Now.Date;
+
+                    db.CartsUpdateds.Add(c);
+                    db.SaveChanges();
+
+                    ch1.distn = int.Parse(TextBox15.Text);
+                    ch1.file_no = TextBox16.Text;
+                   
+                    ch1.k_id = TextBox3.Text;
+                    ch1.plac = DropDownList1.SelectedItem.Text;
+                    ch1.adrs = TextBox4.Text;
+                    ch1.phon1 = TextBox5.Text;
+                    ch1.phon2 = TextBox6.Text;
+                    ch1.qunt = short.Parse(DropDownList2.SelectedValue);
+                    ch1.num = short.Parse(DropDownList3.SelectedItem.Text);
+                    ch1.n_esal = TextBox8.Text;
+                    ch1.nmc_elec = TextBox9.Text;
+                    ch1.stat = DropDownList4.Text;
+                    ch1.allow = CheckBox1.Checked;
+                    ch1.file_no = TextBox16.Text;
+                   
+                    db.SaveChanges();
+                }
+                //   add.edtcart(TextBox3.Text, DropDownList1.SelectedItem.Text, TextBox4.Text, TextBox5.Text, TextBox6.Text, int.Parse(DropDownList2.Text), int.Parse(DropDownList3.Text), TextBox8.Text, TextBox9.Text, DropDownList4.Text, btn, CheckBox1.Checked);
             }
-            Response.Write("<script>alert('تم التعديل')</script>");
             cler();
             Button5.Enabled = false;
             MultiView1.ActiveViewIndex = 0;
+            Response.Write("<script>alert('تم التعديل')</script>");
+           
         }
         void CrtUpdated()
         {
@@ -381,7 +572,7 @@ namespace AGHRPA
                 case "الرقم الألي":
                     DropDownList6.Visible = false;
                     break;
-                case "الرقم القومي":
+                case "الرقم الطلب":
                     DropDownList6.Visible = false;
                     break;
                 case "رقم شاسيه عداد الكهرباء":
@@ -398,7 +589,45 @@ namespace AGHRPA
         {
 
           
-        }  
+        }
+
+        protected void Button6_Click(object sender, EventArgs e)
+        {
+            cart_hist c = new cart_hist();
+            c.new_id = int.Parse(TextBox13.Text);
+            c.cart_no = TextBox14.Text;
+            c.date = DateTime.Now.Date;
+            c.username = Session["y"].ToString();
+            db.cart_hist.Add(c);
+            db.SaveChanges();
+            TextBox13.Text = TextBox14.Text = "";
+        }
+
+        protected void TextBox13_TextChanged(object sender, EventArgs e)
+        {
+            SqlDataSource3.DataBind();
+            GridView2.DataBind();
+        }
+
+        protected void LinkButton3_Click(object sender, EventArgs e)
+        {
+            MultiView1.ActiveViewIndex = 2;
+        }
+
+        protected void Button7_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("~/hsabat.aspx");
+        }
+
+        protected void Button8_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("~/komy.aspx");
+        }
+
+        protected void Button9_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("~/mnafth3.aspx");
+        }
     }
 }
  

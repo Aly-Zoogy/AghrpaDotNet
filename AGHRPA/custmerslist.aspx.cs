@@ -10,8 +10,10 @@ using System.Configuration;
 using System.Collections;
 using CrystalDecisions.Shared;
 using CrystalDecisions.CrystalReports.Engine;
+
 namespace AGHRPA
 {
+    
     public partial class custmerslist :  PClass
     {
         SqlConnection cn = new SqlConnection();
@@ -42,6 +44,10 @@ namespace AGHRPA
         }
         void list()
         {
+            SqlDataSource3.DataBind();
+            SqlDataSource1.DataBind();
+            SqlDataSource2.DataBind();
+            SqlDataSource5.DataBind();
             ListBox1.DataBind();
             ListBox3.DataBind();
             ListBox2.DataBind();
@@ -319,24 +325,67 @@ namespace AGHRPA
                 Response.Write("<script>alert('حدد اسم السائق و التاريخ')</script>");
             }
             else
-            { 
-                Response.Redirect("~/drvlist.aspx?dat=" + TextBox8.Text + "&drv=" + DropDownList1.SelectedValue + ""); 
+            {
+                // Response.Redirect("~/drverlist_html.aspx?dat=" + TextBox8.Text + "&drv=" + DropDownList1.SelectedValue + ""); 
+                Response.Redirect(
+   "drverlist_html.aspx" +
+   "?dat=" + TextBox8.Text +
+   "&drv=" + DropDownList1.SelectedItem.Text +
+   "&gharb=" + DropDownList2.SelectedItem.Text
+);
+
+                //   Response.Redirect("drverlist_html.aspx?dat=" + TextBox8.Text + "&drv=" + DropDownList1.SelectedItem.Text);
+
+
             }
         }
-
+        aghrpaEntities2 a = new aghrpaEntities2();
         protected void Button3_Click(object sender, EventArgs e)
         {
-            string num1, num2,ghrp;
-            cmd.CommandText = "update koraptmp set flg=2,dat_tw=@dat_tw,tim_tw=@tim_tw  where (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)<(select num from show_gt where id=1)) AND flg =0 AND ghrp = '" + DropDownList2.SelectedValue + "' AND qunt = '" + DropDownList3.SelectedValue + "' AND nots is null and id>='" + int.Parse(TextBox9.Text) + "' and id<='" + int.Parse(TextBox10.Text) + "'";
-            cmd.Parameters.AddWithValue("@dat_tw", DateTime.Now);
-            cmd.Parameters.AddWithValue("@tim_tw", DateTime.Now);
-            cmd.ExecuteNonQuery();
-            list();
-            num();
-            // Button1.Enabled = false;
-          //  graptmp();
-            cn.Close();
-            Response.Redirect("~/drvlist2.aspx?num1=" + TextBox9.Text + "&num2=" + TextBox10.Text + "&ghrp=" + DropDownList2.SelectedValue + "&qunt=" + DropDownList3.SelectedValue + "");
+            try
+            {
+                string num1, num2, ghrp;
+                //cmd.CommandText = "update koraptmp set flg=2,dat_tw=@dat_tw,tim_tw=@tim_tw  where (isnull(DATEDIFF(DAY, dat_hgz, GETDATE()),0)<" +
+                //    "(select num from show_gt where id=1)) AND flg =0 AND ghrp = '" + DropDownList2.SelectedValue + "' AND qunt = '"
+                //    + DropDownList3.SelectedValue + "' AND nots is null and id>='" + int.Parse(TextBox9.Text) + "' and id<='" + int.Parse(TextBox10.Text) + "'";
+                //cmd.Parameters.AddWithValue("@dat_tw", DateTime.Now);
+                //cmd.Parameters.AddWithValue("@tim_tw", DateTime.Now);
+                //cmd.ExecuteNonQuery();
+                
+                list();
+
+
+                num();
+                Button1.Enabled = false;
+                graptmp();
+                cn.Close();
+
+               
+                int xx = int.Parse(TextBox10.Text) - 1;
+
+                var x = ListBox1.Items[xx].ToString();
+                int y = int.Parse(TextBox9.Text);
+                int to = int.Parse(x);
+                int q = int.Parse(DropDownList3.SelectedValue);
+                var data = a.koraptmps.Where(i => i.id >= y && i.id <= to && i.flg == 0 && i.qunt == q);
+
+                foreach(var item in data)
+                {
+                    item.flg = 2;
+            //        item.dat_tw = DateTime.Now;
+            //        item.tim_tw = DateTime.Now;
+
+
+               
+                }
+     a.SaveChanges();
+                Response.Redirect("~/drvlist2.aspx?num1=" + TextBox9.Text + "&num2=" + x + "&ghrp=" +
+                    DropDownList2.SelectedValue + "&qunt=" + DropDownList3.SelectedValue + "");
+            }
+            catch
+            {
+
+            }
         }
 
         protected void Button4_Click(object sender, EventArgs e)

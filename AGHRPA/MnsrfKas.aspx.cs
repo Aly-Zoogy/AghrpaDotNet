@@ -24,6 +24,15 @@ namespace AGHRPA
                 Session.Abandon();
                 Response.Redirect("index.aspx");
             }
+            
+            if (Page.IsPostBack == false)
+            {
+                SqlDataSource3.SelectCommand = "SELECT [IdKzna], [IdOp], [IdCopon], [id], [nam], [CatId], [SecId], [SecName], [prvblnc], [qunt], [crntblnc], format([DateHgz],'dd/MM/yyyy') as DateHgz, [DatSrf], format([DateSrf],'dd/MM/yyyy') as DateSrf, [DatSrf], [Mnfth], [NklKind], [CarNum],right(CONVERT(varchar,tim_srf ,100),7) as tim_srf, [review] FROM [CoponsHistoryView] where id=0 order by [IdCounter],[IdKzna]";
+            }
+            else
+            {
+                SqlDataSource3.SelectCommand = "SELECT [IdKzna], [IdOp], [IdCopon], [id], [nam], [CatId], [SecId], [SecName], [prvblnc], [qunt], [crntblnc], format([DateHgz],'dd/MM/yyyy') as DateHgz, [DatSrf], format([DateSrf],'dd/MM/yyyy') as DateSrf, [DatSrf], [Mnfth], [NklKind], [CarNum],right(CONVERT(varchar,tim_srf ,100),7) as tim_srf, [review] FROM [CoponsHistoryView] order by [IdCounter],[IdKzna]";
+            }
         }
 
         protected void LinkButton1_Click(object sender, EventArgs e)

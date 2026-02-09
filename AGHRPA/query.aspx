@@ -80,7 +80,7 @@
                                 onclick="Button3_Click" CausesValidation="False" /><br />
                         </td>
                         <td>
-                            رقم قومي</td>
+                            رقم طلب</td>
                         <td>
                             <asp:TextBox ID="TextBox9" runat="server" Height="30px"></asp:TextBox>
                             <asp:Button ID="Button4" runat="server" Text="..." Height="30px" 
@@ -171,7 +171,7 @@
                                 <asp:Label ID="Label13" runat="server" Text="Label" Visible="False"></asp:Label>
                                 
                                 <asp:RegularExpressionValidator ID="RegularExpressionValidator1" runat="server" 
-                                    ControlToValidate="TextBox9" ErrorMessage="رقم قومي غير صحيح" 
+                                    ControlToValidate="TextBox9" ErrorMessage="رقم طلب غير صحيح" 
                                     ForeColor="#CC0000" ValidationExpression="\d{14}" ValidationGroup="g1"></asp:RegularExpressionValidator>
                                 
                             </td>

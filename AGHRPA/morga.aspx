@@ -174,7 +174,7 @@
                                         <td class="auto-style2">
                                             التاريخ</td>
                                         <td class="auto-style3">
-                                            <asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
+                                            <asp:TextBox ID="TextBox2"   runat="server"></asp:TextBox>
                                         </td>
                                         <td>
                                             <asp:Button ID="Button2" runat="server" Text="طـبـاعــــة" onclick="Button2_Click" />

@@ -84,7 +84,17 @@
                        
                    </td>
                    <td>
-                       <asp:LinkButton ID="LinkButton7" runat="server" OnClick="LinkButton7_Click"    >بيان بمنصرف الأهالي</asp:LinkButton>
+                       <asp:LinkButton ID="LinkButton7" runat="server" OnClick="LinkButton7_Click" Visible="true"    >بيان بمنصرف الأهالي يومي</asp:LinkButton>
+                      
+                       
+                   </td>
+                      <td>
+                       <asp:LinkButton ID="LinkButton9" runat="server" OnClick="LinkButton9_Click" Visible="true"    >بيان بمنصرف الأهالي</asp:LinkButton>
+                      
+                       
+                   </td>
+                   <td>
+                       <asp:LinkButton ID="LinkButton10" runat="server"  Visible="true" OnClick="LinkButton10_Click"    >مراجعة أهالي</asp:LinkButton>
                       
                        
                    </td>
@@ -112,74 +122,34 @@
                                                
                                                 <dx:ASPxGridView ID="ASPxGridView2" runat="server" AutoGenerateColumns="False" DataSourceID="SqlDataSource4" KeyFieldName="id" Theme="Office2010Silver" Caption="بيان بعملاء الخاص" Width="100%">
                                                     
-                                                    <SettingsPager AlwaysShowPager="True">
-                                                    </SettingsPager>
+                                                    <settingspager alwaysshowpager="True">
+                                                    </settingspager>
                                                     <Settings ShowFilterRow="True" ShowGroupPanel="True" ShowFilterBar="Visible" ShowFilterRowMenu="True" ShowFooter="True"  />
-                                                    <SettingsPopup>
-                                                        <HeaderFilter MinHeight="140px">
-                                                        </HeaderFilter>
-                                                    </SettingsPopup>
+                                                    <settingspopup>
+                                                    <headerfilter minheight="140px">
+                                                    </headerfilter>
+                                                    </settingspopup>
                                                     <SettingsSearchPanel Visible="True" />
-                                                    <EditFormLayoutProperties>
-                                                        <SettingsItemCaptions HorizontalAlign="Center" />
-                                                        <SettingsItemHelpTexts HorizontalAlign="Center" />
-                                                    </EditFormLayoutProperties>
+                                                    <editformlayoutproperties>
+                                                    <settingsitemcaptions horizontalalign="Center" />
+                                                    <settingsitemhelptexts horizontalalign="Center" />
+                                                    </editformlayoutproperties>
                                                     <Columns>
-                                                        <dx:GridViewDataTextColumn FieldName="id" ReadOnly="True" VisibleIndex="0" Caption="كود العميل">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="nam" VisibleIndex="1" Caption="الاسم">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="adrs" VisibleIndex="2" Caption="العنوان">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="CatId" VisibleIndex="3" Caption="الفئة">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="SecId" VisibleIndex="4" Caption="النشاط">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="krdon" VisibleIndex="5" Caption="الكردون">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="dstnc" VisibleIndex="6" Caption="المسافة">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="srf" VisibleIndex="7" Caption="الصرف">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="blnc" VisibleIndex="8" Caption="الرصيد">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="phon" VisibleIndex="9" Caption="تليفون">
-                                                            <HeaderStyle HorizontalAlign="Center" />
-                                                            <CellStyle HorizontalAlign="Center">
-                                                            </CellStyle>
-                                                        </dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="كود العميل" FieldName="id" ReadOnly="True" VisibleIndex="0"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="الاسم" FieldName="nam" VisibleIndex="1"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="العنوان" FieldName="adrs" VisibleIndex="2"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="الفئة" FieldName="CatId" VisibleIndex="3"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="النشاط" FieldName="SecId" VisibleIndex="4"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="الكردون" FieldName="krdon" VisibleIndex="5"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="المسافة" FieldName="dstnc" VisibleIndex="6"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="الصرف" FieldName="srf" VisibleIndex="7"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="الرصيد" FieldName="blnc" VisibleIndex="8"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn Caption="تليفون" FieldName="phon" VisibleIndex="9"><HeaderStyle HorizontalAlign="Center" /><cellstyle horizontalalign="Center"></cellstyle></dx:GridViewDataTextColumn>
                                                     </Columns>
-                                                     <TotalSummary>
-                                                        <dx:ASPxSummaryItem FieldName="blnc" ShowInGroupFooterColumn="اجمالي الأرصدة" SummaryType="Sum" />
-                                                        <dx:ASPxSummaryItem FieldName="id" ShowInGroupFooterColumn="عدد العملاء" SummaryType="Count" />
-                                                    </TotalSummary>
+                                                    <totalsummary>
+                                                    <dx:ASPxSummaryItem FieldName="blnc" ShowInGroupFooterColumn="اجمالي الأرصدة" SummaryType="Sum" />
+                                                    <dx:ASPxSummaryItem FieldName="id" ShowInGroupFooterColumn="عدد العملاء" SummaryType="Count" />
+                                                    </totalsummary>
                                                 </dx:ASPxGridView>
                                                  <dx:ASPxGridViewExporter ID="ASPxGridViewExporter1" runat="server" ReportHeader="{\rtf1\fbidis\ansi\ansicpg1252\deff0\deflang1033{\fonttbl{\f0\fnil\fcharset178 Times New Roman;}{\f1\fnil\fcharset0 Times New Roman;}}
 \viewkind4\uc1\pard\ltrpar\qr\lang3073\f0\rtlch\fs20\'c7\'e1\'d4\'d1\'df\'c9 \'c7\'e1\'de\'c7\'c8\'d6\'c9 \'e1\'e3\'ed\'c7\'e5 \'c7\'e1\'d4\'d1\'c8 \'e6 \'c7\'e1\'d5\'d1\'dd \'c7\'e1\'d5\'cd\'ed\lang1033\f1\ltrch\par
@@ -205,6 +175,20 @@
         <tr><td colspan="3" align="center" class="auto-style1" bgcolor="#DFDFDF">إضافة عميل جديد</td></tr>
         <tr>
             <td class="style4" width="25%">
+                <asp:Label ID="Label2" runat="server" Text="استعلام عن عميل"></asp:Label>
+            </td>
+            <td colspan="2">
+                
+                        <asp:TextBox ID="txtfinid" runat="server" CssClass="style4" Height="30px" 
+                            Width="128px" ></asp:TextBox>
+                   
+                        <asp:Button ID="Button3" runat="server"  ValidationGroup="g2" Height="32px" Text="..." OnClick="Button3_Click"  />
+                 <asp:RequiredFieldValidator ID="RequiredFieldValidatorid" runat="server" ControlToValidate="txtfinid" ErrorMessage="ادخل كود العميل" ForeColor="Red" ValidationGroup="g2"></asp:RequiredFieldValidator>
+                    
+            </td>
+        </tr>
+         <tr>
+            <td class="style4" width="25%">
                 <asp:Label ID="Label4" runat="server" Text="كود العميل"></asp:Label>
             </td>
             <td colspan="2">
@@ -212,7 +196,7 @@
                         <asp:TextBox ID="txtid" runat="server" CssClass="style4" Height="30px" 
                             Width="128px" ReadOnly="True"></asp:TextBox>
                     
-                        <asp:Button ID="Button10" runat="server" CausesValidation="False" Height="32px" Text="..." OnClick="Button10_Click" />
+                     
                     
             </td>
         </tr>
@@ -316,6 +300,15 @@
                     ForeColor="Red" ValidationGroup="g1"></asp:RequiredFieldValidator>
             </td>
         </tr>
+         <tr>
+            <td class="style4" width="25%">
+               تسجيل ملاحظه</td>
+            <td colspan="2">
+                <asp:TextBox ID="txtnots" runat="server" Height="30px" 
+                    CssClass="style4" Width="250px"></asp:TextBox>
+               
+            </td>
+        </tr>
         <tr>
         <td width="25%">
                 &nbsp;</td>
@@ -331,7 +324,8 @@
                 <asp:Label ID="Label1" runat="server" Visible="False"></asp:Label>
             </td>
             <td width="25%">
-                &nbsp;</td>
+             &nbsp;
+            </td>
         </tr>
             
         
@@ -639,39 +633,53 @@
                                             <td align="right" colspan="3" valign="bottom">
                                                 <dx:ASPxGridView ID="ASPxGridView1" runat="server"  DataSourceID="SqlDataSource3" KeyFieldName="IdCopon" Theme="Office2010Silver">
                                                     <Settings ShowFilterRow="True" ShowGroupPanel="True" />
-                                                    <SettingsPopup>
-                                                        <HeaderFilter MinHeight="140px">
-                                                        </HeaderFilter>
-                                                    </SettingsPopup>
+                                                    <settingspopup>
+                                                    <headerfilter minheight="140px">
+                                                    </headerfilter>
+                                                    </settingspopup>
                                                     <SettingsSearchPanel Visible="True" />
                                                     <Columns>
-                                                        <dx:GridViewCommandColumn ShowClearFilterButton="True" VisibleIndex="0">
-                                                        </dx:GridViewCommandColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="IdKzna" VisibleIndex="1">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="IdOp" VisibleIndex="2">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="IdCopon" ReadOnly="True" VisibleIndex="3">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="id" VisibleIndex="4">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="nam" VisibleIndex="5">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="CatId" VisibleIndex="6">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="SecName" VisibleIndex="7">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="qunt" VisibleIndex="8">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="DatHgz" VisibleIndex="9">
-                                                        </dx:GridViewDataTextColumn>
-                                                        <dx:GridViewDataTextColumn FieldName="DatSrf" VisibleIndex="10">
-                                                        </dx:GridViewDataTextColumn>
+                                                        <dx:GridViewCommandColumn ShowClearFilterButton="True" VisibleIndex="0"></dx:GridViewCommandColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="IdKzna" VisibleIndex="1"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="IdOp" VisibleIndex="2"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="IdCopon" ReadOnly="True" VisibleIndex="3"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="id" VisibleIndex="4"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="nam" VisibleIndex="5"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="CatId" VisibleIndex="6"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="SecName" VisibleIndex="7"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="qunt" VisibleIndex="8"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="DatHgz" VisibleIndex="9"></dx:GridViewDataTextColumn>
+                                                        <dx:GridViewDataTextColumn FieldName="DatSrf" VisibleIndex="10"></dx:GridViewDataTextColumn>
                                                     </Columns>
                                                 </dx:ASPxGridView>
                                                
                                                 <asp:SqlDataSource ID="SqlDataSource3" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" SelectCommand="SELECT [IdKzna], [IdOp], [IdCopon], [id], [nam], [CatId], [SecName], [qunt], [DatHgz], [DatSrf] FROM [CoponsHistoryView]"></asp:SqlDataSource>
                                                
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </asp:Panel>
+                       
+                    </asp:View>
+
+
+                     <asp:View ID="View5" runat="server">
+                        
+                                <asp:Panel ID="Panel5" runat="server" BackColor="#DFDFDF" GroupingText="الأغـــربـــة">
+                                    <table align="center" class="style4" dir="rtl">
+                                        <tr>
+                                            <td class="auto-style2">حـدد الغـراب</td>
+                                            <td class="auto-style3">
+                                                <asp:DropDownList ID="DropDownList2" runat="server" datasourceid="SqlDataSource2" DataTextField="korn" DataValueField="id" Width="128px">
+                                                </asp:DropDownList>
+                                                <asp:SqlDataSource ID="SqlDataSource2" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" SelectCommand="SELECT * FROM [kor] ORDER BY [id]"></asp:SqlDataSource>
+                                            </td>
+                                            <td class="auto-style2">التاريخ</td>
+                                            <td class="auto-style3">
+                                                <asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
+                                            </td>
+                                            <td>
+                                                <asp:Button ID="Button12" runat="server" onclick="Button12_Click" Text="طـبـاعــــة" />
                                             </td>
                                         </tr>
                                     </table>

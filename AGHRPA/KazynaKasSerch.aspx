@@ -14,7 +14,9 @@
     <div dir="ltr"><asp:LinkButton ID="LinkButton1" runat="server" OnClick="LinkButton1_Click" > &lt;&lt;=back</asp:LinkButton></div>
     <div dir="rtl">
         <dx:ASPxGridView ID="ASPxGridView1" runat="server" AutoGenerateColumns="False" DataSourceID="SqlDataSource1" KeyFieldName="IdKzna">
-            <Settings ShowFilterRow="True" ShowGroupPanel="True" />
+           <settingspager alwaysshowpager="True">
+           </settingspager>
+             <Settings ShowFilterRow="True" ShowGroupPanel="True"  ShowFilterBar="Visible" ShowFilterRowMenu="True" ShowFooter="True" />
             <SettingsDataSecurity AllowDelete="False" AllowEdit="False" AllowInsert="False" />
 <SettingsPopup>
 <HeaderFilter MinHeight="140px"></HeaderFilter>
@@ -25,9 +27,9 @@
                 </dx:GridViewCommandColumn>
                 <dx:GridViewDataTextColumn Caption="رقم الايصال" FieldName="IdKzna" ReadOnly="True" VisibleIndex="1">
                 </dx:GridViewDataTextColumn>
-                <dx:GridViewDataTextColumn Caption="كود العميل" FieldName="nam" VisibleIndex="2">
+                <dx:GridViewDataTextColumn Caption="اسم العميل" FieldName="nam" VisibleIndex="2">
                 </dx:GridViewDataTextColumn>
-                <dx:GridViewDataTextColumn Caption="اسم العميل" FieldName="id" VisibleIndex="3">
+                <dx:GridViewDataTextColumn Caption="كود العميل" FieldName="id" VisibleIndex="3">
                 </dx:GridViewDataTextColumn>
                 <dx:GridViewDataTextColumn Caption="التاريخ" FieldName="dat" VisibleIndex="15">
                 </dx:GridViewDataTextColumn>
@@ -64,6 +66,18 @@
                 <dx:GridViewDataTextColumn Caption="تاريخ التحويل" FieldName="datconvert" VisibleIndex="20">
                 </dx:GridViewDataTextColumn>
             </Columns>
+            <totalsummary>
+                 <dx:ASPxSummaryItem FieldName="id" ShowInGroupFooterColumn="العدد" SummaryType="Count" />
+                 <dx:ASPxSummaryItem FieldName="Qunt" ShowInGroupFooterColumn="الحمولة" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="water" ShowInGroupFooterColumn="مياه" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="tnzemy" ShowInGroupFooterColumn="تنظيمي" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="srf" ShowInGroupFooterColumn="صرف" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="nkl" ShowInGroupFooterColumn="نقل" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="MEdaria" ShowInGroupFooterColumn="مصاريف إدارية" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="tax" ShowInGroupFooterColumn="ضريبه" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="frok" ShowInGroupFooterColumn="فروق" SummaryType="Sum" />
+                 <dx:ASPxSummaryItem FieldName="total" ShowInGroupFooterColumn="اجمالي" SummaryType="Sum" />
+           </totalsummary>
         </dx:ASPxGridView>
         <asp:SqlDataSource ID="SqlDataSource1" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" SelectCommand="SELECT [IdKzna], [nam], [id], [dat], [UserName], [SecName], [MtrPrice], [Qunt], [water], [tnzemy], [srf], [nkl], [MEdaria], [tax], [frok], [total], [kindpaystring], [ordernum], [bankname], [datconvert] FROM [KznaKasView] ORDER BY [IdKzna]"></asp:SqlDataSource>
     <asp:Button ID="Button2" runat="server" Text="طباعة" OnClick="Button2_Click" />

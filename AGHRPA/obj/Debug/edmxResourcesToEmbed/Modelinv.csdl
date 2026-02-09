@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="invModel" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityType Name="unit_mnth_view">
+    <Key>
+      <PropertyRef Name="CENTER_CODE" />
+      <PropertyRef Name="DISTRICT_CODE" />
+      <PropertyRef Name="SECTION_CODE" />
+      <PropertyRef Name="BLOCK_CODE" />
+      <PropertyRef Name="BLOCK_M_CODE" />
+      <PropertyRef Name="BUILD_CODE" />
+      <PropertyRef Name="BUILD_M_CODE" />
+      <PropertyRef Name="UNIT_SERIAL" />
+      <PropertyRef Name="inv_serial" />
+      <PropertyRef Name="tableName" />
+    </Key>
+    <Property Name="CENTER_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="DISTRICT_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="SECTION_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="BLOCK_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="BLOCK_M_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="BUILD_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="BUILD_M_CODE" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="UNIT_SERIAL" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="inv_serial" Type="Int32" Nullable="false" />
+    <Property Name="old_read" Type="Decimal" Precision="10" Scale="0" />
+    <Property Name="cur_read" Type="Decimal" Precision="10" Scale="0" />
+    <Property Name="estehlak" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="estehlak_cost" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="sarf_value" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="counter_dim_mint" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="combuter_tax" Type="Int32" />
+    <Property Name="tot_tax" Type="Decimal" Precision="10" Scale="3" />
+    <Property Name="v_cr_par" Type="Int32" />
+    <Property Name="kaser" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="cer_id" Type="Int32" />
+    <Property Name="tag_date" Type="DateTime" Precision="3" />
+    <Property Name="tag_mnyr" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="t_date" Type="DateTime" Precision="3" />
+    <Property Name="payment_type_code" Type="Int32" />
+    <Property Name="type" Type="Int32" />
+    <Property Name="all_time" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="state_admin_deve" Type="Decimal" Precision="10" Scale="3" />
+    <Property Name="taq" Type="Decimal" Precision="10" Scale="3" />
+    <Property Name="esdarmall" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="bills" Type="Int32" />
+    <Property Name="CATEGORY_TYPE_CODE" Type="Int32" />
+    <Property Name="file_name" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="CATEGORY_M" Type="Int32" />
+    <Property Name="tableName" Type="String" MaxLength="38" FixedLength="false" Unicode="false" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="invEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="unit_mnth_view" EntityType="Self.unit_mnth_view" />
+  </EntityContainer>
+</Schema>

@@ -104,11 +104,17 @@
     <table align="center" class="style1" >
      <tr>
             <td  bgcolor="#DFDFDF" colspan="3" align="right">
-            &nbsp;&nbsp;  <asp:LinkButton ID="LinkButton2" runat="server" 
-                    PostBackUrl="~/custmerslist.aspx">إعداد كشوفات</asp:LinkButton>&nbsp;&nbsp;
-               <asp:LinkButton ID="LinkButton3" runat="server" PostBackUrl="~/hmla.aspx" OnClick="LinkButton3_Click">إعداد سائقين</asp:LinkButton>
-             &nbsp;&nbsp;   <asp:LinkButton ID="LinkButton4" runat="server" PostBackUrl="~/MnafthKass.aspx">نقل خاص</asp:LinkButton>
+            &nbsp;&nbsp;
                
+            &nbsp;&nbsp;&nbsp;&nbsp;  <asp:LinkButton ID="LinkButton2" runat="server" 
+                    PostBackUrl="~/custmerslist.aspx" CausesValidation="False">إعداد كشوفات</asp:LinkButton>&nbsp;&nbsp;
+               <asp:LinkButton ID="LinkButton3" runat="server" PostBackUrl="~/hmla.aspx" OnClick="LinkButton3_Click" CausesValidation="False">إعداد سائقين</asp:LinkButton>
+             &nbsp;&nbsp;   <asp:LinkButton ID="LinkButton4" runat="server" PostBackUrl="~/MnafthKass.aspx" CausesValidation="False">نقل خاص</asp:LinkButton>
+                &nbsp;&nbsp;    <asp:LinkButton ID="LinkButton5" runat="server" PostBackUrl="~/reads.aspx" CausesValidation="False">قراءات الغراب</asp:LinkButton>
+            &nbsp;&nbsp;&nbsp;
+                       <asp:LinkButton ID="LinkButton7" runat="server" OnClick="LinkButton7_Click" CausesValidation="False"    >بيان بمنصرف الأهالي</asp:LinkButton>
+                      
+                       
             </td>
             
             </tr>
@@ -224,7 +230,7 @@
                         </td>
                         <td align="right">
                         <asp:Button ID="Button4" runat="server" Height="30px" onclick="Button4_Click" 
-               Text="..." />
+               Text="..." CausesValidation="False" />
                             <asp:TextBox ID="TextBox5" runat="server" Height="30px" Width="100px" 
                CssClass="style6"></asp:TextBox>
                         </td>
@@ -388,25 +394,21 @@
                             <table align="center" class="style15">
                                 <tr>
                                     <td align="left">
-                <asp:SqlDataSource ID="SqlDataSource7" runat="server" 
-                    ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" 
-                    SelectCommand="SELECT [id],[korn] FROM [kor] ORDER BY [id]">
-                </asp:SqlDataSource>
-                                    </td>
-                                    <td align="right">
                                         &nbsp;</td>
+                                    <td align="right">
+                                        رقم السياره<asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="TextBox17" ErrorMessage="ادخل رقم السياره" ForeColor="#CC0000"></asp:RequiredFieldValidator>
+&nbsp;<asp:TextBox ID="TextBox17" runat="server" CssClass="style6" Height="30px" Width="150px"  OnTextChanged="TextBox17_TextChanged"></asp:TextBox>
+                                        &nbsp;
+                                        <asp:SqlDataSource ID="SqlDataSource7" runat="server" ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" SelectCommand="SELECT [id],[korn] FROM [kor] ORDER BY [id]"></asp:SqlDataSource>
+                                    </td>
                                 </tr>
                             </table>
                         </td>
                         <td align="right">
-                          <asp:CompareValidator ID="CompareValidator1" runat="server" 
-                    ControlToValidate="DropDownList1" ErrorMessage="يجب ادخال اسم السائق" 
-                    ForeColor="#CC3300" Operator="NotEqual" ValueToCompare="اختر سائق" 
-                    ValidationGroup="gr1"></asp:CompareValidator>
                              <asp:DropDownList ID="DropDownList1" runat="server"  
                     DataSourceID="SqlDataSource3" DataTextField="nam" DataValueField="nam" 
                     Height="30px" 
-                    Width="150px" style="text-align: center" AppendDataBoundItems="True">
+                    Width="150px" style="text-align: center" AppendDataBoundItems="True" Visible="False">
                 </asp:DropDownList>
                 <asp:SqlDataSource ID="SqlDataSource3" runat="server" 
                     ConnectionString="<%$ ConnectionStrings:aghrpaConnectionString %>" 
@@ -420,7 +422,7 @@
                 </table>
             </td>
             <td align="right" class="style10">
-                <asp:Label ID="Label31" runat="server" Text="اسم السائق" CssClass="style6"></asp:Label>
+                <asp:Label ID="Label31" runat="server" Text="اسم السائق" CssClass="style6" Visible="False"></asp:Label>
             </td>
         </tr>
          <tr>
@@ -545,6 +547,8 @@
     <table> 
          <tr>
             <td  align="right" bgcolor="#DFDFDF" >
+
+                <br /><br />
                 <table  class="style15">
                     <tr>
                         <td  >
@@ -575,7 +579,7 @@
         </tr>
         <tr>
             <td class="style8" align="center" colspan="3" bgcolor="#DFDFDF" height="25">
-                <asp:LinkButton ID="LinkButton1" runat="server" onclick="LinkButton1_Click">خطوط سير السائقين</asp:LinkButton>
+                <asp:LinkButton ID="LinkButton1" runat="server" onclick="LinkButton1_Click" CausesValidation="False">خطوط سير السائقين</asp:LinkButton>
                 <br />
                 <asp:Panel ID="Panel4" runat="server" Direction="RightToLeft" Visible="False" 
                     Width="100%">
@@ -587,15 +591,17 @@
                             <td>
                                 <asp:DropDownList ID="DropDownList3" runat="server" CssClass="style6" 
                                     DataSourceID="SqlDataSource3" DataTextField="nam" DataValueField="nam" 
-                                    Height="30px" Width="260px">
+                                    Height="30px" Width="260px" Visible="False">
                                 </asp:DropDownList>
+                                <br />
+                                <asp:TextBox ID="TextBox18" runat="server" CssClass="style6" Height="30px" OnTextChanged="TextBox17_TextChanged" Required="" Width="150px"></asp:TextBox>
                             </td>
                             <td>
                                 <asp:Label ID="Label24" runat="server" CssClass="style6" Text="الـتـاريـخ"></asp:Label>
                             </td>
                             <td>
                                 <asp:TextBox ID="TextBox12" runat="server" CssClass="style6" Height="30px" 
-                                    Width="150px"></asp:TextBox>
+                                    Width="150px" TextMode="Date"></asp:TextBox>
                             </td>
                             <td>
                                 <asp:Button ID="btndriv" runat="server" Text="طباعة" onclick="btndriv_Click" /></td>
